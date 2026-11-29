@@ -27,7 +27,8 @@ The rest of this chapter is the detail behind these points.
 
 ## What defines the risk function
 The function has two [purposes](00-philosophy.md#why-a-risk-function-exists): to challenge investment decisions against
-the mandate, and to serve the investment team with insight into the risks it takes. Each rests on something different.
+the mandate, and to serve the investment function with insight into the risks it takes. Each rests on something
+different.
 
 - **The challenge rests on rights.** Deciding what counts as an exception, setting internal limits, judging what
   matters, challenging and escalating can be done only by someone independent of the portfolio being overseen. These
@@ -88,7 +89,7 @@ therefore sits with whoever owns the rules.
   catch it, not a second system.
 
 ## Self-service and challenge
-The investment team serves the Construct and Assess decisions itself. Before a trade, it runs a what-if; after a period,
+The investment team serves itself at the Construct and Assess stages. Before a trade, it runs a what-if; after a period,
 it reads its portfolio's attribution and its split by [source of return](01-return.md). Both run in the
 [investigate mode](06-working-with-ai.md#three-modes-of-working), on governed analyses and under the entitlements of the
 person who runs them. Where no governed analysis answers a question, the question is logged and the risk function

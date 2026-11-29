@@ -40,3 +40,8 @@ def test_links_to_chapters_become_view_anchors():
 def test_the_reader_links_the_film_and_embeds_none(page):
     assert '<a class="rail-film" href="film/">' in page
     assert "<iframe" not in page
+
+
+def test_chapter_text_is_set_as_plain_paragraphs(page):
+    # Only the overview masthead carries a lede; a chapter's essentials read as ordinary text.
+    assert page.count('class="lede"') == 1

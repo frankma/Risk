@@ -6,9 +6,9 @@ The [reader](https://frankma.github.io/Risk/) holds every chapter on one page an
 [film](https://frankma.github.io/Risk/film/): the framework in seven animated scenes.
 
 ## Investment risk, in three pillars
-A risk function challenges investment decisions against the mandate, and serves the investment team with insight into
-the risks it takes ([philosophy](framework/00-philosophy.md#why-a-risk-function-exists)). It is defined by the decisions
-it alone may make: the work is shared across the firm, the decisions are not ([decision
+A risk function challenges investment decisions against the mandate, and serves the investment function with insight
+into the risks it takes ([philosophy](framework/00-philosophy.md#why-a-risk-function-exists)). It is defined by the
+decisions it alone may make: the work is shared across the firm, the decisions are not ([decision
 rights](framework/09-decision-rights.md)). Its recurring work answers three questions:
 
 | Pillar | Question |
