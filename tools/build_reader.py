@@ -48,7 +48,7 @@ CHAPTERS = [
 FILE_TO_VIEW = {path: vid for vid, path, _, _ in CHAPTERS}
 FILE_TO_VIEW["framework/concept-map.md"] = "overview"
 
-# Drawn from the pillar chapters and the philosophy's three decisions.
+# Drawn from the pillar chapters and the philosophy's investment cycle.
 GLANCE = [
     ("", "Market risk", "Liquidity risk", "Performance risk", "Integrated view"),
     ("Question", "Does a portfolio carry the risk its mandate intends, within the range it allows, and how much "
@@ -58,7 +58,7 @@ GLANCE = [
      "Is a portfolio delivering what was promised, in the way it was promised?", "Where are signals combining?"),
     ("Lens", "Forward-looking: what could happen, absolute and relative", "Calls on cash against assets",
      "Realised: whether the promise is kept", "Combinations across pillars"),
-    ("Decisions served", "Construct, Oversee", "Construct, Oversee", "Oversee, Assess", "Oversee, Assess"),
+    ("Stages served", "Construct, Oversee", "Construct, Oversee", "Oversee, Assess", "Oversee, Assess"),
     ("Main measures",
      "VaR, ex-ante tracking error, risk budget, drawdown headroom, sensitivities, concentration, leverage, "
      "counterparty exposure",
@@ -241,7 +241,7 @@ def build(out):
     <figure class="exhibit">
       <div class="table-wrap glance"><table><thead><tr>{head_cells}</tr></thead>
       <tbody>{glance_rows}</tbody></table></div>
-      <figcaption>The philosophy's three decisions run through the pillars: Construct before a trade, Oversee during the
+      <figcaption>The investment cycle runs through the pillars: Construct before a trade, Oversee during the
       investment, Assess after it.</figcaption>
     </figure>
     <h2 id="overview--concept-map" class="section-title">{html.escape(map_title)}</h2>
@@ -253,7 +253,6 @@ def build(out):
     views = [overview]
     for vid, _, group, number in CHAPTERS:
         title, body, _ = rendered[vid]
-        body = body.replace("<p>", '<p class="lede">', 1)
         label = (f"Chapter {number}" if number else
                  {"integrated-view": "Across the pillars", "new-portfolio-review": "Across the pillars",
                   "alpha-and-beta-method": "Performance risk method"}.get(vid, "Pillar"))
@@ -328,7 +327,6 @@ main { min-width: 0; }
 .masthead .lede { max-width: 64ch; }
 .backdrop { max-width: 64ch; }
 .content { font-size: 17px; }
-.content > .lede { margin: 16px 0 28px; }
 .content p, .content ul, .content ol, .content blockquote { max-width: 64ch; }
 .content p { margin-block: 0 14px; }
 .content ul, .content ol { padding-left: 22px; margin-block: 0 14px; }
