@@ -482,7 +482,7 @@ PAGE = """<title>Risk</title>
     <a class="rail-film" href="film/">Watch the film</a>
     <div class="find">
       <label for="find">Find in the framework</label>
-      <input id="find" type="search" placeholder="unintended beta, escalation" autocomplete="off">
+      <input id="find" type="search" placeholder="active beta, escalation" autocomplete="off">
       <p class="count" id="find-count" role="status" hidden></p>
       <ul class="results" id="results" hidden></ul>
     </div>

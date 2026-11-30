@@ -194,8 +194,8 @@ usual range.
 - **The library** holds historical episodes, hypothetical scenarios and sensitivity shocks to single factors, and is
   reviewed on a set cycle and when conditions change.
 - **The library covers how each return generator fails.** The [how return is
-  earned](../framework/01-return.md#how-does-each-generator-fail) chapter names three ways: a drawdown in
-  market risk premia, a crowded reversal in a style premium, and books built on skill losing together. The review of the
+  earned](../framework/01-return.md#how-does-each-generator-fail) chapter names three ways: a drawdown in market risk
+  premia, a crowded reversal in a style premium, and books built on selection skill losing together. The review of the
   library checks that each has at least one scenario.
 - **A scenario becomes shocks to every factor** in two steps: shocks are set on the factors that drive the scenario, and
   the other factors are filled in from how they moved with those factors in the past.

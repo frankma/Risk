@@ -9,8 +9,8 @@ combinations that matter and triages the portfolios. The AI investigates each on
 manager prioritises, judges whether the signals are connected, and adds the portfolio to the watch list or escalates it.
 
 **Assess, after a period:** on a set cycle, and whenever market conditions call for it, the view reads performance
-risk's split by strategy across all portfolios: whether each strategy's skill holds and, with the firm's footprint,
-where the same skill runs through many portfolios. It informs the chief investment officer's decisions on strategy
+risk's split by strategy across all portfolios: whether each strategy's alpha holds and, with the firm's footprint,
+where the same alpha runs through many portfolios. It informs the chief investment officer's decisions on strategy
 capacity and the product range.
 
 **Why it is needed:** the pillars are connected by nature: they read one portfolio, its holdings and its investors, so a
@@ -111,12 +111,12 @@ reading could otherwise bring many portfolios into it at once.
 On a set cycle, annual by default, and whenever market conditions call for it, such as a change of regime, a crowded
 reversal in a style premium or a sharp change in a strategy's results, the view reads [performance
 risk](performance-risk.md)'s split of return by strategy across all portfolios. The reading is unweighted, so that a
-small strategy with lasting skill is as visible as a large one. It shows how much of each strategy's return is beta that
-an ETF or a future could have delivered and how much is skill; whether that skill holds, read through performance
-risk's [significance tests](performance-risk.md#windows-and-significance) over successive periods; and, with the firm's
-footprint, where the same skill runs through many portfolios and would fail in all of them at once. The reading
-informs the chief investment officer's decisions on strategy capacity and the product range; it is not a measure of the
-firm's business, and the decisions are not the risk function's.
+small strategy with lasting alpha is as visible as a large one. It shows how much of each strategy's return is beta that
+an ETF or a future could have delivered and how much is alpha; whether that alpha holds, read through performance risk's
+[significance tests](performance-risk.md#windows-and-significance) over successive periods; and, with the firm's
+footprint, where the same alpha runs through many portfolios and would fail in all of them at once. The reading informs
+the chief investment officer's decisions on strategy capacity and the product range; it is not a measure of the firm's
+business, and the decisions are not the risk function's.
 
 ## What the AI drafts
 Every number in the draft appears in the facts beside it, so the [grounding

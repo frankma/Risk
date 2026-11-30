@@ -139,7 +139,7 @@ the same thing. The AI runs three analyses and one exploratory query. **The fund
 
 The risk manager reads this as a deliberate value tilt and asks the AI to challenge that reading.
 
-> No tilt or timing call is on record for Fund T (run 4), so on the record the value exposure is unintended beta, not a
+> No tilt or timing call is on record for Fund T (run 4), so nothing on record shows the value exposure was a deliberate
 > tilt.
 
 What the exposure means, and what to ask the portfolio manager, is the risk manager's judgement. The figure from the

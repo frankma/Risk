@@ -34,7 +34,7 @@ the last domain, are read by the AI.
 | Flows and investors | Subscriptions, redemptions, withdrawals and the shares held by the largest investors and distributors, including redemptions notified in dealing notices, read by the AI and confirmed by the risk manager, and matched to the dealing record when it arrives | Liquidity risk |
 | Margin and financing | Margin and collateral calls, borrowing and its maturity, commitments, currency hedges and their roll dates, securities on loan and their collateral | Liquidity risk |
 | Mandate terms | The objective, benchmark, style, limits, drawdown tolerance and dealing terms, confirmed by the risk manager, with hard limits reconciled to compliance's rules | Every pillar |
-| Records of decisions | Tilts and timing calls as recorded, including those the AI extracted from minutes and the risk manager confirmed, and trades with their tags | Performance risk, alpha and beta |
+| Records of decisions | Tilts and timing calls as recorded, including those the AI extracted from minutes and the risk manager confirmed, and trades with their tags | Market and performance risk, alpha and beta |
 | Documents | Governing documents, committee minutes and dealing notices, kept as received with the date they were received and their source | Read by the AI, which extracts from them; only confirmed extractions enter the other domains |
 
 A portfolio that invests in other funds is read through to their holdings, which carry their as-of date.

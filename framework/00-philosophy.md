@@ -1,10 +1,10 @@
 # Philosophy
 
 ## The essentials
-In asset management, two decisions by the investment function drive a portfolio's return: top-down investment views and
-bottom-up security selection. The risk function exists to **challenge** those decisions against the mandate, while
-**serving** the investment function with insight into the risks it takes. These two purposes meet across the full
-**investment cycle**: **construct** before a trade, **oversee** during the investment and **assess** after it.
+In asset management, two decisions drive a portfolio's return: top-down investment views and bottom-up security
+selection. The risk function exists to **challenge** those decisions against the mandate, while **serving** the
+investment function with insight into the risks it takes. These two purposes meet across the full **investment cycle**:
+**construct** before a trade, **oversee** during the investment and **assess** after it.
 
 Throughout the cycle, the investment and risk functions draw independently on one **unified system**: one analytics
 engine and one set of governed analyses, which compute every figure. People work in it **augmented by the AI**: the AI
@@ -143,7 +143,7 @@ Portfolios don't net (belief 6), so the firm's footprint across them is read on 
 view](../pillars/integrated-view.md#the-firms-footprint) sets out.
 
 ## Boundaries
-Neither the numbers nor the AI replace judgement; they tell it where to look. Some things they cannot settle: regime
+Neither the numbers nor the AI replace judgement; they show people where to look. Some things they cannot settle: regime
 changes, crowded exits, liquidity in a panic, the next crisis that history never showed. Nor can any check prove that an
 explanation is complete, or that it names what matters most; the person who signs it off answers for that. Where the
 numbers run out, people decide, informed by stress and reverse stress rather than replaced by them: the portfolio

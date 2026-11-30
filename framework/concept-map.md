@@ -21,20 +21,18 @@ Each concept is defined in the chapter named under "Defined in", where the reaso
 
 | Concept | What it is | Defined in | Used by |
 |---|---|---|---|
-| Return generator | What pays a return above the risk-free rate: market risk premia, style premia or skill | [How return is earned](01-return.md#what-generates-return) | Alpha and beta method, performance risk, market risk |
+| Return generator | What pays a return above the risk-free rate: market risk premia, style premia or selection skill; skill in top-down calls shows in how much of a premium is held | [How return is earned](01-return.md#what-generates-return) | Alpha and beta method, performance risk, market risk |
 | Market risk premia | The return for holding a market (equity, term, credit), paid for losses in bad times; beta | [How return is earned](01-return.md#what-generates-return) | Alpha and beta method |
-| Style premia | The return of a rule an index or basket can follow, such as value, momentum or carry; beta once declared | [How return is earned](01-return.md#what-generates-return) | Alpha and beta method |
-| Skill | The return from choosing between securities that share the same exposures; alpha | [How return is earned](01-return.md#what-generates-return) | Alpha and beta method, performance risk |
-| How a generator fails | Drawdown for market risk premia, dry spells and crowded reversals for style premia, decay and crowding for skill | [How return is earned](01-return.md#how-does-each-generator-fail) | Market risk's stress library, performance risk |
+| Style premia | The return of a rule an index or basket can follow, such as value, momentum or carry; beta once declared as a factor | [How return is earned](01-return.md#what-generates-return) | Alpha and beta method |
+| Selection skill | The return from choosing between securities that share the same exposures; alpha, which also holds luck and any premium no instrument can yet deliver | [How return is earned](01-return.md#what-generates-return) | Alpha and beta method, performance risk |
+| How a generator fails | Drawdown for market risk premia, dry spells and crowded reversals for style premia, decay and crowding for selection skill | [How return is earned](01-return.md#how-does-each-generator-fail) | Market risk's stress library, performance risk |
 | Top-down view | Holds market and style premia; loosely, beta | [How return is earned](01-return.md#what-are-the-two-sources) | Philosophy |
-| Bottom-up selection | Earns skill; loosely, alpha | [How return is earned](01-return.md#what-are-the-two-sources) | Philosophy |
+| Bottom-up selection | What selection adds once top-down is out; loosely, alpha | [How return is earned](01-return.md#what-are-the-two-sources) | Philosophy |
 | Policy beta | The return, above the risk-free rate, of the benchmark or strategic allocation in the governing documents | [How return is earned](01-return.md#who-chose-each-part) | Alpha and beta method |
 | Risk-free return | What a portfolio would earn at the risk-free rate, which no generator pays; the rate is declared with the construction | [Alpha and beta method](../pillars/alpha-and-beta-method.md#the-three-portfolios) | How return is earned, new portfolio review |
-| Tilts | Standing positions against that allocation, credited to whoever recorded them when taken | [How return is earned](01-return.md#who-chose-each-part) | Alpha and beta method |
-| Timing | The return from recorded changes in exposure over time | [How return is earned](01-return.md#who-chose-each-part) | Alpha and beta method |
-| Unintended beta | Any exposure with no record that anyone chose it; a test of record, not of motive | [How return is earned](01-return.md#who-chose-each-part) | Performance risk's source-of-return rule, alpha and beta method |
+| Active beta | The return the top-down portfolio adds to the benchmark portfolio: tilts, timing and the beta the security picks carry, as one line, attributed to whoever holds the portfolio's top-down decisions | [How return is earned](01-return.md#who-chose-each-part) | Alpha and beta method, performance risk's source-of-return rule |
 | Benchmark portfolio | The benchmark or strategic allocation in the governing documents, built mostly from indices; its return above the risk-free rate is policy beta | [Alpha and beta method](../pillars/alpha-and-beta-method.md#the-three-portfolios) | Alpha and beta method |
-| Top-down portfolio | Investable ETFs, futures and cash carrying the real portfolio's exposure as held; its return less the benchmark portfolio's is active beta, which the record divides | [Alpha and beta method](../pillars/alpha-and-beta-method.md#the-three-portfolios) | Alpha and beta method, new portfolio review |
+| Top-down portfolio | Investable ETFs, futures and cash carrying the real portfolio's exposure as held; its return less the benchmark portfolio's is active beta | [Alpha and beta method](../pillars/alpha-and-beta-method.md#the-three-portfolios) | Alpha and beta method, new portfolio review |
 | Real portfolio | What the portfolio actually holds; its return less the top-down portfolio's is alpha | [Alpha and beta method](../pillars/alpha-and-beta-method.md#the-three-portfolios) | Alpha and beta method |
 | Long-short book | The real portfolio's weights less the top-down portfolio's, which sum to zero within each sector | [Alpha and beta method](../pillars/alpha-and-beta-method.md#building-the-top-down-portfolio) | Alpha and beta method |
 
@@ -52,7 +50,7 @@ Each concept is defined in the chapter named under "Defined in", where the reaso
 | Material change | A change of strategy or benchmark, a merger or a change in dealing terms, reviewed as a launch | [New portfolio review](../pillars/new-portfolio-review.md#what-the-review-covers) | That chapter only |
 | Integrated view | One view that triages portfolios where signals across pillars combine, and reads what the firm is paid for | [Integrated view](../pillars/integrated-view.md) | Principles, what investment risk means, all pillars |
 | Firm's footprint | Holdings aggregated across portfolios, which do not net | [Integrated view](../pillars/integrated-view.md#the-firms-footprint) | Philosophy, how return is earned, market risk, liquidity risk, integrated view, alpha and beta |
-| What the firm is paid for | The split by strategy across all portfolios, unweighted, read on a set cycle and when market conditions call for it: whether each strategy's skill holds and where it is crowded | [Integrated view](../pillars/integrated-view.md#what-the-firm-is-paid-for) | How return is earned, what investment risk means |
+| What the firm is paid for | The split by strategy across all portfolios, unweighted, read on a set cycle and when market conditions call for it: whether each strategy's alpha holds and where it is crowded | [Integrated view](../pillars/integrated-view.md#what-the-firm-is-paid-for) | How return is earned, what investment risk means |
 
 ## Data integrity
 

@@ -54,9 +54,9 @@ other workflows feed it. It runs in ten steps:
 
 - **Attribution** separates the two [sources of return](../framework/01-return.md), using the [alpha and beta
   method](alpha-and-beta-method.md), and shows each beta line by the [return
-  generator](../framework/01-return.md#what-generates-return) that paid it: market risk premia or style
-  premia, with alpha read as skill. The generator tells the risk manager [how the return could
-  stop](../framework/01-return.md#how-does-each-generator-fail), which sets the question to put to the
+  generator](../framework/01-return.md#what-generates-return) that paid it: market risk premia or style premia; alpha is
+  read against selection skill, which only significance can confirm. The generator tells the risk manager [how the
+  return could stop](../framework/01-return.md#how-does-each-generator-fail), which sets the question to put to the
   portfolio manager.
 - **Daily brief.** The AI drills into each day's items through the analytics engine, in the prepare mode, and
   drafts what drove the return and where drift or an unintended bet is forming, with every figure from the day's run.
@@ -97,7 +97,7 @@ values below are illustrative and are not recommendations;** each risk function 
 | Ex-post tracking error | Outside the range the mandate terms imply | Too much or too little active risk taken | Exception |
 | Drawdown | Realised drawdown, absolute or relative, beyond its tolerance | Losses that end mandates | Exception |
 | Active share | Falling for several consecutive quarters | A portfolio moving towards its benchmark | Exception |
-| Source of return | A large share of gross excess return from unintended beta, over several periods | Returns from the wrong sources | Exception; a single period is a watch item |
+| Source of return | A large share of gross excess return from active beta in factors outside the confirmed mandate terms, over several periods | Returns from the wrong sources | Exception; a single period is a watch item |
 | Style consistency | Exposures outside the confirmed mandate terms | Style drift | Exception |
 | Overdue action | An agreed action past its due date | Follow-up that has stalled | Exception |
 
@@ -115,17 +115,16 @@ illustrative.**
 |---|---|
 | Fund | Fund G |
 | Excess return over benchmark before fees, last 12 months | 2.1% |
-| Split of the excess: unintended beta from currency, after its holding cost / alpha | 1.6% / 0.5% |
+| Split of the excess: active beta from currency, after its holding cost / alpha | 1.6% / 0.5% |
 | Return generator of the currency exposure | Market risk premium |
 | Currency in confirmed mandate terms | Not part of the stated strategy |
-| Currency tilt on record | None |
 | Average unhedged US dollar exposure | 14% of net assets |
 | Currency at the previous review (minutes) | Recorded as to be hedged |
 
-> Fund G returned 2.1% above its benchmark before fees over the last 12 months. Of that, 1.6% was unintended beta from
-> currency, which is not part of its stated strategy and has no tilt on record; alpha was 0.5%. The currency return is a
-> market risk premium, not skill. The fund held an average of 14% of net assets in unhedged US dollar exposure. The
-> minutes of the previous review record that the currency exposure would be hedged.
+> Fund G returned 2.1% above its benchmark before fees over the last 12 months. Of that, 1.6% was active beta from
+> currency, which is not part of its stated strategy; alpha was 0.5%. The currency return is a market risk premium, not
+> skill. The fund held an average of 14% of net assets in unhedged US dollar exposure. The minutes of the previous
+> review record that the currency exposure would be hedged.
 > *Question: The previous review recorded that the currency exposure would be hedged. Why is it still held, and is it
 > now intended?*
 
