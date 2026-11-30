@@ -74,13 +74,13 @@ Top-down return has two parts, according to whose call it was.
   the promise and earns no one credit.
 - **Active beta, the top-down calls.** The return the top-down portfolio adds to the benchmark portfolio: tilts, which
   are standing positions against the allocation; timing, which is changing exposure over time; and the beta the security
-  picks carry, since the top-down portfolio holds all of the real portfolio's exposure. It is one line, not split
-  between them. A pure stock picker still has sector and style positions, because the picks add up to them: a manager
-  who picks cheap small companies earns value and size premia, which are beta however the picks were made. Active beta
-  is attributed to whoever holds the portfolio's top-down decisions: a chief investment officer or an allocation
-  committee for an overlay, or the portfolio manager. Of any large exposure in it, the risk manager asks whether it was
-  meant: a value tilt in a growth portfolio is a question for the portfolio manager. Active beta is read against the
-  risk budget like any other bet, and an exposure outside the confirmed mandate terms fails the style check.
+  picks carry. It is one line, not split between them. A pure stock picker still has sector and style positions, because
+  the picks add up to them: a manager who picks cheap small companies earns value and size premia, which are beta
+  however the picks were made. Active beta is attributed to whoever holds the portfolio's top-down decisions: a chief
+  investment officer or an allocation committee for an overlay, or the portfolio manager. Of any large exposure in it,
+  the risk manager asks whether it was meant: a value tilt in a growth portfolio is a question for the portfolio
+  manager. Active beta is read against the risk budget like any other bet, and an exposure outside the confirmed mandate
+  terms fails the style check.
 
 Alpha is attributed to whoever selected the securities. A portfolio's active return is active beta plus alpha, after the
 cost of holding the beta.

@@ -33,7 +33,7 @@ make, which [decision rights](09-decision-rights.md) sets out. The two purposes 
 |---|---|---|---|
 | Before | **Construct** | Serve | What-ifs and marginal risk before the trade, on analyses the risk function owns and anyone can trace: what this position adds to risk and to time to sell, and what it crowds out of the budget |
 | During | **Oversee** | Challenge | Risk against budgets and limits, monitored daily; what matters is challenged with the portfolio manager and escalated where it stays unresolved |
-| After | **Assess** | Serve and challenge | Attribution after the period, at any level from a single bet to the whole firm: return split by source, beta included; return per unit of risk; and significance over several periods, which shows how far the result could be luck. The portfolio manager review puts the findings to the portfolio manager |
+| After | **Assess** | Serve and challenge | Attribution after the period, at any level from a single bet to the whole firm: return split into beta and alpha; return per unit of risk; and significance over several periods, which shows how far the result could be luck. The portfolio manager review puts the findings to the portfolio manager |
 
 ## How the work is done
 **Decisions, not departments.** A risk function is defined by the decisions it must make, not by titles, teams or who
@@ -45,11 +45,11 @@ how it is organised, is for each firm to decide, as [decision rights](09-decisio
 analyses, each independently: the investment function runs its own what-ifs and reads its own attribution, and the risk
 function owns the analyses and challenges what they show. The analytics engine computes every figure for every portfolio
 every day. People work with the AI, which investigates like an analyst: it reads the findings, chooses the next analysis
-from a governed list, runs it through the engine and reads the result, until the picture holds. When the picture holds,
-it drafts, and a person receives a finished case rather than a raw alert: they weigh it against the rest of the queue,
-check it against the facts, challenge it and decide, and are accountable for the decision. Every figure the AI reports
-traces to a recorded computation, and the AI never sets a rule. The AI adds breadth and depth, taking on for every item
-the small steps of reading, connecting and following up that were never worth a person's time, and weaving them into one
+from a governed list, runs it through the engine and reads the result, until the picture holds. Then it drafts, and a
+person receives a finished case rather than a raw alert: they weigh it against the rest of the queue, check it against
+the facts, challenge it and decide, and are accountable for the decision. Every figure the AI reports traces to a
+recorded computation, and the AI never sets a rule. The AI adds breadth and depth, taking on for every item the small
+steps of reading, connecting and following up that were never worth a person's time, and weaving them into one
 integrated web of signals, as [working with AI](06-working-with-ai.md) sets out. Every workflow is designed this way
 from the start.
 
