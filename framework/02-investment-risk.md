@@ -3,14 +3,12 @@
 ## The essentials
 **Investment risk** is the chance that a portfolio's outcome departs from what its mandate intends: a loss, a shortfall
 against its objective or benchmark, or an inability to meet calls on its cash. It arises from the investment decisions
-and how the portfolio is funded, not from how the firm operates.
+and from how the portfolio is funded. Risks that arise from how the firm operates are owned elsewhere, but what they do
+to a portfolio is still read against its mandate.
 
-**The mandate is the reference point:** risk is measured against the promise, in both directions: a portfolio that takes
-more risk than its mandate intends misses it, and so does one that takes far less. The three kinds of departure are
-distinct failures with distinct causes, and each maps to one pillar.
-
-**Three pillars:** three questions asked of one integrated web of signals, each serving decisions. They are a lens on
-the work, not a taxonomy of risks or a set of teams. Each pillar's question opens its own chapter.
+The mandate is the reference point, in both directions: a portfolio that takes more risk than its mandate intends misses
+the promise, and so does one that takes far less. The three kinds of departure are distinct failures with distinct
+causes, and each maps to one pillar.
 
 | Pillar | Outcome |
 |---|---|
@@ -18,18 +16,19 @@ the work, not a taxonomy of risks or a set of teams. Each pillar's question open
 | [Liquidity risk](../pillars/liquidity-risk.md) | Whether each portfolio can meet plausible calls on its cash in time and at a fair cost, and whether the tools for managing liquidity are ready if it cannot |
 | [Performance risk](../pillars/performance-risk.md) | Evidence of whether each portfolio is meeting its objective and whether its returns come from the sources its mandate describes |
 
-**The pillars connect:** the most damaging episodes pass through all three, and the [integrated
-view](../pillars/integrated-view.md) reads their signals as one web.
+The pillars are three questions asked of the same signals, each serving stages of the investment cycle; they are a lens
+on the work, not a taxonomy of risks or a set of teams. The most damaging episodes pass through all three, and the
+[integrated view](../pillars/integrated-view.md) reads their signals as one web.
 
 The rest of this chapter is the detail behind these points. The beliefs behind the definition are in the
 [philosophy](00-philosophy.md).
 
 ## Portfolios, funds and mandates
-The framework covers open-ended and closed-ended funds and segregated mandates, across benchmarked long-only, absolute
-return and other objective-based strategies, multi-asset, long-short and leveraged strategies, fixed income and credit,
-and funds of funds, which are read through to their holdings. It calls each a **portfolio**, and says fund or mandate
-only where the type matters. **The mandate** is the promise, whatever the vehicle: the objective, benchmark, style,
-limits, drawdown tolerance and dealing or withdrawal terms in the governing documents.
+The framework covers open-ended and closed-ended funds and segregated mandates, across strategies: benchmarked
+long-only, absolute return and other objective-based, multi-asset, long-short and leveraged, and fixed income and
+credit. Funds of funds are read through to their holdings. It calls each a **portfolio**, and says fund or mandate only
+where the type matters. **The mandate** is the promise, whatever the vehicle: the objective, benchmark, style, limits,
+drawdown tolerance and dealing or withdrawal terms in the governing documents.
 
 Three kinds of portfolio sit outside it:
 
@@ -67,11 +66,14 @@ At the boundary, and owned elsewhere:
 | Sustainability risk | Environmental, social and governance events that could lower a holding's value, and the portfolio's own sustainability commitments | Owned by a sustainability function; the pillars take its data as an input. |
 | Strategy capacity | How much money a strategy can run before its returns suffer | A decision about the investment business, owned by the chief investment officer; liquidity risk's figures and the integrated view's reading of what the firm is paid for are inputs. |
 
-A boundary is not a wall. Signals that matter to the owner of an adjacent risk, such as a holding flagged as unpriceable
-or a breach that may have a legal reading, are routed to that owner rather than resolved inside the pillar.
+A boundary is not a wall, and it runs both ways. Signals that matter to the owner of an adjacent risk, such as a holding
+flagged as unpriceable or a breach that may have a legal reading, are routed to that owner rather than resolved inside
+the pillar. And what an adjacent risk does to a portfolio, such as a trade error that changes its holdings or a
+counterparty default that cuts its value, is read in the pillars against the mandate, while the cause stays with its
+owner.
 
-A boundary divides decisions, not data or computation. The functions on either side work on the same analytics engine
-and read the same shared record under their own entitlements; what the table assigns is who decides, as [decision
+A boundary divides decisions, not data or computation. The functions on either side work on the same unified system and
+read the same shared record under their own entitlements; what the table assigns is who decides, as [decision
 rights](09-decision-rights.md#who-decides-what) sets out.
 
 ## The three pillars
@@ -83,7 +85,7 @@ The pillars overlap in data but not in question, and market and performance risk
 | **Lens** | What could happen, from today's holdings, absolute and relative | Calls on cash against what the portfolio can raise | What did happen, and whether the promise is kept |
 | **Stages served** | Construct, before a trade; Oversee, every day | Construct, before a trade; Oversee, every day | Oversee, every day; Assess, after a period |
 | **Data it rests on** | Holdings, market prices and factor exposures | Holdings, market depth and trading cost, dealing terms and investor flows | Returns, the benchmark or objective, and the holdings and exposures behind them |
-| **Covers** | Value at risk, expected shortfall and volatility; ex-ante tracking error and the risk budget; sensitivities; concentration; stress, reverse stress and the drawdown headroom they leave; pre-trade what-ifs; leverage; counterparty exposure | Time and cost to sell, leaving out encumbered assets; every call on cash the vehicle faces; redemption coverage; readiness of liquidity management tools; stale and unpriceable holdings | Outcome against benchmark, peers or objective; ex-post tracking error and realised drawdown; attribution, including the split between the [sources of return](01-return.md); active share and style drift; risk-adjusted returns |
+| **Covers** | Value at risk, expected shortfall and volatility; ex-ante tracking error and the risk budget; sensitivities; concentration; stress, reverse stress and the drawdown headroom they leave; pre-trade what-ifs; leverage; counterparty exposure | Time and cost to sell, leaving out encumbered assets; every call on cash the vehicle faces; redemption coverage; readiness of liquidity management tools; stale and unpriceable holdings | Outcome against benchmark, peers or objective; ex-post tracking error and realised drawdown; attribution, including the split of return into [beta and alpha](01-return.md); active share and style drift; risk-adjusted returns |
 | **Typical triggers** | A limit breach; a large move | Falling coverage; a large redemption or margin call | Significant underperformance |
 | **Main audience** | Risk managers and investment teams | Risk managers, fund boards | Investment teams, investment oversight |
 
