@@ -229,7 +229,7 @@ figure { margin: 0; }
       <figure class="stage" id="stage">
 
         <!-- 1 Core pattern: data in, engine computes against limits, AI drafts, then AI and risk manager work it through -->
-        <svg class="scene" viewBox="0 0 800 560" role="img" aria-label="Data flows into the analytics engine, which draws four charts, tracking error as a dial against its band and budget, VaR as a line against its limit, performance attribution as a waterfall and exposure as a donut, and triages an exception and a watch item. The AI investigates and drafts. The risk manager prioritises the exception, challenges a stock selection draft until the AI shows unintended value beta, then asks the AI to break VaR down and acknowledges it.">
+        <svg class="scene" viewBox="0 0 800 560" role="img" aria-label="Data flows into the analytics engine, which draws four charts, tracking error as a dial against its band and budget, VaR as a line against its limit, performance attribution as a waterfall and exposure as a donut, and triages an exception and a watch item. The AI investigates and drafts. The risk manager prioritises the exception, challenges a stock selection draft until the AI shows it is value beta, then asks the AI to break VaR down and acknowledges it.">
           <defs>
             <marker id="ah1-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--ink)"/></marker>
             <marker id="ah1-ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--ai)"/></marker>
@@ -309,18 +309,16 @@ figure { margin: 0; }
             <text class="fx fade" x="365" y="170" text-anchor="middle" style="--d:3.12s;font-size:18.5px">4.6%</text>
             <path class="ln draw fx" pathLength="1" d="M520 186 L542 182 L564 184 L586 176 L608 172 L630 170 L652 162 L674 156 L696 150 L718 142 L740 136" style="--d:2.82s;--t:0.84s"/>
             <!-- performance attribution: active return built up by source, as a waterfall -->
-            <rect class="f-washi grow fx" x="282" y="317" width="30" height="35" style="--d:3s"/>
-            <rect class="f-washi grow fx" x="327" y="296" width="30" height="21" style="--d:3.12s"/>
-            <rect class="f-washi grow fx" x="372" y="275" width="30" height="21" style="--d:3.24s"/>
-            <rect class="f-nez grow fx" x="427" y="275" width="30" height="77" style="--d:3.36s"/>
-            <path class="hair dash fx fade" d="M312 317 H327 M357 296 H372 M402 275 H427" style="--d:3.36s"/>
+            <rect class="f-washi grow fx" x="297" y="296" width="30" height="56" style="--d:3s"/>
+            <rect class="f-washi grow fx" x="357" y="275" width="30" height="21" style="--d:3.24s"/>
+            <rect class="f-nez grow fx" x="417" y="275" width="30" height="77" style="--d:3.36s"/>
+            <path class="hair dash fx fade" d="M327 296 H357 M387 275 H417" style="--d:3.36s"/>
             <path class="rule fx fade" d="M276 352 H463" style="--d:3s"/>
-            <text class="fx fade" x="442" y="270" text-anchor="middle" style="--d:3.42s;font-size:13px">+1.1%</text>
-            <text class="k fx fade" x="297" y="374" text-anchor="middle" style="--d:3s;font-size:13px">tilt</text>
-            <text class="k fx fade" x="342" y="374" text-anchor="middle" style="--d:3.12s;font-size:13px">unintended</text>
-            <text class="k fx fade" x="387" y="388" text-anchor="middle" style="--d:3.24s;font-size:13px">alpha</text>
-            <path class="hair fx fade" d="M387 362 V377" style="--d:3.24s"/>
-            <text class="k fx fade" x="442" y="374" text-anchor="middle" style="--d:3.36s;font-size:13px">total</text>
+            <text class="fx fade" x="432" y="270" text-anchor="middle" style="--d:3.42s;font-size:13px">+1.1%</text>
+            <text class="k fx fade" x="312" y="374" text-anchor="middle" style="--d:3s;font-size:13px">active beta</text>
+            <text class="k fx fade" x="372" y="388" text-anchor="middle" style="--d:3.24s;font-size:13px">alpha</text>
+            <path class="hair fx fade" d="M372 362 V377" style="--d:3.24s"/>
+            <text class="k fx fade" x="432" y="374" text-anchor="middle" style="--d:3.36s;font-size:13px">total</text>
             <!-- exposure: a donut by asset class -->
             <g transform="rotate(-90 610 306)">
               <circle class="fx fade" cx="610" cy="306" r="38" style="--d:3.36s;fill:none;stroke:var(--washi);stroke-width:16;stroke-dasharray:143.26 238.76"/>
@@ -446,12 +444,9 @@ figure { margin: 0; }
             <path class="hair" d="M530 232 H750"/>
             <text class="s" x="530" y="254" style="font-size:16.5px">After: active return +1.1%</text>
           </g>
-          <rect class="f-washi fx growx" x="530" y="268" width="83" height="16" style="--d:10s;--t:.5s"/>
-          <rect class="f-nez fx growx" x="613" y="268" width="50" height="16" style="--d:10.4s;--t:.5s"/>
+          <rect class="f-washi fx growx" x="530" y="268" width="133" height="16" style="--d:10s;--t:.5s"/>
           <rect class="f-beni fx growx" x="663" y="268" width="50" height="16" style="--d:10.8s;--t:.5s"/>
-          <text class="k fx fade" x="532" y="300" style="--d:10.2s;font-size:14.5px">tilt 0.5</text>
-          <path class="hair fx fade" d="M614 284 V306" style="--d:10.6s"/>
-          <text class="k fx fade" x="617" y="316" style="--d:10.6s;font-size:14.5px">unintended 0.3</text>
+          <text class="k fx fade" x="532" y="300" style="--d:10.2s;font-size:14.5px">active beta 0.8</text>
           <text class="k acc fx fade" x="666" y="300" style="--d:11s;font-size:14.5px">alpha 0.3</text>
           <text class="s fx rise" x="530" y="358" style="--d:11.4s;font-size:16.5px">Alpha 0.3 points, t-stat 0.8:</text>
           <text class="s fx rise" x="530" y="378" style="--d:11.6s;font-size:16.5px">not yet evidence of skill.</text>
@@ -650,7 +645,7 @@ figure { margin: 0; }
           <text class="s" x="30" y="52" style="font-size:16.5px">How much of a return is beta, how much is alpha, and who earned each part?</text>
           <g transform="translate(0 60)">
           <text class="s fx fade" x="40" y="34" style="--d:.2s;font-size:16.5px"><tspan font-weight="700" style="fill:var(--ink)">Top-down views</tspan> earn beta: return above the risk-free rate that an ETF or a future could deliver;</text>
-          <text class="s fx fade" x="40" y="56" style="--d:.5s;font-size:16.5px"><tspan font-weight="700" class="acc">Bottom-up selection</tspan> earns alpha: what is left once beta is carved out, paid by skill.</text>
+          <text class="s fx fade" x="40" y="56" style="--d:.5s;font-size:16.5px"><tspan font-weight="700" class="acc">Bottom-up selection</tspan> earns alpha: what is left once beta is carved out.</text>
 
           <path class="rule" d="M120 340 H720"/>
 
@@ -674,8 +669,7 @@ figure { margin: 0; }
           <text class="k fx fade" x="420" y="256" text-anchor="middle" style="--d:3.3s">carried: 8.0</text>
           <text class="hd fx fade" x="420" y="366" text-anchor="middle" style="--d:3.3s">Top-down portfolio</text>
           <text class="s fx fade" x="420" y="388" text-anchor="middle" style="--d:3.4s;font-size:15.5px">ETFs, futures and cash</text>
-          <text class="fx fade" x="420" y="412" text-anchor="middle" style="--d:3.5s;font-size:15px">Tilts, timing: who recorded them</text>
-          <text class="k fx fade" x="420" y="430" text-anchor="middle" style="--d:3.6s;font-size:14.5px">Unintended beta: nobody</text>
+          <text class="fx fade" x="420" y="412" text-anchor="middle" style="--d:3.5s;font-size:15px">Whoever holds the top-down calls</text>
 
           <!-- real portfolio: selection on top -->
           <path class="ln dash fx fade" d="M470 137.6 H590" style="--d:5s;stroke-width:1"/>
@@ -694,9 +688,6 @@ figure { margin: 0; }
           <text class="k fx fade" x="200" y="86" text-anchor="middle" style="--d:1.0s;font-size:14.5px">What did the mandate deliver?</text>
           <text class="k fx fade" x="420" y="86" text-anchor="middle" style="--d:3.0s;font-size:14.5px">What did the top-down calls add?</text>
           <text class="k fx fade" x="640" y="86" text-anchor="middle" style="--d:5.0s;font-size:14.5px">What did selection add?</text>
-          <text class="k fx fade" x="362" y="196" text-anchor="end" style="--d:4.5s;font-size:14px">tilt 0.7</text>
-          <text class="k fx fade" x="362" y="212" text-anchor="end" style="--d:4.6s;font-size:14px">timing 0.2</text>
-          <text class="k fx fade" x="362" y="228" text-anchor="end" style="--d:4.7s;font-size:14px">unintended 0.3</text>
           <path class="hair fx fade" d="M40 448 H760" style="--d:7s"/>
           <text class="t2 fx rise" x="400" y="478" text-anchor="middle" style="--d:7.2s">10.0 = 2.0 risk-free + 6.0 policy beta + 1.2 active beta + <tspan class="acc" font-weight="700">0.8 alpha</tspan></text>
 
@@ -864,7 +855,7 @@ figure { margin: 0; }
           <p id="stext">Every day the analytics engine takes in every portfolio’s data, computes every measure, checks
           each against its limit and triages what needs attention. The AI investigates what the engine found and
           drafts from it. The risk manager prioritises, taking the exception first, and works the flags through with
-          the AI: a challenged draft that turns stock selection into unintended value beta, then a breakdown that
+          the AI: a challenged draft that shows stock selection was value beta, then a breakdown that
           explains VaR near its limit.</p>
         </div>
       </div>
@@ -889,7 +880,7 @@ figure { margin: 0; }
   document.documentElement.classList.toggle('solo', solo);
   const SCENES = [
     { t: 'From data to judgement', i: 'Transparency', d: 29500,
-      p: 'Every day the analytics engine takes in every portfolio\u2019s data, computes every measure, checks each against its limit and triages what needs attention. The AI investigates what the engine found and drafts from it. The risk manager prioritises, taking the exception first, and works the flags through with the AI: a challenged draft that turns stock selection into unintended value beta, then a breakdown that explains VaR near its limit.' },
+      p: 'Every day the analytics engine takes in every portfolio\u2019s data, computes every measure, checks each against its limit and triages what needs attention. The AI investigates what the engine found and drafts from it. The risk manager prioritises, taking the exception first, and works the flags through with the AI: a challenged draft that shows stock selection was value beta, then a breakdown that explains VaR near its limit.' },
     { t: 'Why a risk function exists', i: 'Balance', d: 15500,
       p: 'A risk function challenges investment decisions against the mandate, and serves the investment function with insight into the risks it takes. The two purposes meet across the full investment cycle: before the trade, a what-if shows what a position adds; during, every reading is checked against its limit; after, attribution splits the return and shows how far alpha could be luck, and the risk manager challenges what it shows at the review. Independence is what makes the service credible.' },
     { t: 'One set of numbers', i: 'Trust', d: 14000,
@@ -897,7 +888,7 @@ figure { margin: 0; }
     { t: 'What risk watches', i: 'Connection', d: 15000,
       p: 'Market and liquidity risk serve Construct and Oversee; performance risk and the integrated view serve Oversee and Assess. Market risk looks forward from today\u2019s holdings, performance risk looks back at whether the promise is kept, and each forecast is tested against its outcome. On a stress day, calls of 15% of net assets are covered 1.6 times by what can be sold within 7 days. On one portfolio, a widening shortfall, rising outflows with falling coverage and rising concentration match the redemption spiral: the integrated view puts it first, before any pillar escalates.' },
     { t: 'Where return comes from', i: 'Attribution', d: 10000,
-      p: 'Two decisions drive the return: top-down views earn beta, bottom-up selection earns alpha. Three portfolios split it exactly. The benchmark portfolio holds the indices the mandate sets; its return above the risk-free rate is policy beta, which belongs to whoever set the mandate. The top-down portfolio holds ETFs, futures and cash carrying all the real portfolio\u2019s exposure; the increment to it is active beta, credited to whoever recorded each tilt or timing call, or to nobody. The real portfolio adds alpha, which belongs to whoever selected the securities.' },
+      p: 'Two decisions drive the return: top-down views earn beta, bottom-up selection earns alpha. Three stacked portfolios split it exactly. The benchmark portfolio holds the indices the mandate sets; its return above the risk-free rate is policy beta, chosen by whoever set the mandate. The top-down portfolio holds ETFs, futures and cash carrying all the real portfolio\u2019s exposure; the increment to it is active beta, attributed to whoever holds the top-down calls. The real portfolio adds alpha, attributed to whoever selected the securities.' },
     { t: 'When a limit breaks', i: 'Governance', d: 23000,
       p: 'A typical breach. The analytics engine detects, verifies and classifies it; the AI explains what the checks found, and the risk manager confirms. Under a governed rule the AI sends the routine notice, which the risk manager reviews the same day. The portfolio manager explains, the AI tests the explanation against the data, and the portfolio manager decides: rectify, or accept for a set period with the head of risk\u2019s approval. The engine tracks the rectification, and the risk manager reports the close to the head of risk.' },
     { t: 'Rebuilt around AI', i: 'Augmentation', d: 17000,
@@ -976,7 +967,7 @@ figure { margin: 0; }
     who(250, 116, 'AI', 12.3); say(116, 'Draft: the rise comes from stock selection.', 12.3);
     who(250, 139, 'Risk manager', 13.5); say(139, 'Challenge: check that against the factors.', 13.5, 's acc');
     who(250, 162, 'AI', 14.9); say(162, 'Rerun by factor: value went from 0.5 to 1.1 points.', 14.9);
-    say(184, 'No tilt is on record, so it is unintended beta.', 16.1);
+    say(184, 'So it is value beta, not stock selection.', 16.1);
     who(250, 206, 'Risk manager', 17.3); say(206, 'Ask the portfolio manager: was it intended?', 17.3, 't2', '19px');
     /* exchange B: VaR near its limit, broken down, acknowledged */
     el('path', { d: 'M250 224 H760', class: 'rule fx draw', pathLength: 1, style: '--d:13.44s' }, g);

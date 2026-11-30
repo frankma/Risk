@@ -39,23 +39,23 @@ an investable stand-in or cash serves as the benchmark portfolio, and the gap is
 The real portfolio's gross return is the benchmark portfolio's return plus the two increments, so no line is what a
 model leaves over.
 
-The top-down portfolio follows exposure as held, not as called. If it held only the calls on record, the beta that
+The top-down portfolio follows exposure as held, not as called. If it held only the top-down calls, the beta that
 security picks carry would stay in the last increment and be counted as alpha. Because it holds all of the real
-portfolio's exposure, the last increment is selection alone, and the record divides the increment before it.
+portfolio's exposure, the last increment is selection alone.
 
 ## The beta lines
-The [how return is earned](../framework/01-return.md#who-chose-each-part) chapter groups top-down return by
-whose call it was. The method keeps the decision-maker's branch as two lines, because timing needs its own skill test.
-Policy beta is the benchmark portfolio's return above the risk-free rate, and the other lines divide the increment from
-the benchmark portfolio to the top-down portfolio.
+Policy beta is the benchmark portfolio's return above the risk-free rate, and active beta is the increment from the
+benchmark portfolio to the top-down portfolio, after the cost of holding it. [How return is
+earned](../framework/01-return.md#who-chose-each-part) sets out whose call each is.
 
 | Line | What it is | Who decides |
 |---|---|---|
 | Policy beta | The return, above the risk-free rate, of the benchmark or strategic allocation in the governing documents | [Whoever set the mandate](../framework/01-return.md#who-chose-each-part) |
-| Tilts | Standing positions against that allocation, recorded when taken | Whoever recorded it |
-| Timing | The return from recorded changes in exposure over time | Whoever recorded it |
-| Unintended beta | Any exposure with no record that anyone chose it, including price drift | Nobody |
+| Active beta | The return the top-down portfolio adds to the benchmark portfolio: tilts, timing and the beta the security picks carry, as one line | Whoever holds the portfolio's top-down decisions |
 | Cost of holding beta | The return of the top-down portfolio's instruments less the return of the indices they track | Nobody |
+
+Active beta is shown by factor and by the generator that paid it, so that the risk manager can ask of each large
+exposure whether it was meant.
 
 **The cost of holding beta** exists because ETFs charge fees and futures carry roll and financing costs, while the
 indices behind the benchmark portfolio cost nothing, so a top-down portfolio that copied the benchmark exactly would
@@ -72,9 +72,9 @@ removes its exposures. Because this step uses the real portfolio's own sector we
 selection and interaction effects of an attribution. For bonds, the buckets are maturity, rating and sector, and the
 book holds the issues chosen within them.
 
-**A worked example.** Take one sector, where the benchmark portfolio holds 16% of net assets and the real portfolio
-20%, a tilt on record. The sector index holds X at 15%, Y at 10% and the rest at 75%. The top-down portfolio holds 20%
-in an ETF on the sector index, shown here by what is inside it. (The figures are illustrative.)
+**A worked example.** Take one sector, where the benchmark portfolio holds 16% of net assets and the real portfolio 20%.
+The sector index holds X at 15%, Y at 10% and the rest at 75%. The top-down portfolio holds 20% in an ETF on the sector
+index, shown here by what is inside it. (The figures are illustrative.)
 
 | Security | Benchmark portfolio | Top-down portfolio | Real portfolio | Real less top-down | Return |
 |---|---|---|---|---|---|
@@ -84,20 +84,20 @@ in an ETF on the sector index, shown here by what is inside it. (The figures are
 | **Total** | **16.0%** | **20.0%** | **20.0%** | **0.0%** | |
 | **Return from the sector** | **0.87%** | **1.09%** | **1.25%** | **0.16%** | |
 
-Of the real portfolio's 5.0% in X, 2.4% is the benchmark's, 0.6% is the tilt's and 2.0% is the manager's selection. The
-book, real less top-down, sums to zero within the sector.
+Of the real portfolio's 5.0% in X, 2.4% is the benchmark's, 0.6% is the top-down portfolio's larger sector weight and
+2.0% is the manager's selection. The book, real less top-down, sums to zero within the sector.
 
-**The book's exposures.** Zero net weight is not zero exposure. In the example above, X has a market beta of 1.3 and Y
-a market beta of 0.8, so the book has a net market beta of 0.01 (2.0% × 1.3 less 2.0% × 0.8). The top-down portfolio
-takes that exposure on as index futures worth 1% of net assets. With the market up 5%, the futures earn 0.05%, which
-leaves the book and joins beta. No call is on record for it, so it is unintended beta. (The figures are illustrative,
-and leave out the cost of holding the instruments.)
+**The book's exposures.** Zero net weight is not zero exposure. In the example above, X has a market beta of 1.3 and Y a
+market beta of 0.8, so the book has a net market beta of 0.01 (2.0% × 1.3 less 2.0% × 0.8). The top-down portfolio takes
+that exposure on as index futures worth 1% of net assets. With the market up 5%, the futures earn 0.05%, which leaves
+the book and joins beta. It is active beta, though no top-down call chose it. (The figures are illustrative, and leave
+out the cost of holding the instruments.)
 
 | Portfolio | Return from the sector | Increment | Line |
 |---|---|---|---|
 | Benchmark portfolio | 0.87% | 0.87% | Risk-free return and policy beta |
-| Top-down portfolio, bucket weights | 1.09% | +0.22% | Tilt, on record |
-| Top-down portfolio, with the book's exposures | 1.14% | +0.05% | Unintended beta |
+| Top-down portfolio, bucket weights | 1.09% | +0.22% | Active beta, from sector weights |
+| Top-down portfolio, with the book's exposures | 1.14% | +0.05% | Active beta, from the book's exposures |
 | **Real portfolio** | **1.25%** | **+0.11%** | **Alpha** |
 
 The risk-free return is taken out on the whole benchmark portfolio, not sector by sector: a benchmark portfolio that
@@ -109,8 +109,8 @@ amount of the real portfolio's exposure.
 
 **Each factor carries one generator tag.** The equity market, rates, spreads and currency are market risk premia, and a
 sector or country index takes the tag of the market it is a slice of. Value, momentum, size, carry and a basket of less
-liquid securities are style premia. The tag changes no line of the split. It groups the beta lines, so that policy beta,
-tilts, timing and unintended beta can each be shown by the generator that paid them.
+liquid securities are style premia. The tag changes no line of the split. It groups the beta lines, so that policy beta
+and active beta can each be shown by the generator that paid them.
 
 The book's return divides into exposure times factor return, which the top-down portfolio carries, and specific return,
 which is alpha. This joins the two attribution splits in the [philosophy](../framework/00-philosophy.md#2-drill-in).
@@ -128,17 +128,17 @@ Each day, within [attribution reporting](performance-risk.md#workflows-in-this-p
 the split reconciles: the benchmark portfolio's return and the two increments must add up to the real portfolio's gross
 return. A split that does not reconcile is an exception and is not drafted.
 
-The analytics engine compares the top-down portfolio's positions with the benchmark portfolio, the confirmed mandate
-terms and the tilts and timing calls on record. The risk manager's judgement on unintended beta is noted beside the line
-and does not change it. The book's return is shown separately for names held and names not held.
+The analytics engine compares the top-down portfolio's positions with the benchmark portfolio and the confirmed mandate
+terms. The risk manager's judgement on whether an exposure was meant is noted beside the line and does not change it.
+The book's return is shown separately for names held and names not held.
 
 The **trading effect** is the gap between the portfolio's actual return and the return of its start-of-day holdings:
 trading cost, and the gains and losses from trading during the day. A booked book charges it by trade tag. A derived
 book charges any net change in a bucket's weight to beta and the rest to alpha, which is approximate. The cost of trades
 forced by redemptions or other calls on cash stays where it lands, because those trades cannot be reliably identified.
 
-A large share of gross excess return from unintended beta, over several periods, fires the [source-of-return
-rule](performance-risk.md#materiality-and-exceptions).
+A large share of gross excess return from active beta in factors outside the confirmed mandate terms, over several
+periods, fires the [source-of-return rule](performance-risk.md#materiality-and-exceptions).
 
 ## Booked or derived
 Two routes apply the same split; on the booked route, hedge error stays in alpha.
@@ -148,7 +148,7 @@ Two routes apply the same split; on the booked route, hedge error stays in alpha
 | Form | The top-down portfolio is held as a beta book beside an alpha book, with each trade tagged to one | The top-down portfolio is kept on paper, and the long-short book is computed from the portfolio's holdings |
 | Suits | Portfolios that can short | Portfolios that cannot short or do not book separately |
 | Evidence | Of each selection decision: each short was chosen | Of the manager's selection over several periods: labelled an estimate, with names held and not held shown apart |
-| Weakness | A tilt can be tagged as selection | Most shorts are names nobody considered; an underweight cannot exceed the top-down weight |
+| Weakness | A top-down position can be tagged as selection | Most shorts are names nobody considered; an underweight cannot exceed the top-down weight |
 
 **Hedge error is the exception to the as-held rule.** On the booked route the top-down portfolio is the beta book as
 booked, so exposure that the alpha book fails to hedge stays in the alpha line. The regression test still runs on the
@@ -162,13 +162,9 @@ a label rather than evidence, so both routes pass the same test.
 On either route, the construction is on record before the period starts: the benchmark portfolio, the risk-free rate,
 the buckets, the instrument inside each, the factor list and each factor's generator tag decide how much return counts
 as policy beta and as alpha, and which generator the rest is read against. They are [governed
-parameters](../framework/08-controls.md#governed-parameters), owned by the risk function and
-versioned. A factor joins the list only if an ETF or a future can hold it at the portfolio's size and a stated cost, and
-a change applies from its effective date. Weights still move during the period, but a tilt or timing call counts only if
-recorded when taken. A call made in a committee is recorded from its minutes: the AI extracts the decision-maker, the
-size and the date of the meeting, linked to the passage, and the risk manager confirms it. The call counts from the
-date of the meeting where the minutes reached the documents domain within a set number of business days of it, and
-otherwise from the date they were received. The window is a governed parameter.
+parameters](../framework/08-controls.md#governed-parameters), owned by the risk function and versioned. A factor joins
+the list only if an ETF or a future can hold it at the portfolio's size and a stated cost, and a change applies from its
+effective date.
 
 ## The test and its limits
 *It fails* when the construction is chosen after the result, or alpha carries exposure to a declared factor. *The test:*

@@ -98,7 +98,7 @@ decides whether to add one.
 - **The risk function owns the analyses.** What each one computes, how it is validated and when it changes are the risk
   function's decisions, so a self-served figure is the same figure the risk manager sees.
 - **The risk function challenges what they show.** A what-if that crowds out the budget, or an attribution that shows
-  unintended beta, is challenged in the pillar workflows whether or not the investment team ran it.
+  beta the mandate did not intend, is challenged in the pillar workflows whether or not the investment team ran it.
 - **Figures from elsewhere are evidence to test.** A figure the investment team brings that the analytics engine did not
   compute is tested as any explanation is, and is never stated as a fact.
 - **No risk staff report to the investment line.** A risk manager may be colocated with an investment team, and still

@@ -20,11 +20,11 @@ rights](framework/09-decision-rights.md)). Its recurring work answers three ques
 The pillars connect, and the [integrated view](pillars/integrated-view.md) reads them together.
 
 ## How return is earned
-Fundamentally, a portfolio's return is driven by two decisions: top-down views on which markets to hold, how much and
-for how long, and bottom-up selection of the securities within them. Loosely, top-down views earn beta: any return above
-the risk-free rate that an ETF or a future could have delivered, paid by market and style premia. Bottom-up
-selection earns alpha: the return left once beta is carved out, paid by skill. Performance risk dissects each
-portfolio's return along this line; see [how return is earned](framework/01-return.md).
+Fundamentally, two decisions drive a portfolio's return: top-down investment views on which markets to hold, how much
+and for how long, and bottom-up security selection within them. Loosely, top-down views earn beta: any return above the
+risk-free rate that an ETF or a future could have delivered, paid by market and style premia. Bottom-up selection earns
+alpha: the return left once beta is carved out. Performance risk splits each portfolio's return into beta and alpha; see
+[how return is earned](framework/01-return.md).
 
 ## The core pattern
 **The analytics engine computes, the AI interprets and narrates, a person judges.**
