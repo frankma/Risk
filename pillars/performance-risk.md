@@ -5,18 +5,18 @@
 
 **Oversee, every day:** the analytics engine tracks every portfolio's realised return, risk and drawdown, tests its
 exposures against the confirmed [mandate terms](performance-risk.md#mandate-terms) and triages what needs attention. The
-AI drills into each item and drafts a daily brief, so the risk manager and the investment team see each day what
-drove the return and where style drift or unintended bets are forming. The risk manager prioritises, and what matters
-goes into the next review.
+AI investigates each item and drafts a daily brief, so the risk manager and the investment team see each day what drove
+the return and where style drift or unintended bets are forming. The risk manager prioritises, and what matters goes
+into the next review.
 
-**Assess, after a period:** attribution splits each portfolio's return by source, and the analytics engine triages the
-period's issues. The AI investigates them, with what was agreed at earlier reviews, and drafts a challenge pack, each
-question linked to its evidence. The risk manager prioritises the agenda and runs the portfolio manager review on
-evidence independent of the portfolio manager; the AI tests each explanation against the data, and agreed actions are
-tracked until closed.
+**Assess, after a period:** attribution splits each portfolio's return by decision, by factor and into beta and alpha,
+and significance over several periods shows how far a result could be luck. The analytics engine triages the period's
+issues, and the AI investigates them and drafts a challenge pack: questions for the portfolio manager, each linked to
+its evidence. The risk manager sets the agenda and runs the review on evidence independent of the portfolio manager; the
+AI tests each explanation against the data, and agreed actions are tracked until closed.
 
-**Both halves count:** a portfolio that beats its benchmark through an exposure its mandate does not describe is not
-delivering what was promised, and the success may not last.
+**Good result, wrong source:** a portfolio that beats its benchmark through an exposure its mandate does not describe
+has delivered the excess return, but not in the way it was promised, and the success may not last.
 
 **Where it connects:** [market risk](market-risk.md)'s tracking error and risk budget exceptions feed the challenge
 pack, and its forecasts are tested against what is realised here; underperformance often comes before redemptions, which
@@ -27,7 +27,7 @@ pack, and its forecasts are tested against what is realised here; underperforman
 | Workflow | Cadence | Output | Used by | For which decision |
 |---|---|---|---|---|
 | Portfolio manager review | Quarterly | Challenge pack, minutes, actions | Risk manager | What must be explained |
-| Attribution reporting | Monthly | Return by source | Risk manager | Whether returns come from intended sources |
+| Attribution reporting | Monthly | Return by decision, by factor and into beta and alpha | Risk manager | Whether returns come from intended sources |
 | Daily brief | Daily | What drove the day's return; drift and unintended bets as they form | Risk manager, investment team | What to take into the next review |
 | Realised risk and drawdown | Daily | Ex-post tracking error; drawdown, absolute and relative | Risk manager | Whether the portfolio runs beyond its promise |
 | Peer comparison | Monthly | Position against peers | Investment oversight | Whether the outcome is competitive |
@@ -50,16 +50,16 @@ other workflows feed it. It runs in ten steps:
 | 9 | Edit and agree the minutes and actions | Risk manager |
 | 10 | Track follow-ups; raise an overdue action as an exception, for the risk manager to add to the watch list | Analytics engine |
 
-- **Attribution** separates the two [sources of return](../framework/01-return.md), using the [alpha and beta
-  method](alpha-and-beta-method.md), and shows each beta line by the [return
-  generator](../framework/01-return.md#what-generates-return) that paid it: market risk premia or style premia; alpha is
-  read against selection skill, which only significance can confirm. The generator tells the risk manager [how the
-  return could stop](../framework/01-return.md#how-does-each-generator-fail), which sets the question to put to the
+- **Attribution** splits return by decision (allocation and selection), by factor and, through the [alpha and beta
+  method](alpha-and-beta-method.md), into [beta and alpha](../framework/01-return.md), and shows each beta line by the
+  [return generator](../framework/01-return.md#what-generates-return) that paid it: market risk premia or style premia;
+  alpha is read against selection skill, which only significance can confirm. The generator tells the risk manager [how
+  the return could stop](../framework/01-return.md#how-does-each-generator-fail), which sets the question to put to the
   portfolio manager.
-- **Daily brief.** The AI drills into each day's items through the analytics engine, in the prepare mode, and
-  drafts what drove the return and where drift or an unintended bet is forming, with every figure from the day's run.
-  The risk manager and the investment team read the same brief, and what the risk manager judges to matter goes
-  into the next challenge pack.
+- **Daily brief.** The AI investigates each day's items through the analytics engine, in the prepare mode, and drafts
+  what drove the return and where drift or an unintended bet is forming, with every figure from the day's run. The risk
+  manager and the investment team read the same brief, and what the risk manager judges to matter goes into the next
+  challenge pack.
 - **The watch list** holds the portfolios whose issues have not been resolved. It is a single list for the firm, owned
   by the risk function, to which this pillar and the [integrated view](integrated-view.md) both add portfolios.
   Investment oversight uses it to decide escalation, and an escalated portfolio goes to the risk committee, as [limits
@@ -76,21 +76,23 @@ structured terms, each linked to the passage it came from, including the provisi
 The analytics engine checks them against a list of the terms each type of portfolio is expected to have, so that a term
 the AI missed shows as a gap to resolve rather than as nothing to confirm. The risk manager confirms the terms. Where
 the documents state no drawdown tolerance, the risk manager proposes one from what the mandate intends, the head of risk
-approves it, and it is recorded as a term like any other. The analytics engine
-then tests holdings and exposures against the confirmed terms and flags style drift and unintended bets. For a hard
-limit, compliance's coded rule is the master reading: the extracted limit is reconciled to it, and a difference is
-routed to compliance, not settled by the risk manager. The risk function owns the objective and style terms, which
-compliance does not code, once the risk manager has confirmed them. For a new portfolio, the terms are first extracted
-and confirmed in the [new portfolio review](new-portfolio-review.md).
+approves it, and it is recorded as a term like any other. The analytics engine then tests holdings and exposures against
+the confirmed terms and flags style drift and unintended bets. For a hard limit, compliance's coded rule is the master
+reading: the extracted limit is reconciled to it, and a difference is routed to compliance, not settled by the risk
+manager. The risk function owns the objective and style terms, which compliance does not code, once the risk manager has
+confirmed them. For a new portfolio, the terms are first extracted and confirmed in the [new portfolio
+review](new-portfolio-review.md).
 
 ## Materiality and exceptions
-An **exception** is a reading that has crossed a rule's threshold, and a **watch item** an early sign that has not. Each
-rule is a [governed parameter](../framework/08-controls.md#governed-parameters). **The example
-values below are illustrative and are not recommendations;** each risk function sets its own.
+The statuses are those of [market risk](market-risk.md#materiality-and-exceptions): a **breach** is a reading beyond a
+limit, an **exception** is any reading the rules flag for attention today, and a **watch item** is a reading beyond an
+early warning, or a pattern worth watching. Each rule is a [governed
+parameter](../framework/08-controls.md#governed-parameters). **The example values below are illustrative and are not
+recommendations;** each risk function sets its own.
 
 | Kind of rule | Example (illustrative) | What it catches | What it gives |
 |---|---|---|---|
-| Significant shortfall | Cumulative shortfall net of fees against benchmark or objective that is large against tracking error: a t-statistic below a set level, such as -2 | Missing the promise by more than noise | Exception |
+| Significant shortfall | Cumulative shortfall net of fees against benchmark or objective, both significant, with a t-statistic below a set level such as -2, and larger than a set size | Missing the promise by more than noise, and by enough to matter | Exception |
 | Shortfall not yet significant | A shortfall over the rolling window, on both short windows, or in several consecutive periods | A shortfall that may become significant | Watch item |
 | Ex-post tracking error | Outside the range the mandate terms imply | Too much or too little active risk taken | Exception |
 | Drawdown | Realised drawdown, absolute or relative, beyond its tolerance | Losses that end mandates | Exception |
@@ -107,7 +109,7 @@ that the review starts from what was agreed last time.
 ## What the AI drafts
 The AI drafts each item of the challenge pack. Every number in the draft appears in the facts beside it, so the
 [grounding check](../framework/08-controls.md#the-grounding-check) would pass. **The fund and figures are
-illustrative.**
+illustrative.** Fund G is an exception under the source-of-return rule.
 
 | Fact | Value |
 |---|---|
@@ -121,8 +123,8 @@ illustrative.**
 
 > Fund G returned 2.1% above its benchmark before fees over the last 12 months. Of that, 1.6% was active beta from
 > currency, which is not part of its stated strategy; alpha was 0.5%. The currency return is a market risk premium, not
-> skill. The fund held an average of 14% of net assets in unhedged US dollar exposure. The minutes of the previous
-> review record that the currency exposure would be hedged.
+> selection skill. The fund held an average of 14% of net assets in unhedged US dollar exposure. The minutes of the
+> previous review record that the currency exposure would be hedged.
 > *Question: The previous review recorded that the currency exposure would be hedged. Why is it still held, and is it
 > now intended?*
 
@@ -163,14 +165,17 @@ as it forms rather than at the end of a quarter.
 
 Beside every information ratio, the **t-statistic** shows how much of it could be noise: the ratio times the square root
 of the number of years measured. At an information ratio of 0.5 it takes about 16 years to reach a t-statistic of 2.
-Showing it on every report keeps one good period from being read as skill.
+Showing it on every report keeps one good period from being read as skill. The statistic assumes returns that are
+independent from one period to the next; overlapping windows and many portfolios tested at once make false alarms more
+likely, so it is evidence to weigh, not proof.
 
 The same statistic tests a shortfall: the cumulative shortfall over a window, divided by the tracking error scaled to
 the window's length. A shortfall is **significant** when the statistic falls below a set level, illustrated here as -2,
-on the rolling window or any longer one. A count of losing periods throws away the size of each shortfall, and a manager
-with real skill still loses in many periods, so a run of periods gives a watch item and only significance gives an
-exception. For a portfolio with an objective and no benchmark, the shortfall is set against the volatility of its return
-over the objective.
+on the rolling window or any longer one; it gives an exception only when it is also larger than a set size, so that it
+matters as well as being more than noise. A count of losing periods throws away the size of each shortfall, and a
+manager with real skill still loses in many periods, so a run of periods gives a watch item and only significance gives
+an exception. For a portfolio with an objective and no benchmark, the shortfall is set against the volatility of its
+return over the objective.
 
 ### Benchmarks and peer groups
 A benchmark decides every relative figure, so it is tested before it is used and reviewed while it is used. A sound
@@ -197,23 +202,23 @@ effective date. The same applies to linking the lines of the [alpha and beta
 split](alpha-and-beta-method.md#the-test-and-its-limits) over longer periods.
 
 ### Where the measures are weak
-| Measure | Where it is weak | How the function tests it |
+| Measure | Where it is weak, and which way it errs | How the function tests it |
 |---|---|---|
-| Attribution | Depends on the model and benchmark chosen | Comparing methods; testing the benchmark as above |
-| Relative return | Short periods are noisy | Several windows; significance by the t-statistic; runs of periods as a watch only |
-| Ex-post tracking error | Depends on the window; noisy over short ones | Several windows; comparison with ex-ante from market risk |
+| Attribution | Depends on the model and benchmark chosen; it errs either way | Comparing methods; testing the benchmark as above |
+| Relative return | Short periods are noisy; it errs either way | Several windows; significance by the t-statistic; runs of periods as a watch only |
+| Ex-post tracking error | Depends on the window, and is noisy over short ones; it errs either way | Several windows; comparison with ex-ante from market risk |
 | Risk-adjusted ratios | Rare large losses are understated until they happen | Reading them beside drawdown and stress |
-| Peer comparison | Peer groups can be poorly matched or flattered by survivors | Membership criteria and a survivorship check |
-| Factor exposures | Depend on the baskets and the estimated betas | Comparing with a regression on portfolio returns |
+| Peer comparison | Peer groups can be poorly matched, and survivors overstate the group's return | Membership criteria and a survivorship check |
+| Factor exposures | Depend on the baskets and the estimated betas; they err either way | Comparing with a regression on portfolio returns |
 | Challenge packs and minutes | A pack can put weight on the wrong source of return; minutes can be only as complete as the risk manager's notes | A sample reviewed against the facts, the record and the notes; seeded packs with a wrong source of return |
 | Extracted mandate terms | The AI can miss or misread a term, which would make every later test wrong | Confirmation by the risk manager before the terms are used; the list of expected terms, which shows a missed term as a gap |
 
 ## Controls and measures specific to this pillar
 The general [controls](../framework/08-controls.md) apply in full. This pillar adds five.
 
-- **Mandate terms are confirmed before use.** Extracted terms are not tested against until the risk manager confirms
-  them and every expected term is found or resolved, each term links to its source passage, and a change to the
-  documents triggers re-extraction with the differences shown.
+- **Mandate terms are confirmed before use.** No test runs against extracted terms until the risk manager confirms them
+  and every expected term is found or resolved, each term links to its source passage, and a change to the documents
+  triggers re-extraction with the differences shown.
 - **Evidence is independent.** The challenge pack is built from the risk function's own data, not from material the
   portfolio manager supplies.
 - **Questions are chosen by the risk manager.** Drafted questions are proposals; the risk manager decides what to ask.
@@ -237,7 +242,7 @@ influence matters most here, because the purpose of the review is to change what
 
 ## Sources
 - Grinold, R. and Kahn, R. (2000). *Active Portfolio Management*, 2nd edition. McGraw-Hill. Ex-post tracking error, the
-  information ratio and its significance as evidence of skill.
+  information ratio and its significance as evidence, not proof, of skill.
 - Brinson, G., Hood, L. and Beebower, G. (1986). Determinants of Portfolio Performance. *Financial Analysts Journal*.
   Attribution by decision into allocation and selection.
 - Cremers, M. and Petajisto, A. (2009). How Active Is Your Fund Manager? A New Measure That Predicts Performance.
