@@ -14,10 +14,11 @@ where the same alpha runs through many portfolios. It informs the chief investme
 capacity and the product range.
 
 **Why it is needed:** the pillars are connected by nature: they read one portfolio, its holdings and its investors, so a
-move in one travels to the others. A wrong call, top-down or bottom-up, or an exposure nobody chose, brings
-underperformance; underperformance prompts redemptions; redemptions are met by selling the most liquid assets; and what
-remains is more concentrated and more volatile. Read pillar by pillar, each signal looks moderate and no single workflow
-escalates; read as one web, the cycle shows.
+move in one travels to the others. A wrong call, top-down or bottom-up, or an exposure nobody chose, can bring
+underperformance; underperformance can prompt redemptions; redemptions are met by selling the most liquid assets; and
+what remains is more concentrated and more volatile. Read pillar by pillar, each signal looks moderate and no single
+workflow escalates; read as one web, the combination shows. It shows that signals combine, not that one caused another:
+the risk manager judges whether they are connected.
 
 ## What the view reads
 The view reads every rule in each pillar's table: [market risk](market-risk.md#materiality-and-exceptions), [liquidity
@@ -42,7 +43,7 @@ difficulty.
 
 | Pattern | Chain of signals |
 |---|---|
-| Redemption spiral | Shortfall, at watch or significant → rising outflows → falling coverage → rising concentration |
+| Redemption spiral | Shortfall, at watch or exception → rising outflows → falling coverage → rising concentration |
 | Hidden illiquidity | Stale or unpriceable holdings + volatility below its usual range; steady return as context |
 | Concentrated and hard to sell | Rising issuer or sector concentration + rising time or cost to sell those holdings |
 | Drift under pressure | Style drift or falling active share + rising outflows |
@@ -50,7 +51,7 @@ difficulty.
 
 **The redemption spiral** is the self-reinforcing cycle described at the top; outflows concentrated in a few
 distributors can stand in for rising outflows. Because relative return is read every day over a rolling window, the
-first link can appear at watch as soon as a shortfall forms, rather than only once it is significant. Its early links
+first link can appear at watch as soon as a shortfall forms, rather than only once it is an exception. Its early links
 are in performance and liquidity, its later links in market risk.
 
 **Hidden illiquidity** is a combination in which one signal makes others look better than they are. Holdings whose
