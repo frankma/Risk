@@ -4,32 +4,34 @@
 **Liquidity risk** asks whether a portfolio can meet every call on its cash, in time and at a fair cost, without
 disadvantaging the investors who stay.
 
-**Construct, before a trade:** [market risk](market-risk.md)'s what-if reads this pillar's time to sell and redemption
-coverage, so a trade that would weaken coverage shows before it is made, on the same numbers for everyone.
+**Construct, before a trade:** on the unified system, [market risk](market-risk.md)'s what-if also shows what a trade
+does to this pillar's time to sell and redemption coverage, so a trade that would weaken coverage shows before it is
+made.
 
 **Oversee, every day:** the analytics engine measures every portfolio's liquidity and triages what needs attention, and
 it runs a stress test on the day an event fires a trigger, not when the calendar says so. The AI reads redemption
-notices into events, investigates each item and drafts the narrative. The risk manager prioritises, judges what matters
+notices into events, investigates each item and drafts an explanation. The risk manager prioritises, judges what matters
 and recommends when a liquidity management tool should be used; the tool's named owner decides.
 
 **A fair cost:** the investors who stay must not bear the cost of others leaving, and liquidity management tools are the
 means. A segregated mandate has no other investors to protect: its calls are the one client's withdrawals and planned
 cash needs.
 
-**Where it connects:** [market risk](market-risk.md) raises the time and cost of selling, underperformance in
-[performance risk](performance-risk.md) often comes before redemptions, and the [integrated view](integrated-view.md)
-reads them together.
+**Where it connects:** concentration in [market risk](market-risk.md) raises the time and cost of selling,
+underperformance in [performance risk](performance-risk.md) often comes before redemptions, and the [integrated
+view](integrated-view.md) reads them together.
 
 ## Workflows in this pillar
 
 | Workflow | Cadence | Output | Used by | For which decision |
 |---|---|---|---|---|
-| Liquidity monitoring and stress tests | Daily; on events | Coverage, stress results | Risk manager | Whether to act |
+| Liquidity monitoring and stress tests | Daily; on events | Coverage, stress results | Risk manager | Whether to recommend a liquidity tool |
 | Redemption and cash-call monitoring | Daily | Flows, margin and other calls against the portfolio's history | Risk manager | Whether calls are unusual |
-| Investor and distributor concentration | Daily | Largest holders' shares | Risk manager | Whether it is too high |
+| Investor and distributor concentration | Daily | Largest holders' shares | Risk manager | Whether the largest holders could break coverage |
 | Liquidity tool readiness | Quarterly | Readiness of each tool | Risk manager, fund board | Whether tools can be used |
 | Board reporting | Monthly | Decision paper; the period's results in the shared record | Fund board | Whether liquidity is adequate |
 | Stale or unpriceable holdings | Daily | Flagged holdings | Pricing owner | Whether prices need challenge |
+| Firm's footprint | Daily | The firm's share of each issue and of each market's daily volume | Integrated view | Where the firm could not sell without moving the price |
 
 Liquidity monitoring and stress testing is the flagship. It runs in eleven steps:
 
@@ -40,7 +42,7 @@ Liquidity monitoring and stress testing is the flagship. It runs in eleven steps
 | 3 | Read each redemption notice into an event, linked to the notice | AI |
 | 4 | Confirm the event | Risk manager |
 | 5 | Run the stress test when an event trigger fires, with the analyses set for the trigger's rule | Analytics engine |
-| 6 | Follow up where the findings point further; draft the narrative | AI |
+| 6 | Follow up where the findings point further; draft an explanation | AI |
 | 7 | Grounding check on every draft | Analytics engine |
 | 8 | Review each triggered portfolio; recommend on liquidity tools | Risk manager |
 | 9 | Draft the facts of the board's decision paper, with the period's results and events linked to the shared record | AI |
@@ -49,39 +51,40 @@ Liquidity monitoring and stress testing is the flagship. It runs in eleven steps
 
 - **Monitoring of redemptions, other calls and concentration** feeds it: these are the sources of the triggers that run
   the stress test.
+- **Liquidity tool readiness.** A tool is ready when the governing documents provide for it, the operations to apply it
+  have been tested, and the decision to use it has a named owner and a process. The AI extracts each tool's provisions
+  with the [mandate terms](performance-risk.md#mandate-terms), and the risk manager confirms them.
 - **Board reporting** draws on the period's monitoring and is not a separate exercise.
+- **Stale or unpriceable holdings** are shown against the measures that rest on them.
 - **Investigations.** Between triggers, the risk manager can ask what a redemption of a given size, or the loss of a
   named distributor, would do to a portfolio's coverage. The AI runs the stress test through the analytics engine with
   those parameters and reports the result with the run behind it, as set out in [working with
   AI](../framework/06-working-with-ai.md#three-modes-of-working).
 - **Before a trade.** The [pre-trade what-if](market-risk.md#workflows-in-this-pillar) reads this pillar's time to sell
   and redemption coverage.
-- **Stale or unpriceable holdings** are shown against the measures that rest on them.
-- **Liquidity tool readiness.** A tool is ready when the governing documents provide for it, the operations to apply it
-  have been tested, and the decision to use it has a named owner and a process. The AI extracts each tool's provisions
-  with the [mandate terms](performance-risk.md#mandate-terms), and the risk manager confirms them.
 - **The firm's footprint.** The daily run computes the firm's share of each issue and of each market's daily volume for
   the [firm's footprint](integrated-view.md#the-firms-footprint).
 
 ## Materiality and exceptions
-An **exception** in this pillar is a reading that has crossed a rule's threshold, and a **watch item** is a reading
-drifting towards one. A rule marked as a trigger also runs the stress test for that portfolio the same day. Each rule is
-a [governed parameter](../framework/08-controls.md#governed-parameters). **The example values
+The statuses are those of [market risk](market-risk.md#materiality-and-exceptions): a **breach** is a reading beyond a
+limit, an **exception** is any reading the rules flag for attention today, and a **watch item** is a reading beyond an
+early warning, or a pattern worth watching. A rule marked as a trigger also runs the stress test for that portfolio the
+same day. Each rule is a [governed parameter](../framework/08-controls.md#governed-parameters). **The example values
 below are illustrative and are not recommendations;** each risk function sets its own.
 
-| Kind of rule | Example (illustrative) | What it catches | Trigger |
-|---|---|---|---|
-| Redemption coverage | Unencumbered liquid assets that can be raised within the limit's horizon, below a set multiple of the stressed calls on cash due within it | Portfolios that may not meet their calls | No |
-| Large redemption | A single redemption above a set share of net assets | Events that change the profile | Yes |
-| Margin and collateral calls | Calls under stress above a set share of unencumbered liquid assets | Derivative positions draining liquidity | Yes |
-| Flows against history | Net outflows outside the portfolio's usual range | Unusual investor behaviour | No |
-| Investor and distributor concentration | One investor or distributor above a set share of the portfolio | Dependence on few investors or distributors | Yes |
-| Market liquidity | Time or cost to sell rising above a set level | Assets becoming harder to sell | Yes |
-| Stale or unpriceable | No price change for a set number of trading days | Holdings whose value is uncertain | No |
+| Kind of rule | Example (illustrative) | What it catches | What it gives | Trigger |
+|---|---|---|---|---|
+| Redemption coverage | Unencumbered liquid assets that can be raised within the limit's horizon, below a set multiple of the stressed calls on cash due within it | Portfolios that may not meet their calls | Breach below a hard or internal limit; watch item below the early warning set above it | No |
+| Large redemption | A single redemption above a set share of net assets | Events that change the profile | Exception | Yes |
+| Margin and collateral calls | Calls under stress above a set share of unencumbered liquid assets | Derivative positions draining liquidity | Exception | Yes |
+| Flows against history | Net outflows outside the portfolio's usual range | Unusual investor behaviour | Watch item | No |
+| Investor and distributor concentration | One investor or distributor above a set share of the portfolio | Dependence on few investors or distributors | Exception | Yes |
+| Market liquidity | Time or cost to sell rising above a set level | Assets becoming harder to sell | Exception | Yes |
+| Stale or unpriceable | No price change for a set number of trading days | Holdings whose value is uncertain | Watch item, routed to the owner of pricing | No |
 
-The analytics engine triages exceptions before watch items: portfolios with coverage below its limit come first, then
-portfolios with a fired trigger, then other exceptions, then watch items. Stale and unpriceable holdings are also listed
-separately and routed to the owner of pricing.
+The analytics engine triages breaches of the coverage limit first, then portfolios with a fired trigger, then other
+exceptions, then watch items. Stale and unpriceable holdings are also listed separately and routed to the owner of
+pricing.
 
 Where the governing documents or regulation set a liquidity limit, it is a [risk-measured hard
 limit](../framework/04-limits-and-escalation.md#where-limits-come-from): the risk function monitors it, a breach must be
@@ -91,7 +94,9 @@ lifecycle](../framework/04-limits-and-escalation.md#the-breach-lifecycle).
 
 ## What the AI drafts
 Every number in the draft appears in the facts beside it, so the [grounding
-check](../framework/08-controls.md#the-grounding-check) would pass. **The fund and figures are illustrative.**
+check](../framework/08-controls.md#the-grounding-check) would pass. **The fund and figures are illustrative.** Fund D is
+an exception, for the redemption that fired the large-redemption trigger; coverage stays above its limit, so there is no
+breach.
 
 | Fact | Value |
 |---|---|
@@ -129,7 +134,8 @@ the portfolio sold its most liquid holdings first, which is the "fair cost" in t
 **Coverage has a horizon.** Assets that take a month to sell do not cover a call due in two days, so coverage compares
 what can be raised within a period with the calls due within it. It is shown over several horizons, illustrated here as
 1 day, 1 week and 1 month. The internal limit applies at the horizon that matches the portfolio's dealing frequency,
-notice period and settlement period, because that is how long the portfolio has to pay.
+notice period and settlement period, because that is how long the portfolio has to pay; every horizon stays visible, so
+a shortfall at another one is seen even where no limit applies.
 
 ### Time and cost to sell
 | Choice | Options | Trade-off |
@@ -143,7 +149,8 @@ reduced under stress; cost as half the bid-offer spread plus a market-impact ter
 trade's size relative to daily volume, scaled by the holding's volatility.
 
 ### Calls on cash
-The calls a portfolio could face are built from three scenarios, and **the worst of the three binds**:
+The calls a portfolio could face are built from three scenarios, and **the worst of the three binds**: coverage is
+tested against the largest, not their sum, because the three overlap:
 
 - **The portfolio's own history:** the largest outflows it has seen over a set horizon.
 - **Behaviour by investor type:** stressed outflows applied by type of investor.
@@ -174,15 +181,15 @@ Two further calls are counted in every scenario, because they arrive whatever in
   reflects the whole firm's sale.
 
 ### Where the measures are weak
-| Measure | Where it is weak | How the function tests it |
+| Measure | Where it is weak, and which way it errs | How the function tests it |
 |---|---|---|
-| Time and cost to sell | Volumes and costs worsen under stress, when redemptions rise | Comparison with trading in stressed periods |
-| Market-impact model | Impact depends on who else is selling | Comparison with the cost of past large sales |
-| Scenarios for calls on cash | Investor behaviour differs from the assumption | Comparison with realised flows |
-| Redemption coverage | Outflows and market stress tend to arrive together | Scenarios that stress both sides at once |
-| Margin and collateral calls | Calls rise with the market moves that cut liquidity | One market shock applied to margin and to liquidity together |
-| Any measure using prices | Stale prices make holdings look stable | Stale flags; sale prices against prior prices |
-| AI narratives | A narrative can be accurate and still understate how urgent a position is | Severity words fixed to the computed state by the grounding check; how risk managers edit the narratives; a sample checked against the full stress results |
+| Time and cost to sell | Volumes and costs worsen under stress, when redemptions rise; figures on normal volumes understate both | Comparison with trading in stressed periods |
+| Market-impact model | Impact depends on who else is selling; when many sell at once it understates the cost | Comparison with the cost of past large sales |
+| Scenarios for calls on cash | Investor behaviour differs from the assumption; it errs either way, and understates in a run | Comparison with realised flows |
+| Redemption coverage | Outflows and market stress arrive together, so coverage on either alone overstates it | Scenarios that stress both sides at once |
+| Margin and collateral calls | Calls rise with the market moves that cut liquidity, so treating them apart understates the strain | One market shock applied to margin and to liquidity together |
+| Any measure using prices | Stale prices make holdings look stable, understating volatility and the cost to sell | Stale flags; sale prices against prior prices |
+| AI explanations | An explanation can be accurate and still understate how urgent a position is | Severity words fixed to the computed state by the grounding check; how risk managers edit the explanations; a sample checked against the full stress results |
 
 ## Controls and measures specific to this pillar
 The general [controls](../framework/08-controls.md) apply in full. This pillar adds three.
@@ -200,7 +207,7 @@ measure captures the new capability directly.
 
 | Dimension | Measure for this pillar |
 |---|---|
-| Speed | Time from a notice's arrival, or another triggering event, to a stress result and narrative |
+| Speed | Time from a notice's arrival, or another triggering event, to a stress result and explanation |
 | Speed | Working days from period end to signed-off decision paper |
 | Capacity | Portfolios with a current liquidity view |
 | Quality | Events assessed late or not at all; parallel-run agreement on coverage |
