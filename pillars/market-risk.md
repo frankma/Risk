@@ -4,20 +4,19 @@
 **Market risk** asks whether a portfolio carries the risk its mandate intends, within the range it allows, and how much
 it could lose.
 
-**Construct, before a trade:** everyone sees the same numbers, and the logic behind them is an open book. A what-if
-shows what a proposed trade adds to risk, to the budget and to time to sell, whoever runs it, and the portfolio manager
-makes a risk-informed call, so that the trade adds no risk that was not intended.
+**Construct, before a trade:** on the unified system, everyone sees the same numbers, and the logic behind them is an
+open book. A what-if, whoever runs it, shows what a proposed trade adds to risk, to the budget and to time to sell. The
+portfolio manager then makes a risk-informed call, taking on only intended risk.
 
-**Oversee, every day:** the analytics engine measures every portfolio and triages what needs attention. The AI
-investigates each item and drafts an explanation. The risk manager prioritises, judges what matters and challenges the
-portfolio manager where it does, on the same items both read in the [shared
+**Oversee, every day:** the analytics engine measures every portfolio and, because every loss estimate is a model, runs
+it through the scenarios that would break its mandate, then triages what needs attention. The AI investigates each item
+and drafts an explanation. The risk manager prioritises, judges what matters and challenges the portfolio manager where
+it does, on the same items both read in the [shared
 record](../framework/05-principles.md#7-hand-over-judgement-not-documents).
 
 **Where it connects:** the pillar's forward-looking measures have realised counterparts in [performance
 risk](performance-risk.md), and its signals feed [liquidity risk](liquidity-risk.md) and the [integrated
 view](integrated-view.md).
-
-The rest of this chapter is the detail behind these points.
 
 ## Workflows in this pillar
 
@@ -25,12 +24,13 @@ The rest of this chapter is the detail behind these points.
 |---|---|---|---|---|
 | Daily monitoring and exceptions | Daily | Triaged queue, explained | Risk manager | What to escalate or query |
 | Risk budget review | Daily use; monthly review | Budget use against realised return, by bet | Risk manager | Which bets to challenge |
-| Risk committee review | Monthly | Each portfolio's risk profile in the shared record; a decision paper | Risk committee | Whether profiles fit appetite |
-| Stress and scenario testing | Daily run; library reviewed monthly and on events | Stress losses by portfolio | Risk committee | Whether tolerable |
+| Risk committee review | Monthly | Each portfolio's risk profile in the shared record; a decision paper | Risk committee | Whether each profile fits its mandate |
+| Stress and scenario testing | Daily run; library reviewed monthly and on events | Stress losses by portfolio | Risk committee | Whether each mandate can bear the losses |
 | Pre-trade what-ifs | On request | What a proposed trade adds to risk and to time to sell | Investment team, risk manager | Whether and how much to trade |
 | Counterparty exposure monitoring | Daily | Exposure against limits | Risk manager | Whether to reduce exposure |
 | New instrument review | On request | How it is measured | Risk manager, investment team | Whether it can be held |
 | Ad hoc queries | On request | Answers on exposures and risk | Investment team, risk manager | Positioning decisions |
+| Firm's footprint | Daily | Holdings totalled across portfolios by issuer, counterparty and factor, which do not net | Integrated view | Where the firm is crowded |
 
 Daily monitoring is the flagship: it runs most often, and most of the other workflows draw on what it computes. It
 runs in eight steps:
@@ -49,6 +49,12 @@ runs in eight steps:
 The portfolio manager reads each signed-off item on their portfolios in the shared record, with a question where the
 risk manager has one.
 
+- **Risk budget review.** Allots ex-ante tracking error to the portfolio's bets and reads what each bet uses against the
+  return it has earned, which performance risk measures. The budget carries no limit of its own: the daily check is of
+  ex-ante tracking error against its range. Each month, a bet that uses a large share of the budget is tested on its
+  cumulative return against the risk it has used, and a bet whose return is
+  [significantly](performance-risk.md#windows-and-significance) below zero is challenged: the portfolio manager resizes
+  it, cuts it or explains why it stays.
 - **Risk committee review.** The committee reads the month's exceptions and their resolution in the shared record, and
   receives a decision paper for what it must decide, as in the [redesign method's worked
   example](../framework/07-redesign-method.md#worked-example-a-monthly-risk-and-performance-report).
@@ -72,16 +78,11 @@ risk manager has one.
 - **The firm's footprint.** The daily run totals holdings across portfolios by issuer, counterparty and factor for the
   [firm's footprint](integrated-view.md#the-firms-footprint). These totals do not net.
 
-**The risk budget review** allots ex-ante tracking error to the portfolio's bets and reads what each bet uses against
-the return it has earned, which performance risk measures. The budget carries no limit of its own: the daily check is of
-ex-ante tracking error against its range. Each month, a bet that uses a large share of the budget is tested on its
-cumulative return against the risk it has used. A bet whose return is
-[significantly](performance-risk.md#windows-and-significance) below zero is challenged: the portfolio manager resizes
-it, cuts it or explains why it stays.
-
 ## Materiality and exceptions
-An exception is a reading that has crossed a limit or another rule's threshold, and a watch item is a reading
-approaching one. Every portfolio is checked in full against every rule.
+A **breach** is a reading beyond a limit. An **exception** is any reading the rules flag for attention today: a breach,
+or, within the limits, a move or level worth investigating, such as a sudden one-day rise in VaR. A **watch item** is a
+reading beyond an early warning, or a pattern worth watching, such as a reading near its limit for several days. Every
+portfolio is checked in full against every rule.
 
 The queue comes from a small number of kinds of rule, each owned and versioned as a [governed
 parameter](../framework/08-controls.md#governed-parameters). **The example values below are
@@ -110,10 +111,10 @@ reported to compliance the same day, as [limits and escalation](../framework/04-
 lifecycle](../framework/04-limits-and-escalation.md#the-breach-lifecycle): the AI may send a notice a governed rule
 covers, and the risk manager reviews it the same day.
 
-**Triage.** Breaches come first, then the other exceptions, then early warnings, then persistence. Within a tier, items
-are ordered by size relative to the threshold, and a portfolio with several items comes above a portfolio with one. The
-triage rule is itself a governed parameter, because it decides what the risk manager reads first; what to act on first
-is then the risk manager's call.
+**Triage.** Breaches come first, then the other exceptions, then watch items, those beyond an early warning before
+persistence. Within a tier, items are ordered by size relative to the threshold, and a portfolio with several items
+comes above a portfolio with one. The triage rule is itself a governed parameter, because it decides what the risk
+manager reads first; what to act on first is then the risk manager's call.
 
 **Shared with performance risk.** Ex-ante tracking error and risk budget exceptions also go into the next challenge pack
 in [performance risk](performance-risk.md), where the portfolio manager answers them.
@@ -151,21 +152,23 @@ risk](../framework/02-investment-risk.md#scope-and-boundaries).
 | Choice | Options | Trade-off |
 |---|---|---|
 | Method | Historical simulation, parametric, Monte Carlo | Historical keeps the shape of past moves but only those moves; parametric is fast and smooth but thin in the tail; Monte Carlo is flexible but rests on the model behind it |
-| Confidence and horizon | For example 99% over one day, or 97.5% | Higher confidence says more about the tail and is noisier; a longer horizon needs scaling or overlapping periods |
+| Confidence and horizon | For example 99% over one day for value at risk, or 97.5% for expected shortfall | Higher confidence says more about the tail and is noisier; a longer horizon needs scaling or overlapping periods |
 | Lookback and weighting | A short window, a long window, a long window with gradual decay | A short window reacts fast and jitters; a long window is stable and slow; decay sits between |
 | Expected shortfall | Alongside value at risk, or instead of it | Sees the tail beyond the threshold, but needs more data to estimate |
 | Stressed period | A separate measure on a fixed period of stress | Keeps a stressed view when the recent window is calm |
 
 **Illustrative setup** (not a recommendation): historical simulation; 1-day 99% value at risk alongside 97.5% expected
 shortfall; a long window with gradual decay, the same as the betas use, so the measure moves when markets or positions
-move rather than when an old day drops out; and a separate value at risk on a fixed stressed period.
+move rather than when an old day drops out (belief 7); and a separate value at risk on a fixed stressed period.
 
 ### Factors
 The risk function chooses the factor model behind ex-ante tracking error and the risk decomposition, and the analytics
-engine runs it. Its factors are the [declared factor list](alpha-and-beta-method.md) of the alpha and beta method, or
-map to it, many to one where needed, and carry the same generator tags. Risk by factor and return by factor then line
-up, so the risk budget review can set what each bet uses beside what it earns, and one set of factors explains any
-period's return and change in risk ([connection](../framework/00-philosophy.md#3-connection)).
+engine runs it. Tracking error is divided among factors and positions under a named convention, such as Euler
+allocation, so that the shares sum to the whole; anything that does not reconcile is shown, not absorbed. Its factors
+are the [declared factor list](alpha-and-beta-method.md) of the alpha and beta method, or map to it, many to one where
+needed, and carry the same generator tags. Risk by factor and return by factor then line up, so the risk budget review
+can set what each bet uses beside what it earns, and one set of factors explains any period's return and change in risk
+([connection](../framework/00-philosophy.md#3-connection)).
 
 **Exposures are computed once** in the daily run, for this pillar and for the [alpha and beta
 method](alpha-and-beta-method.md#computing-the-split). A direct measure is used where one exists: duration for rates,
@@ -177,18 +180,19 @@ proxy under the [proxy policy](../framework/03-data-integrity.md#proxies), such 
 illustrative.)
 
 ### Backtesting
-A backtest is judged against what the chosen design implies, stated before the test.
+A backtest is judged against what the chosen design implies, stated before the test. An **exceedance** is a day whose
+loss is larger than value at risk.
 
-- **A long lookback is built to be stable,** so breaches cluster when conditions change. Clustering is expected and
-  recorded, and does not by itself lead to recalibration. The judgement is the count of breaches over a long period
+- **A long lookback is built to be stable,** so exceedances cluster when conditions change. Clustering is expected and
+  recorded, and does not by itself lead to recalibration. The judgement is the count of exceedances over a long period
   against the number expected, read in zones set in advance, for example green, amber and red.
-- **A short, responsive measure is built to adapt,** so for it clustered breaches are a failure, and the backtest adds a
-  check that breaches are independent of each other.
+- **A short, responsive measure is built to adapt,** so for it clustered exceedances are a failure, and the backtest
+  adds a check that exceedances are independent of each other.
 - **Expected shortfall** is checked against the average of the losses beyond value at risk.
 
-A stable measure is paired with a responsive one. Value at risk on the long window carries the limits; volatility on a
-short window is the early sign that conditions are changing, through the rule on readings outside the portfolio's
-usual range.
+A stable measure is paired with a responsive one (belief 7). Value at risk on the long window carries the limits;
+volatility on a short window is the early sign that conditions are changing, through the rule on readings outside the
+portfolio's usual range.
 
 ### Stress and reverse stress
 - **The library** holds historical episodes, hypothetical scenarios and sensitivity shocks to single factors, and is
@@ -231,16 +235,16 @@ for how far it could grow before the next collateral call. It includes the count
 borrowers of lent securities, net of the collateral they have posted. The internal limit applies to the total.
 
 ### Where the measures are weak
-| Measure | Where it is weak | How the function tests it |
+| Measure | Where it is weak, and which way it errs | How the function tests it |
 |---|---|---|
-| VaR and expected shortfall | Regime changes; losses beyond the tail | Backtesting judged against the design, as above |
-| Ex-ante tracking error | Model and factor choice; regime changes | Comparison with ex-post tracking error from performance risk |
-| Sensitivities | Large moves; non-linear positions such as options | Comparison with full revaluation |
-| Estimated betas | Estimation noise; short histories | Comparison with a regression on portfolio returns |
-| Jump to default | The recovery rate assumed | Comparison with recoveries in past defaults |
-| Stress tests | Scenarios nobody thought of | Review of the library against current conditions |
-| Scenario fill-in | Correlations shift in stress, so factors filled in from past co-movement can be wrong | Comparison with co-movement in past stressed periods |
-| All measures | Thinly traded or stale-priced holdings | Flags from [liquidity risk](liquidity-risk.md) |
+| VaR and expected shortfall | Regime changes and losses beyond the tail; after a calm period it understates risk | Backtesting judged against the design, as above |
+| Ex-ante tracking error | Model and factor choice; when correlations rise in stress it understates active risk | Comparison with ex-post tracking error from performance risk |
+| Sensitivities | Large moves and non-linear positions; a linear reading understates losses on short options and overstates them on long ones | Comparison with full revaluation |
+| Estimated betas | Estimation noise and short histories; they err either way, more for securities with little history | Comparison with a regression on portfolio returns |
+| Jump to default | The recovery rate assumed; recoveries fall when defaults come in waves, so it understates the loss then | Comparison with recoveries in past defaults |
+| Stress tests | Scenarios nobody thought of; the library can only understate | Review of the library against current conditions |
+| Scenario fill-in | Correlations rise in stress, so factors filled in from calmer co-movement understate joint losses | Comparison with co-movement in past stressed periods |
+| All measures | Thinly traded or stale-priced holdings understate volatility and exposure | Flags from [liquidity risk](liquidity-risk.md) |
 | AI explanations | Weight on the wrong driver, even when every number is correct | How often and how much risk managers edit the drafts; a sample reviewed against the full decomposition; seeded drafts with a wrong driver |
 
 ## Controls and measures specific to this pillar
@@ -261,12 +265,12 @@ and capacity matter most here.
 | Capacity | Portfolios reviewed in depth per day |
 | Quality | Issues found late, for example a limit breach first noticed by someone else |
 | Influence | Issues raised with portfolio managers and actions taken |
-| Pillar-specific | Share of drafts that needed substantive edits; backtesting breaches within expectation |
+| Pillar-specific | Share of drafts that needed substantive edits; backtesting exceedances within expectation |
 
 ## Sources
 - Basel Committee on Banking Supervision (1996). *Supervisory Framework for the Use of "Backtesting" in Conjunction with
   the Internal Models Approach to Market Risk Capital Requirements.* The green, amber and red zones for reading a count
-  of breaches.
+  of exceedances.
 - International Organization of Securities Commissions (2019). *Recommendations for a Framework Assessing Leverage in
   Investment Funds.* Gross and net exposure, with derivatives converted to the equivalent position in the underlying.
 - Jorion, P. (2006). *Value at Risk: The New Benchmark for Managing Financial Risk*, 3rd edition. McGraw-Hill. Value at
@@ -276,8 +280,8 @@ and capacity matter most here.
 - Grinold, R. and Kahn, R. (2000). *Active Portfolio Management*, 2nd edition. McGraw-Hill. Ex-ante tracking error and
   allotting active risk to bets.
 - Kupiec, P. (1995). Techniques for Verifying the Accuracy of Risk Measurement Models. *Journal of Derivatives*.
-  Counting value at risk breaches against the number expected.
-- Christoffersen, P. (1998). Evaluating Interval Forecasts. *International Economic Review*. Testing whether breaches
+  Counting value at risk exceedances against the number expected.
+- Christoffersen, P. (1998). Evaluating Interval Forecasts. *International Economic Review*. Testing whether exceedances
   are independent of each other as well as correct in number.
 - Acerbi, C. and Tasche, D. (2002). On the Coherence of Expected Shortfall. *Journal of Banking and Finance*. Expected
   shortfall as the average loss beyond the threshold.

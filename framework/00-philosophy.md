@@ -15,8 +15,6 @@ With the figures shared, the risk function's true value lies in **insight**: out
 condenses each portfolio into the few that matter, drills into where its risk and return come from, and connects the
 risk taken to the return earned.
 
-The rest of this chapter is the detail behind these points.
-
 ## Why a risk function exists
 - **Challenge.** An independent test, for the firm's governance and its clients, of whether the investment decisions in
   every portfolio take the risks its mandate intends, in the size it can bear. Where they do not, the function puts the

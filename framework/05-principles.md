@@ -18,8 +18,7 @@ workflow as it stands. The unit of change is the workflow, not the task.
 judging what matters, bringing clarity to the risks being taken, challenging with evidence and deciding what the system
 flags.
 
-The rest of this chapter is the detail behind these points. [Working with AI](06-working-with-ai.md) follows with how
-people and the AI work together.
+[Working with AI](06-working-with-ai.md) follows with how people and the AI work together.
 
 ## Seven principles
 ### 1. Redesign, don't insert

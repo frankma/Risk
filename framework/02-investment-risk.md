@@ -20,8 +20,7 @@ The pillars are three questions asked of the same signals, each serving stages o
 on the work, not a taxonomy of risks or a set of teams. The most damaging episodes pass through all three, and the
 [integrated view](../pillars/integrated-view.md) reads their signals as one web.
 
-The rest of this chapter is the detail behind these points. The beliefs behind the definition are in the
-[philosophy](00-philosophy.md).
+The beliefs behind the definition are in the [philosophy](00-philosophy.md).
 
 ## Portfolios, funds and mandates
 The framework covers open-ended and closed-ended funds and segregated mandates, across strategies: benchmarked

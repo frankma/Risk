@@ -22,8 +22,6 @@ delivering what was promised, and the success may not last.
 pack, and its forecasts are tested against what is realised here; underperformance often comes before redemptions, which
 [liquidity risk](liquidity-risk.md) and the [integrated view](integrated-view.md) read.
 
-The rest of this chapter is the detail behind these points.
-
 ## Workflows in this pillar
 
 | Workflow | Cadence | Output | Used by | For which decision |

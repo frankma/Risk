@@ -18,8 +18,6 @@ such as omission or a wrong driver, a person does.
 notice or close a breach that came from a data break, and a person reviews each the same day. It never decides what
 matters, writes a recommendation or changes a governed parameter.
 
-The rest of this chapter is the detail behind these points.
-
 ## Three modes of working
 | Mode | What starts it | What the AI does | What the person does |
 |---|---|---|---|

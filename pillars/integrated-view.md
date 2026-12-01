@@ -19,8 +19,6 @@ underperformance; underperformance prompts redemptions; redemptions are met by s
 remains is more concentrated and more volatile. Read pillar by pillar, each signal looks moderate and no single workflow
 escalates; read as one web, the cycle shows.
 
-The rest of this chapter is the detail behind these points.
-
 ## What the view reads
 The view reads every rule in each pillar's table: [market risk](market-risk.md#materiality-and-exceptions), [liquidity
 risk](liquidity-risk.md#materiality-and-exceptions) and [performance

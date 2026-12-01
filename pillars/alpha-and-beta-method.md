@@ -16,7 +16,7 @@ replicate joins the list, tagged with the [return generator](../framework/01-ret
 that pays it.
 
 This chapter is a companion to [how return is earned](../framework/01-return.md) and [performance
-risk](performance-risk.md); the rest of it is the detail behind these points.
+risk](performance-risk.md).
 
 ## Scope and basis
 The split runs on publicly traded holdings and on gross returns: after trading and financing costs, before fees.

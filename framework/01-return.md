@@ -15,8 +15,6 @@ the top-down portfolio is active beta, and the increment from the top-down portf
 Each call can then be judged on its merits and attributed to its decision-maker. The [alpha and beta
 method](../pillars/alpha-and-beta-method.md) shows how the three portfolios are built and the split computed.
 
-The rest of this chapter is the detail behind these points.
-
 ## What are the two sources?
 Every part of a portfolio's gross return, after trading and financing costs and before fees, lands in exactly one place
 in this breakdown, apart from the risk-free return, the cost of holding beta and holdings that are not publicly traded.
