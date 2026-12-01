@@ -17,8 +17,6 @@ recorded opinion and can escalate to the risk committee.
 limits, data and a liquidity profile that fits its dealing terms are in place before launch. The review starts as soon
 as draft documents exist and closes the gaps before the first client money arrives.
 
-The rest of this chapter is the detail behind these points.
-
 ## What the review covers
 - **New open-ended and closed-ended funds.**
 - **New segregated mandates.**

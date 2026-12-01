@@ -23,8 +23,6 @@ number of people who hold them changes. A small firm has one person, often in a 
 line, with the analytics engine and the AI doing the work; a large firm has a dedicated team under one head of risk.
 Every right is named, because one that is not falls in practice to the portfolio manager, and then there is no check.
 
-The rest of this chapter is the detail behind these points.
-
 ## What defines the risk function
 The function has two [purposes](00-philosophy.md#why-a-risk-function-exists): to challenge investment decisions against
 the mandate, and to serve the investment function with insight into the risks it takes. Each rests on something

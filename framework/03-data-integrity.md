@@ -17,8 +17,6 @@ prioritises the breaks and decides whether the day's measures run, wait or run m
 Each domain has a named owner responsible for its quality and for correcting it at source; in a larger firm this is
 often a dedicated data team.
 
-The rest of this chapter is the detail behind these points.
-
 ## What the analytics engine reads
 The analytics engine computes from the same domains for every portfolio, whatever its vehicle or strategy. Documents,
 the last domain, are read by the AI.

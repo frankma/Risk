@@ -20,8 +20,6 @@ cash needs.
 [performance risk](performance-risk.md) often comes before redemptions, and the [integrated view](integrated-view.md)
 reads them together.
 
-The rest of this chapter is the detail behind these points.
-
 ## Workflows in this pillar
 
 | Workflow | Cadence | Output | Used by | For which decision |

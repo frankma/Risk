@@ -23,8 +23,6 @@ method](07-redesign-method.md), not added after the workflow is live.
 **Who owns them:** the risk function designs and owns the controls, under independent validation that covers the tools
 it builds in-house as well as its AI steps, and can then remove its own manual checks on that basis.
 
-The rest of this chapter is the detail behind these points.
-
 ## The grounding check
 The grounding check enforces the principle that [a number that cannot be reproduced is
 rejected](05-principles.md#3-a-number-that-cannot-be-reproduced-is-rejected). Every number in a piece of generated text

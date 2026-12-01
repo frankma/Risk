@@ -17,8 +17,6 @@ rectify it, or accept it for a set period with the head of risk's approval.
 **Escalation has an end:** where the risk manager disagrees with the decision, the risk committee decides and its
 decision binds. What it cannot resolve goes to the executive committee, and the board is the last resort.
 
-The rest of this chapter is the detail behind these points.
-
 ## Where limits come from
 Limits come in three layers, and the first has two kinds.
 

@@ -118,8 +118,9 @@ Each concept is defined in the chapter named under "Defined in", where the reaso
 
 | Concept | What it is | Defined in | Used by |
 |---|---|---|---|
-| Exception | A reading that has crossed a limit or another rule's threshold | [Each pillar's rules](../pillars/market-risk.md#materiality-and-exceptions) | Controls, integrated view |
-| Watch item | A reading approaching a limit or threshold, or an early sign that has not crossed one | [Each pillar's rules](../pillars/market-risk.md#materiality-and-exceptions) | Integrated view |
+| Breach | A reading beyond a limit; it starts the breach lifecycle | [Each pillar's rules](../pillars/market-risk.md#materiality-and-exceptions) | Limits and escalation, every pillar |
+| Exception | Any reading the rules flag for attention today: a breach, or, within the limits, a move or level worth investigating | [Each pillar's rules](../pillars/market-risk.md#materiality-and-exceptions) | Controls, integrated view |
+| Watch item | A reading beyond an early warning, or a pattern worth watching, such as a reading near its limit for several days | [Each pillar's rules](../pillars/market-risk.md#materiality-and-exceptions) | Integrated view |
 | Triage | The analytics engine sorts every reading into tiers under governed rules, breaches first, and decides what reaches the queue and in what order | [Market risk](../pillars/market-risk.md#materiality-and-exceptions) | Every workflow, integrated view, controls |
 | Queue | What a person reviews instead of everything: the triaged exceptions and watch items, each investigated by the AI | [Principles](05-principles.md#4-the-system-checks-everything-people-judge-the-exceptions) | Market risk, redesign method |
 | Prioritise | The risk manager's choice of what in the queue to act on first, with context no rule captures | [Principles](05-principles.md#what-the-risk-manager-adds) | Every workflow, decision rights |
@@ -163,7 +164,7 @@ Each concept is defined in the chapter named under "Defined in", where the reaso
 | Stale or unpriceable holding | A holding whose value is uncertain, flagged to the owner of pricing | [Liquidity risk](../pillars/liquidity-risk.md#workflows-in-this-pillar) | Market risk, integrated view, alpha and beta |
 | Jump to default | The loss if an issuer defaulted, net of expected recovery, read as a concentration measure | [Market risk](../pillars/market-risk.md#credit-default-and-migration) | What investment risk means |
 | Gross and net exposure | Leverage as the sum of all positions without netting, and as what is left after netting and hedging, with derivatives converted to the underlying; each has an internal limit | [Market risk](../pillars/market-risk.md#leverage-and-options) | Limits and escalation |
-| Backtest against the design | VaR breaches judged against what the chosen design implies, stated in advance | [Market risk](../pillars/market-risk.md#backtesting) | Philosophy |
+| Backtest against the design | VaR exceedances judged against what the chosen design implies, stated in advance | [Market risk](../pillars/market-risk.md#backtesting) | Philosophy |
 | Significant shortfall | A cumulative shortfall large against tracking error over its window, by the t-statistic; it gives an exception, where a run of losing periods gives a watch item | [Performance risk](../pillars/performance-risk.md#windows-and-significance) | Market risk, integrated view |
 | Windows | Every performance measure shown over several windows, illustrated as 1, 3, 12 and 36 months, the mandate's own stated period and since inception | [Performance risk](../pillars/performance-risk.md#windows-and-significance) | Integrated view |
 | Benchmark tests | Specified in advance, investable, unambiguous, measurable, appropriate to the style and owned | [Performance risk](../pillars/performance-risk.md#benchmarks-and-peer-groups) | New portfolio review |
