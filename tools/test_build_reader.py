@@ -45,3 +45,7 @@ def test_the_reader_links_the_film_and_embeds_none(page):
 def test_chapter_text_is_set_as_plain_paragraphs(page):
     # Only the overview masthead carries a lede; a chapter's essentials read as ordinary text.
     assert page.count('class="lede"') == 1
+
+
+def test_the_overview_says_who_the_framework_is_for(page):
+    assert "not an implementation manual or a standard" in page

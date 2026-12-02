@@ -164,8 +164,8 @@ def readme_parts():
     rules = re.search(r"^Two rules make it \w+:.*?(?=\n\n## )", text, flags=re.M | re.S).group(0)
     disclaimer = re.search(r"## Disclaimer\n(.+)\Z", text, flags=re.S).group(1).replace("\n", " ").strip()
     identity = re.search(r"^\*\*(.+?)\*\*$", text, flags=re.M).group(1)
-    m = re.search(r"^An asset manager .*?(?=\n\n)", text, flags=re.M | re.S)
-    backdrop = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", m.group(0).replace("\n", " ")) if m else ""
+    m = re.search(r"^## Who it is for\n(.+?)(?=\n\n)", text, flags=re.M | re.S)
+    backdrop = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", m.group(1).replace("\n", " ")) if m else ""
     return rows, rewrite_links(markdown.markdown(rules), "README.md"), disclaimer, identity, backdrop
 
 
