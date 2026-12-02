@@ -48,7 +48,7 @@ Two rules make it work:
 - **The system checks everything; people judge the exceptions.** Each day the analytics engine checks every portfolio
   against every rule and triages what it finds into a queue of exceptions and watch items. The risk manager prioritises
   and reviews that queue rather than every portfolio, and signs off what goes out, or reviews the same day what a
-  governed rule lets the AI send or close.
+  governed rule lets the AI send or mark.
   [Principles](framework/05-principles.md#4-the-system-checks-everything-people-judge-the-exceptions) sets this out.
 
 ## Map

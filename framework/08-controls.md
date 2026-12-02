@@ -110,15 +110,16 @@ action the same day.
 - **Decided by a rule.** The analytics engine decides from computed facts whether the action applies. The AI only
   writes its text, which passes the grounding check.
 - **Standard.** The output follows a fixed template, and the rule sets its audience.
-- **Reversible.** A notice can be corrected and a closed breach reopened the same day, with no loss to a client.
+- **Reversible.** A notice can be corrected and a data-affected mark withdrawn the same day, with no loss to a client.
 - **Proven.** The action ran under sign-off for a set period, the risk manager changed no more than a set share of its
   outputs, and the seeded tests of its review were caught at the set rate over that period.
 
 Two actions pass. A routine breach notice goes out where the engine finds that the breach meets the rule's conditions,
-such as a passive breach of an internal limit. A breach is closed where the engine matches it to a recorded data break.
+such as a passive breach of an internal limit. A breach is marked data-affected, not closed, where the engine matches it
+to a recorded data break.
 
 **When the same-day review disagrees,** the risk manager corrects or recalls the notice and tells its recipients, or
-reopens the breach, which re-enters the lifecycle at the stage it skipped. The error is recorded as an
+withdraws the mark, which returns the breach to the lifecycle at the stage it skipped. The error is recorded as an
 [incident](08-controls.md#incidents), and the head of risk decides whether to suspend the rule while it is investigated.
 An action that fails a test returns to sign-off until it passes again and the head of risk approves its return.
 
@@ -141,7 +142,7 @@ about content, not a click to release a document.
 | Exception review | Risk manager | Which items are material, and that each explanation is fair |
 | Escalation | Head of risk or delegate | That what is escalated, and any action the risk manager recommends, is right |
 | Release | Owner of the output | That the output may go to its audience, or an item be published in the shared record beyond the risk function |
-| Same-day review | Risk manager | That each notice the AI sent, and each breach it closed, under a governed rule was right |
+| Same-day review | Risk manager | That each notice the AI sent, and each breach it marked, under a governed rule was right |
 | Confirmation of an extraction | Risk manager | That each term, event or recorded decision says what its passage says, and that every expected term is found or resolved |
 
 The risk manager sees the computed facts alongside the generated text, so that the review is of the content and not of

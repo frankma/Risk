@@ -3,19 +3,20 @@
 ## The essentials
 **Limits and escalation** asks which limits apply to a portfolio, who owns each, and what happens when one is breached.
 
-**A band, not a line:** a mandate intends a range of risk, and leeway within it is expected. Limits and early warnings
-put numbers on the edges of that range, so that the portfolio manager, the risk manager and investment oversight stay on
-top of where each portfolio stands. Hard limits, from the mandate or regulation, must be rectified, and compliance owns
-their legal reading. Internal limits are soft: the risk function sets them where the mandate is silent, to produce
-insight first. Early warnings sit ahead of both.
+A mandate allows a range of risk, so a portfolio may sit anywhere inside it. Limits and early warnings mark the edges of
+that range, so that the portfolio manager, the risk manager and investment oversight stay on top of where each portfolio
+stands. Hard limits, from the mandate or regulation, must be rectified, and compliance owns their legal reading.
+Internal limits are soft: the risk function sets them where the mandate is silent, to produce insight first. Early
+warnings sit ahead of both, and a reading beyond one is a watch item, not a breach.
 
-**How the work is done:** the analytics engine detects a breach in the daily run, checks it against data breaks and
-classifies it as active or passive. The AI explains what the checks found, drafts the notice and tests the portfolio
-manager's explanation against the data. The portfolio manager decides how a breach of an internal limit is handled:
-rectify it, or accept it for a set period with the head of risk's approval.
+Each day the analytics engine detects a breach, checks whether a recorded data break explains it and classifies it as
+active or passive. The AI explains what the checks found and drafts the notice. The risk manager reviews these findings,
+challenges them and confirms, and the AI then tests the portfolio manager's explanation against the data. The portfolio
+manager decides how a breach of an internal limit is handled: rectify it, or accept it for a set period with the head of
+risk's approval.
 
-**Escalation has an end:** where the risk manager disagrees with the decision, the risk committee decides and its
-decision binds. What it cannot resolve goes to the executive committee, and the board is the last resort.
+Escalation has an end: where the risk manager disagrees with the decision, the risk committee decides and its decision
+binds. What it cannot resolve goes to the executive committee, and the board is the last resort.
 
 ## Where limits come from
 Limits come in three layers, and the first has two kinds.
@@ -94,7 +95,7 @@ rule follows compliance's process.
 | # | Stage | What happens |
 |---|---|---|
 | 1 | Detect | The analytics engine finds the breach in the daily run |
-| 2 | Verify | The analytics engine checks the breach against recorded [data breaks](03-data-integrity.md#quality-before-computation): is the reading real? A breach it matches to a break is closed by the AI with the record, and the risk manager reviews the close the same day; the risk manager confirms every other breach |
+| 2 | Verify | The analytics engine checks the breach against recorded [data breaks](03-data-integrity.md#quality-before-computation): is the reading real? A breach it matches to a break is marked data-affected, not closed, and the owner of the source is told; once the corrected data is rerun, the breach closes if the reading was false and continues if it stands. The risk manager reviews each mark the same day and confirms every other breach |
 | 3 | Classify | Active, caused by a trade or decision, or passive, caused by market moves, flows or corporate actions; the analytics engine classifies from the trade records and the risk manager confirms |
 | 4 | Notify | The portfolio manager, investment oversight and the head of risk are told, with the facts; where the engine finds a governed rule covers the notice, the AI sends it, and the risk manager reviews it the same day |
 | 5 | Explain | The portfolio manager explains the position, and the explanation is recorded; the AI tests it against the data and reports what supports it and what contradicts it |
@@ -107,15 +108,15 @@ Who does each step:
 | # | Step | Owner |
 |---|---|---|
 | 1 | Detect the breach; check it against recorded data breaks; classify it as active or passive; decide whether a governed rule covers its notice | Analytics engine |
-| 2 | Explain what the checks found; close a breach the engine matched to a data break; draft the notice to the portfolio manager, investment oversight and the head of risk, and send it, once the grounding check in step 3 passes, where the engine found the rule covers it | AI |
+| 2 | Explain what the checks found; mark a breach the engine matched to a data break as data-affected, and draft the notice to the owner of its source; draft the notice to the portfolio manager, investment oversight and the head of risk, and send it, once the grounding check in step 3 passes, where the engine found the rule covers it | AI |
 | 3 | Grounding check on the notice | Analytics engine |
-| 4 | Confirm the breach and its classification; send a notice the rule does not cover; review the same day what the AI sent or closed | Risk manager |
+| 4 | Confirm the breach and its classification; send a notice the rule does not cover; review the same day what the AI sent or marked | Risk manager |
 | 5 | Record the portfolio manager's explanation | Analytics engine |
 | 6 | Test the portfolio manager's explanation against the data; draft the decision note with what supports and what contradicts it, citing how similar breaches were decided | AI |
 | 7 | Decide: rectify, or accept for a set period | Portfolio manager |
 | 8 | Take a decision the risk manager disagrees with to the risk committee | Risk manager |
 | 9 | Approve an acceptance for a set period | Head of risk |
-| 10 | Track the rectification to its deadline; escalate a missed deadline | Analytics engine |
+| 10 | Track the rectification to its deadline; escalate a missed deadline; rerun a data-affected breach on the corrected data | Analytics engine |
 | 11 | Confirm the close and report it to the head of risk; the record goes to the risk committee | Risk manager |
 
 **Investment oversight**, told at the Notify stage, is the head of investments, or the committee that supervises the
@@ -128,8 +129,8 @@ active breach is decided within a day and a passive breach within a set number o
 illustrative.)
 
 **Accepting a breach is a decision, not a lapse.** A breach accepted for a set period is recorded with its reason and an
-expiry date, and returns to the queue when it expires. Repeated acceptance is a sign that the limit needs recalibrating,
-not that it should be ignored.
+expiry date, stays reported while it is accepted, and returns to the queue when it expires. Repeated acceptance is a
+sign that the limit needs recalibrating, not that it should be ignored.
 
 ## Escalation
 Escalation follows a stated path. **The deadlines are illustrative.**
@@ -161,7 +162,7 @@ mandate is told follows the mandate's reporting terms and compliance's process.
 |---|---|---|
 | Acknowledging a reading beyond an early warning | Risk manager | The reading, the reason it stands and when it will be looked at again |
 | How a breach of an internal limit is handled: rectify or accept | Portfolio manager; the risk committee where the risk manager disagrees | The decision note, with the reason |
-| Accepting a breach of an internal limit for a set period | Head of risk | The breach, the reason, the expiry date and any conditions |
+| Accepting a breach of an internal limit for a set period | Head of risk | The breach, the reason, the expiry date and any conditions; the breach stays reported until it expires |
 | Setting a new portfolio's first internal limits | Head of risk, on the risk manager's proposal | The limits, how each was calibrated and the reason |
 | Setting a drawdown tolerance the governing documents do not state | Head of risk, on the risk manager's proposal | The tolerance, what the mandate intends and the reason |
 | Allowing an action to run under a governed rule without sign-off beforehand | Head of risk | The rule, the evidence that it passed the four tests and the date it takes effect |
@@ -170,7 +171,8 @@ mandate is told follows the mandate's reporting terms and compliance's process.
 
 ## What the AI drafts
 Every number in the draft appears in the facts beside it, so the [grounding check](08-controls.md#the-grounding-check)
-would pass. **The fund and figures are illustrative.**
+would pass. **The fund and figures are illustrative.** Fund P is in breach of an internal limit, so it is also an
+exception.
 
 | Fact | Value |
 |---|---|
@@ -191,9 +193,9 @@ would pass. **The fund and figures are illustrative.**
 The general [controls](08-controls.md) apply in full. Limits add six.
 
 - **Every breach is recorded.** Detection, verification, classification, notice, explanation, decision and close are
-  kept in the audit trail.
-- **What the AI sends or closes is reviewed.** The risk manager reviews every notice the AI sent and every breach it
-  closed the same day, and a review that disagrees follows the path in [automated
+  kept in the audit trail, and a data-affected breach keeps its original reading beside the corrected one.
+- **What the AI sends or marks is reviewed.** The risk manager reviews every notice the AI sent and every breach it
+  marked data-affected the same day, and a review that disagrees follows the path in [automated
   actions](08-controls.md#automated-actions).
 - **Approvals expire.** An accepted breach returns to the queue on its expiry date.
 - **Hard limits are never accepted.** A breach of one is always rectified; who routes, reports and tracks it is set out
