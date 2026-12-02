@@ -60,7 +60,7 @@ Each concept is defined in the chapter named under "Defined in", where the reaso
 | Golden source | The one source each domain is read from | [Data integrity](03-data-integrity.md#from-source-to-computed-figure) | That chapter only |
 | Snapshot | The checked and enriched data a run computes from, and only from | [Data integrity](03-data-integrity.md#from-source-to-computed-figure) | That chapter only |
 | Versioned as known | Each record keeps the date it describes and the date it became known, so past outputs can be reproduced | [Data integrity](03-data-integrity.md#versioned-as-known) | Controls |
-| Data break | A failed quality check, recorded with the portfolios and measures it affects | [Data integrity](03-data-integrity.md#quality-before-computation) | Limits and escalation, working with AI, controls |
+| Data break | A failed quality check, recorded with the portfolios and measures it affects; not a breach, which is a reading beyond a limit | [Data integrity](03-data-integrity.md#quality-before-computation) | Limits and escalation, working with AI, controls |
 | Proxy policy | How gaps in data are filled: flagged, governed, measured and temporary | [Data integrity](03-data-integrity.md#proxies) | Market risk, new portfolio review |
 | Fitness for use | The risk function's call on whether data is good enough to compute from; correction stays with each domain's named owner | [Data integrity](03-data-integrity.md#who-owns-what) | That chapter only |
 

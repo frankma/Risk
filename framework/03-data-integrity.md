@@ -2,20 +2,20 @@
 
 ## The essentials
 **Data integrity** asks whether every figure the framework shows, for risk, performance or liquidity, can be trusted,
-and reproduced later.
+traced to its source and reproduced later.
 
-**What every figure rests on:** data the risk function did not create, from positions and prices to returns, flows and
-the terms of each mandate. The same data serves the risk function, performance measurement and the investment team, so
-one set of numbers starts from one set of data. It is checked before anything is computed, versioned as it was known,
-filled with flagged proxies where it has gaps, and corrected at its source, never patched.
+Every figure rests on data the risk function did not create, from positions and prices to returns, flows and the terms
+of each mandate. The same data serves the risk function, performance measurement and the investment team, so one set of
+numbers starts from one set of data. It is checked before anything is computed, versioned as it was known, filled with
+flagged proxies where it has gaps, and corrected at its source, never patched.
 
-**How the work is done:** on every run the analytics engine checks every domain for every portfolio and triages the
-breaks by what they could change. The AI drafts a notice to the owner of each break's source. The risk manager
-prioritises the breaks and decides whether the day's measures run, wait or run marked.
+On every run the analytics engine checks every domain for every portfolio and triages the breaks by what they could
+change. The AI drafts a notice to the owner of each break's source, and the risk manager prioritises the breaks and
+decides whether the day's measures run, wait or run marked.
 
-**Who owns what:** the risk function owns fitness for use: the checks, the proxy policy and whether a run goes ahead.
-Each domain has a named owner responsible for its quality and for correcting it at source; in a larger firm this is
-often a dedicated data team.
+The risk function owns fitness for use: the checks, the proxy policy and whether a run goes ahead. Each domain has a
+named owner responsible for its quality and for correcting it at source; in a larger firm this is often a dedicated data
+team.
 
 ## What the analytics engine reads
 The analytics engine computes from the same domains for every portfolio, whatever its vehicle or strategy. Documents,
@@ -86,9 +86,10 @@ each risk function sets its own checks and tolerances.
 | Consistency | The same security described the same way in every domain; benchmark weights summing to the whole |
 | Validity | Values inside their allowed ranges, such as weights between limits and dates in order |
 
-A failed check is a **data break**. Each break is recorded with the portfolios and measures it affects, and the run
-follows a rule set in advance: it waits for the correction, or it runs with the affected portfolios marked. A portfolio
-whose data has a break it cannot run past is shown as not assessed, never as clean.
+A failed check is a **data break**. A data break is not a breach: it says the data cannot be trusted, not that a limit
+was crossed. Each break is recorded with the portfolios and measures it affects, and the run follows a rule set in
+advance: it waits for the correction, or it runs with the affected portfolios marked. A portfolio whose data has a break
+it cannot run past is shown as not assessed, never as clean.
 
 Stale prices are both a data check and a measure of valuation risk. The check finds them; [liquidity
 risk](../pillars/liquidity-risk.md#materiality-and-exceptions) flags the holdings to the owner of pricing and shows
