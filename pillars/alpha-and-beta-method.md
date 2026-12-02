@@ -3,17 +3,17 @@
 ## The essentials
 **The alpha and beta method** answers how much of a portfolio's return is beta, and how much is alpha.
 
-**Three portfolios:** policy beta is the benchmark portfolio's return above the risk-free rate. Active beta is the
-increment to the top-down portfolio, which carries all of the real portfolio's market and factor exposure. Alpha is the
-increment to the real portfolio: the return from selection alone.
+It splits return through three portfolios. Policy beta is the benchmark portfolio's return above the risk-free rate.
+Active beta is the increment to the top-down portfolio, which carries all of the real portfolio's market and factor
+exposure. Alpha is the increment to the real portfolio: the return from selection alone.
 
-**How the work is done:** each day the analytics engine builds the top-down portfolio and computes the split, the AI
-drafts the explanation, and the risk manager judges whether alpha persists and beta was intended, and challenges the
-portfolio manager where it matters.
+Each day the analytics engine builds the top-down portfolio and computes the split, and the AI drafts the explanation.
+The risk manager judges whether alpha persists and whether the beta was meant, and challenges the portfolio manager
+where it matters.
 
-**Alpha depends on a declared list:** it is what the declared factors leave unexplained. A return an ETF or a future can
-replicate joins the list, tagged with the [return generator](../framework/01-return.md#what-generates-return)
-that pays it.
+Alpha depends on a declared list: it is what the declared factors leave unexplained, so it also holds luck and any
+premium not yet declared. A return an ETF or a future can replicate joins the list, tagged with the [return
+generator](../framework/01-return.md#what-generates-return) that pays it.
 
 This chapter is a companion to [how return is earned](../framework/01-return.md) and [performance
 risk](performance-risk.md).
@@ -36,28 +36,20 @@ an investable stand-in or cash serves as the benchmark portfolio, and the gap is
 | Top-down portfolio | Investable ETFs, futures and cash, carrying the real portfolio's exposure to every declared factor on each day | Active beta, after the cost of holding it: its return less the benchmark portfolio's |
 | Real portfolio | The portfolio's actual holdings | Alpha: its return less the top-down portfolio's |
 
-The real portfolio's gross return is the benchmark portfolio's return plus the two increments, so no line is what a
-model leaves over.
+The real portfolio's gross return is the benchmark portfolio's return plus the two increments, so the lines add up
+exactly.
 
 The top-down portfolio follows exposure as held, not as called. If it held only the top-down calls, the beta that
 security picks carry would stay in the last increment and be counted as alpha. Because it holds all of the real
 portfolio's exposure, the last increment is selection alone.
 
 ## The beta lines
-Policy beta is the benchmark portfolio's return above the risk-free rate, and active beta is the increment from the
-benchmark portfolio to the top-down portfolio, after the cost of holding it. [How return is
-earned](../framework/01-return.md#who-chose-each-part) sets out whose call each is.
+[How return is earned](../framework/01-return.md#who-chose-each-part) defines policy beta and active beta, and whose
+call each is. The method shows active beta by factor and by the generator that paid it, so that the risk manager can ask
+of each large exposure whether it was meant. One further line sits beside them.
 
-| Line | What it is | Who decides |
-|---|---|---|
-| Policy beta | The return, above the risk-free rate, of the benchmark or strategic allocation in the governing documents | [Whoever set the mandate](../framework/01-return.md#who-chose-each-part) |
-| Active beta | The return the top-down portfolio adds to the benchmark portfolio: tilts, timing and the beta the security picks carry, as one line | Whoever holds the portfolio's top-down decisions |
-| Cost of holding beta | The return of the top-down portfolio's instruments less the return of the indices they track | Nobody |
-
-Active beta is shown by factor and by the generator that paid it, so that the risk manager can ask of each large
-exposure whether it was meant.
-
-**The cost of holding beta** exists because ETFs charge fees and futures carry roll and financing costs, while the
+**The cost of holding beta** is the return of the top-down portfolio's instruments less the return of the indices they
+track, and no one decides it. It exists because ETFs charge fees and futures carry roll and financing costs, while the
 indices behind the benchmark portfolio cost nothing, so a top-down portfolio that copied the benchmark exactly would
 still trail it. It is shown beside the fee, because it is what the replicable part of the return costs to buy.
 

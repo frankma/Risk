@@ -16,8 +16,9 @@ Each call can then be judged on its merits and attributed to its decision-maker.
 method](../pillars/alpha-and-beta-method.md) shows how the three portfolios are built and the split computed.
 
 ## What are the two sources?
-Every part of a portfolio's gross return, after trading and financing costs and before fees, lands in exactly one place
-in this breakdown, apart from the risk-free return, the cost of holding beta and holdings that are not publicly traded.
+Every part of a portfolio's gross return lands in exactly one place in this breakdown, apart from the risk-free return,
+the cost of holding beta and holdings that are not publicly traded. The method's
+[basis](../pillars/alpha-and-beta-method.md#scope-and-basis) sets what gross means.
 
 - **Portfolio return**
   - **Top-down views**, loosely beta: paid by market risk premia and style premia
@@ -88,11 +89,9 @@ risk](../pillars/performance-risk.md) measures the split from the risk function'
 
 ## How does one holding split?
 A holding's weight, not its return, is divided across the [three stacked
-portfolios](../pillars/alpha-and-beta-method.md#the-three-portfolios), and the return follows from the weights. In the
-method's [worked example](../pillars/alpha-and-beta-method.md#building-the-top-down-portfolio), the portfolio's 5.0% in
-one security splits into 2.4% held by the benchmark portfolio, 0.6% added by the top-down portfolio's larger weight in
-its sector and 2.0% chosen by selection. Across that sector, the 1.25% return splits into 0.87% from the benchmark
-portfolio, which is the risk-free return and policy beta together, 0.27% active beta and 0.11% alpha.
+portfolios](../pillars/alpha-and-beta-method.md#the-three-portfolios), and the return follows from the weights. The
+method's [worked example](../pillars/alpha-and-beta-method.md#building-the-top-down-portfolio) follows one security and
+its sector through the split.
 
 ## Sources
 - Sharpe, W. (1991). The Arithmetic of Active Management. *Financial Analysts Journal*. Before costs, active returns
