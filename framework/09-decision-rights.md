@@ -13,15 +13,15 @@ decision-maker.
 | Self-service, independent challenge | Investment teams run what-ifs and read attribution themselves on governed analyses; the risk function owns the analyses and challenges what they show. |
 | One decision-maker for each decision | However many people and systems contribute, each decision is a person's or a committee's, recorded with the one who made it, who is accountable for it. |
 
-**Who decides what:** the portfolio manager decides what a portfolio holds. The risk function decides what counts as an
-exception, sets internal limits, judges what matters, challenges and escalates. The risk committee decides what the risk
-function escalates. Compliance, pricing, independent validation and product governance hold the decisions [investment
+The portfolio manager decides what a portfolio holds. The risk function decides what counts as an exception, sets
+internal limits, judges what matters, challenges and escalates. The risk committee decides what the risk function
+escalates to it. Compliance, pricing, independent validation and product governance hold the decisions [investment
 risk](02-investment-risk.md#scope-and-boundaries) assigns them.
 
-**The size of the function:** every firm needs a risk function, and the rights stay the same whatever its size; the
-number of people who hold them changes. A small firm has one person, often in a combined role outside the investment
-line, with the analytics engine and the AI doing the work; a large firm has a dedicated team under one head of risk.
-Every right is named, because one that is not falls in practice to the portfolio manager, and then there is no check.
+Every firm needs a risk function, and the rights stay the same whatever its size; the number of people who hold them
+changes. A small firm has one person, often in a combined role outside the investment line, with the analytics engine
+and the AI doing the work; a large firm has a dedicated team under one head of risk. Every right is named, because one
+that is not falls in practice to the portfolio manager, and then there is no check.
 
 ## What defines the risk function
 The function has two [purposes](00-philosophy.md#why-a-risk-function-exists): to challenge investment decisions against
@@ -154,8 +154,8 @@ hold them does.
 outside the investment line, and the analytics engine and the AI do the work.
 
 - **The analytics engine and the AI do the work.** The analytics engine checks every portfolio and triages what it
-  finds, and the AI investigates each item, drafts and challenges, as in any firm. The items reach the holder directly,
-  never through the portfolio manager.
+  finds, and the AI investigates each item, drafts and tests what is said against the data, as in any firm. The items
+  reach the holder directly, never through the portfolio manager.
 - **A person holds the rights.** The holder owns the rules the analytics engine and the AI run on, decides what matters,
   challenges, escalates, and signs or reviews each output. The role may be part-time and held with another outside the
   investment line, such as an independent director or the head of operations.
@@ -166,7 +166,7 @@ outside the investment line, and the analytics engine and the AI do the work.
 - **A holder inside the investment line needs safeguards.** Where a firm cannot separate the holder from the investment
   line, a body outside it, such as the risk committee, approves every change to the rules and reviews every accepted
   breach, and the arrangement is recorded with its reasons.
-- **The AI is no substitute for the holder.** However independent its challenge looks, its permissions and the rules
+- **The AI is no substitute for the holder.** However independent its testing looks, its permissions and the rules
   behind its queue are set by a person, and independence is that person's.
 
 **A large firm** has a dedicated team: holders who do nothing else, reporting to one head of risk. The team is sized by
