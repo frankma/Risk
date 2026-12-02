@@ -1,8 +1,8 @@
 # Working with AI
 
 ## The essentials
-**The AI** interprets and narrates; it never computes and never judges. It is the language model that investigates,
-drafts, extracts and challenges; statistical and machine-learning models belong to the analytics engine, validated as
+**The AI** investigates and drafts; it computes no figure of its own and never judges. It is the language model that
+also extracts and challenges; statistical and machine-learning models belong to the analytics engine, validated as
 models and deterministic once fitted.
 
 **Three modes:** the AI prepares outputs from the analyses run for each item in the queue, following up where they point

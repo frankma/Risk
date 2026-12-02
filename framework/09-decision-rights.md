@@ -130,9 +130,9 @@ Within the core, three responsibilities are each held by a named person, because
 practice held by no one:
 
 - **Methodology.** What each risk measure and governed analysis computes, recorded and tested as each pillar's design
-  choices set out. The analytics engine is the firm's infrastructure: one integrated system of data and logic every
+  choices set out. The analytics engine is the firm's infrastructure: one unified system of data and logic every
   function computes on, as [principle
-  2](05-principles.md#2-the-analytics-engine-computes-the-ai-interprets-and-narrates-a-person-judges) sets out. Whether
+  2](05-principles.md#2-the-analytics-engine-computes-the-ai-investigates-and-drafts-a-person-judges) sets out. Whether
   its parts are bought or built in-house is decided with the functions that use it, and what is built passes the same
   independent validation. The risk function owns what its risk figures mean, and any change to the system that alters a
   risk figure passes through its change record. Each methodology is agreed with the functions that use it and reviewed
