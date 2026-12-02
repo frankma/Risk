@@ -68,7 +68,7 @@ Each concept is defined in the chapter named under "Defined in", where the reaso
 
 | Concept | What it is | Defined in | Used by |
 |---|---|---|---|
-| Band | The range of risk a mandate intends; leeway within it is expected, and limits and early warnings mark its edges | [Limits and escalation](04-limits-and-escalation.md#the-essentials) | Market risk, what investment risk means |
+| Range of risk | What a mandate allows, so that a portfolio may sit anywhere inside it; limits and early warnings mark its edges | [Limits and escalation](04-limits-and-escalation.md#the-essentials) | Market risk, what investment risk means |
 | Hard limit | A mandate or regulatory limit, which must be rectified; compliance owns its legal reading, and its coded rule is the master reading | [Limits and escalation](04-limits-and-escalation.md#where-limits-come-from) | Data integrity, market risk, performance risk, new portfolio review |
 | Risk-measured limit | A hard limit on a measure only the analytics engine computes (leverage, exposure by value at risk, counterparty exposure, liquidity); the risk function monitors it and compliance writes the breach report | [Limits and escalation](04-limits-and-escalation.md#where-limits-come-from) | Market risk, liquidity risk, new portfolio review |
 | Internal limit | A soft limit the risk function sets where the mandate is silent, to produce insight first and constrain when judged necessary | [Limits and escalation](04-limits-and-escalation.md#what-internal-limits-are-for) | Market risk, liquidity risk, controls |
