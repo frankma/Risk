@@ -4,18 +4,18 @@
 **New portfolio review** asks whether everything the pillars rely on is in place before a portfolio takes its first
 client money, or changes enough to be a new portfolio in all but name.
 
-**How the work is done:** the AI extracts the draft mandate terms from the documents, and the analytics engine shows any
-expected term it did not find as a gap, runs the pillars' measures on a model portfolio and checks that the data is
-ready. The risk manager confirms the terms, proposes the first internal limits, and a drawdown tolerance where the
-documents state none, to the head of risk and writes the opinion. On launch day the analytics engine confirms that
-everything agreed is in place.
+The AI extracts the draft mandate terms from the documents, and the analytics engine shows any expected term it did not
+find as a gap, runs the pillars' measures on a model portfolio and checks that the data is ready. The risk manager
+confirms the terms, proposes the first internal limits for the head of risk to approve, proposes a drawdown tolerance
+too where the documents state none, and writes the opinion. On launch day the analytics engine confirms that everything
+agreed is in place.
 
-**The opinion is not a veto:** product governance decides whether a portfolio launches. The risk function gives a
-recorded opinion and can escalate to the risk committee.
+The opinion is not a veto: product governance decides whether a portfolio launches. The risk function gives a recorded
+opinion and can escalate to the risk committee.
 
-**Ready on day one:** a portfolio is monitored as promised from its first day only if its mandate terms, internal
-limits, data and a liquidity profile that fits its dealing terms are in place before launch. The review starts as soon
-as draft documents exist and closes the gaps before the first client money arrives.
+A portfolio is monitored as promised from its first day only if its mandate terms, internal limits, data and a liquidity
+profile that fits its dealing terms are in place before launch. The review starts as soon as draft documents exist and
+closes the gaps before the first client money arrives.
 
 ## What the review covers
 - **New open-ended and closed-ended funds.**
@@ -59,10 +59,12 @@ The review runs in twelve steps:
 | Seed investors | Expected investor concentration at launch is recorded, with the date or size at which it should fall below the rule; until then the reading is expected, not an exception | [Liquidity risk](liquidity-risk.md#materiality-and-exceptions) |
 
 ## The risk function's opinion
-The opinion states whether the portfolio can be monitored as its mandate promises, any conditions that must be met, and
-the reasons. It links to the readiness summary and the review's results in the [shared
-record](../framework/05-principles.md#7-hand-over-judgement-not-documents), where product governance reads them. Where
-product governance proceeds against it, the risk function can escalate to the risk committee.
+The opinion has one of three outcomes: **ready**, **ready on conditions** or **not ready**. It states whether the
+portfolio can be monitored as its mandate promises, any conditions that must be met, and the reasons. Each condition has
+an owner and a due date, and one that is not met is escalated. It links to the readiness summary and the review's
+results in the [shared record](../framework/05-principles.md#7-hand-over-judgement-not-documents), where product
+governance reads them. Where product governance proceeds against it, the risk function can escalate to the risk
+committee.
 
 ## What the AI drafts
 Every figure the AI extracts must appear in the passage it links to, and every number in a draft appears in the facts
@@ -103,7 +105,7 @@ The general [controls](../framework/08-controls.md) apply in full. The review ad
 
 - **Missing terms show.** Extracted terms are checked against those expected for the portfolio's type, and each missing
   term is a gap resolved before the opinion.
-- **Conditions are tracked.** Each condition has a due date and is tracked until it is met or escalated.
+- **Conditions are tracked.** Each condition has an owner and a due date and is tracked until it is met or escalated.
 - **Launch is checked.** On launch day the analytics engine confirms that the terms, limits, data and construction
   agreed in the review are in place, and a gap is an exception.
 
