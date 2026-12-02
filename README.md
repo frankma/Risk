@@ -5,6 +5,16 @@
 The [reader](https://frankma.github.io/Risk/) holds every chapter on one page and links to the
 [film](https://frankma.github.io/Risk/film/): the framework in seven animated scenes.
 
+## Who it is for
+This is a framework, not an implementation manual or a standard. It is for the people who run, oversee or work with
+investment risk at an asset manager: heads of risk, risk managers, and the portfolio managers, compliance and operations
+colleagues who rely on them. It sets out what a risk function decides and how its work is built around AI, and leaves
+each firm to choose its own methods, thresholds and organisation.
+
+It covers investment risk: the market, liquidity and performance of a portfolio. Operational risk, compliance, pricing
+and model validation sit with their owners, and money market funds, exchange-traded funds and advised model portfolios
+are outside it ([scope](framework/02-investment-risk.md#scope-and-boundaries)).
+
 ## Investment risk, in three pillars
 A risk function challenges investment decisions against the mandate, and serves the investment function with insight
 into the risks it takes ([philosophy](framework/00-philosophy.md#why-a-risk-function-exists)). It is defined by the
@@ -36,7 +46,7 @@ reproduced.
 | Work | Owner |
 |---|---|
 | Gathering data, calculating, comparing to limits | Analytics engine |
-| Investigating each exception through the analytics engine, drafting, challenging conclusions, extracting from documents, notices and minutes | AI |
+| Investigating each exception through the analytics engine, drafting, testing conclusions against the data, extracting from documents, notices and minutes | AI |
 | Prioritising, checking the work, challenging it, judging what matters to the portfolio and its intended risk profile, and deciding | The risk manager and head of risk |
 
 Two rules make it work:
@@ -68,7 +78,7 @@ follows beneath it. Reading the essentials in order gives the framework; the det
 | [Integrated view](pillars/integrated-view.md) | Where signals combine across the pillars, the firm's footprint, and what the firm is paid for. |
 | **Practice** | |
 | [Data integrity](framework/03-data-integrity.md) | The data every figure rests on: checked, versioned, proxied and corrected at source. |
-| [Limits and escalation](framework/04-limits-and-escalation.md) | The band each mandate intends, marked by hard limits, internal limits and early warnings; the breach lifecycle and the escalation path. |
+| [Limits and escalation](framework/04-limits-and-escalation.md) | The range of risk each mandate allows, marked by hard limits, internal limits and early warnings; the breach lifecycle and the escalation path. |
 | [New portfolio review](pillars/new-portfolio-review.md) | What must be in place before a portfolio launches or changes materially. |
 | [Alpha and beta method](pillars/alpha-and-beta-method.md) | How the split is computed, on three portfolios. |
 | **The redesign around AI** | |
