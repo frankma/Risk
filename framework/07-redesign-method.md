@@ -14,12 +14,9 @@ delivers it. The [principles](05-principles.md) say what a redesign should achie
 | 6. Build in controls | What makes it safe to rely on? |
 | 7. Measure the result | Does it work, and is the risk manager's time going where it was meant to? |
 
-**The result is measured:** on four dimensions, capacity, speed, quality and influence, against a baseline taken before
+The result is measured on four dimensions, capacity, speed, quality and influence, against a baseline taken before
 anything changes; hours and usage of AI tools are not measures. Before the redesign, the risk function decides what the
 risk manager's time will go to, and then tracks whether it does.
-
-The rest of this chapter sets out each step, runs one generic workflow through all seven, sets out how the result is
-measured and lists the failure modes.
 
 ## The seven steps
 ### 1. Define the outcome
@@ -151,7 +148,7 @@ anything changes. Hours are not among the measures, and neither is usage of AI t
 | Dimension | Question | Example measures |
 |---|---|---|
 | Capacity | How much can be covered in depth? | Portfolios covered in depth per person; deep-dive reviews per month |
-| Speed | How quickly does the function know? | Data availability to signed-off output; alert to explanation |
+| Speed | How quickly does the function know? | Data availability to signed-off output; exception to explanation |
 | Quality | Does it catch what matters? | Issues missed or found late; errors found in review; seeded flaws caught in review; parallel-run agreement |
 | Influence | Does its work change decisions? | Issues raised and actions taken; share of time on challenge |
 
@@ -197,7 +194,7 @@ illustrative.**
 |---|---|---|
 | Capacity | Deep-dive portfolio reviews per month | Whether the risk manager's time is going where the plan said |
 | Speed | Working days from month end to the signed-off decision paper | Whether the committee has time to act |
-| Speed | Days from a threshold breach to an explanation | How soon the function understands a change |
+| Speed | Days from an exception to an explanation | How soon the function understands a change |
 | Quality | Figure errors found in review per cycle | Whether the grounding check and reconciliation catch what a reviewer used to |
 | Quality | Parallel-run agreement on escalated items | Whether the redesigned workflow can be relied on |
 | Quality | Seeded flaws caught in review | Whether reviewers read what they sign |
@@ -211,7 +208,7 @@ one is a reason to test the review.
 | Failure mode | What happens | What prevents it |
 |---|---|---|
 | Automating outputs nobody uses | An unused output is produced faster | The inventory in step 2 |
-| Letting the AI do the arithmetic | Wrong figures reach decisions | The analytics engine computes every figure; the grounding check |
+| Letting the AI compute figures of its own | Wrong figures reach decisions | The analytics engine computes every figure; the grounding check recomputes any simple combination |
 | Keeping every old review gate | The output arrives no sooner | Moving gates in step 5 |
 | No decision on what the risk manager's time is for | The time is absorbed by existing work | A plan for that time before starting |
 | A tool rollout with no workflow rebuilt | Usage rises, the work does not change | Redesign one workflow fully first |
