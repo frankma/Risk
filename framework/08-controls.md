@@ -20,8 +20,12 @@ method](07-redesign-method.md), not added after the workflow is live.
 | Incidents | An error repeating, or an output already sent left uncorrected |
 | Data handling | Sensitive data reaching a service it should not |
 
-**Who owns them:** the risk function designs and owns the controls, under independent validation that covers the tools
-it builds in-house as well as its AI steps, and can then remove its own manual checks on that basis.
+Reproducible is not the same as correct. The grounding check shows that generated text traces to computed facts and that
+its arithmetic holds; [data integrity](03-data-integrity.md) shows that the data behind them was checked; what the text
+leaves out, and whether it names what matters most, a person judges at the sign-off point.
+
+The risk function designs and owns the controls, under independent validation that covers the tools it builds in-house
+as well as its AI steps, and can then remove its own manual checks on that basis.
 
 ## The grounding check
 The grounding check enforces the principle that [a number that cannot be reproduced is
@@ -60,8 +64,8 @@ analysis computes it.
 
 **Quantifiers and severity follow the facts.** Words of proportion, such as "most", "half" and "nearly all", are tested
 against the share they describe, under bands held as a governed parameter: "most" means more than half. Words of
-severity, such as "urgent", "serious" and "minor", follow the computed state of the item, exception, watch item or
-within, from a fixed vocabulary for each state, so the tone of a draft cannot understate or overstate it.
+severity, such as "urgent", "serious" and "minor", follow the computed state of the item, breach, exception, watch item
+or within, from a fixed vocabulary for each state, so the tone of a draft cannot understate or overstate it.
 
 The match allows for formatting but not for substance. A computed value of 0.0473 matches "4.7%" and "4.73%"; a computed
 value of 12,460,000 matches "12.46 million" and "12.5m"; a value expressed in basis points matches the same value
