@@ -15,8 +15,8 @@ extracts is used only once a person has confirmed it.
 such as omission or a wrong driver, a person does.
 
 **What it may do:** draft, run governed analyses and propose. Under a governed rule it may also send a routine breach
-notice or close a breach that came from a data break, and a person reviews each the same day. It never decides what
-matters, writes a recommendation or changes a governed parameter.
+notice or mark a breach that came from a data break as data-affected, and a person reviews each the same day. It never
+decides what matters, writes a recommendation or changes a governed parameter.
 
 ## Three modes of working
 | Mode | What starts it | What the AI does | What the person does |
@@ -91,7 +91,7 @@ what it may never do. The pillar chapters state these limits where they bite; th
 | The AI may | Examples |
 |---|---|
 | **Do alone** | Follow up each item in the queue with further governed analyses, within the cap; draft text from computed facts; run a governed analysis; compose an exploratory query; start a run inside the analytics engine; extract terms, events and recorded decisions from documents, notices and minutes; cite precedent from the record; propose scenarios, questions and challenges |
-| **Do under a governed rule, reviewed the same day** | The [automated actions](08-controls.md#automated-actions), where the analytics engine decides the rule applies: send a breach notice the rule covers, such as a passive breach of an internal limit on a standard template, once the grounding check passes; close a breach the engine matched to a recorded data break |
+| **Do under a governed rule, reviewed the same day** | The [automated actions](08-controls.md#automated-actions), where the analytics engine decides the rule applies: send a breach notice the rule covers, such as a passive breach of an internal limit on a standard template, once the grounding check passes; mark a breach the engine matched to a recorded data break as data-affected |
 | **Do with a person's sign-off** | Anything else that leaves the function: an explanation, a notice, a pack, minutes; the terms, events and recorded decisions it extracted, before any is used |
 | **Never do** | Send any other message; write a recommendation, an opinion or its conditions; decide what matters, what to escalate or whether a breach is accepted; set a shock size; change a threshold, a limit, a rule or any other governed parameter; correct data; read external news or commentary; present a precedent as a recommendation |
 

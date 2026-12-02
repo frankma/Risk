@@ -120,7 +120,7 @@ or the portfolio manager who explained, and a committee answers for its decision
 ## Roles
 | Role | What it holds |
 |---|---|
-| Risk manager | The oversight right for a set of portfolios: prioritising and judging items in the queue, challenging the portfolio manager, confirming what the AI extracted and reviewing what it sent or closed; a share of the function's rules |
+| Risk manager | The oversight right for a set of portfolios: prioritising and judging items in the queue, challenging the portfolio manager, confirming what the AI extracted and reviewing what it sent or marked; a share of the function's rules |
 | Head of risk | The function's rights as a whole: what the AI may do, which actions run under a governed rule, changes to the governed parameters, escalation and the acceptance of breaches; and what risk managers' time goes to |
 | Portfolio manager | What the portfolio holds; answers to challenge, with evidence; with the investment team, what-ifs and attribution served on governed analyses |
 | Owners of adjacent risks and of data | Their own decisions, made on the same analytics engine and shared record, with what the risk function routes to them |
@@ -182,7 +182,7 @@ AI and explain what they found, review signed-off items beside an experienced co
 rules that decide what the system flags.
 
 **Accountability does not move.** The AI cannot be held to account, so a named person signs every output, or reviews the
-same day what a governed rule let the AI send or close, and that person can show what was generated, what they changed
+same day what a governed rule let the AI send or mark, and that person can show what was generated, what they changed
 and why.
 
 ## Sources
