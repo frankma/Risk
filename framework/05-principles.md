@@ -7,16 +7,15 @@ workflow as it stands. The unit of change is the workflow, not the task.
 | # | Principle | In one line |
 |---|---|---|
 | 1 | Redesign, don't insert | Start from the outcome, then rebuild the steps. |
-| 2 | The analytics engine computes, the AI interprets and narrates, a person judges | Each kind of work goes to its owner, on one integrated system of data and logic. |
-| 3 | A number that cannot be reproduced is rejected | Every figure traces to a recorded computation that can be rerun; generated text is checked against it. |
+| 2 | The analytics engine computes, the AI investigates and drafts, a person judges | Each kind of work goes to its owner, on one unified system of data and logic. |
+| 3 | A number that cannot be reproduced is rejected | Every figure traces to a recorded computation that can be rerun; generated text is checked against it, though the check cannot see what was left out. |
 | 4 | The system checks everything; people judge the exceptions | The analytics engine triages every portfolio; a person prioritises and judges what is material. |
 | 5 | Decide what the risk manager's time is for before starting | Time that is not directed is absorbed by existing work. |
 | 6 | Build what the manual process could not do | Every portfolio checked, every exception investigated, every document read. |
 | 7 | Hand over judgement, not documents | The facts sit once in the shared record; what passes between people is a question, a challenge or a decision. |
 
-**What the risk manager adds:** once the system produces the outputs, the risk manager's time goes to prioritising and
-judging what matters, bringing clarity to the risks being taken, challenging with evidence and deciding what the system
-flags.
+Once the system produces the outputs, the risk manager's time goes to prioritising and judging what matters, bringing
+clarity to the risks being taken, challenging with evidence and deciding what the system flags.
 
 [Working with AI](06-working-with-ai.md) follows with how people and the AI work together.
 
@@ -34,24 +33,25 @@ automated (step 4).
 constraints in place. A report whose commentary is drafted faster still waits for data to be gathered, for work to pass
 between people and for review queues, so it arrives on the same day and says the same thing.
 
-### 2. The analytics engine computes, the AI interprets and narrates, a person judges
+### 2. The analytics engine computes, the AI investigates and drafts, a person judges
 **What it means.** Each kind of work goes to its owner: the analytics engine, the deterministic part of the system,
-computes; the AI, which here means the language model, interprets, investigates, drafts, extracts and challenges a
-conclusion against the data; and the risk manager judges, escalates and signs off. When the AI's work needs a figure,
-the AI runs the analysis through the analytics engine and does not compute it itself. Statistical models belong to the
-analytics engine, as [working with AI](06-working-with-ai.md#the-essentials) sets out.
+computes; the AI, which here means the language model, investigates through the analytics engine, drafts, extracts and
+challenges a conclusion against the data; and the risk manager judges, escalates and signs off. When the AI's work needs
+a figure, the AI runs the analysis through the analytics engine and computes none of its own, beyond the simple
+combinations of computed figures that the grounding check recomputes. Statistical models belong to the analytics engine,
+as [working with AI](06-working-with-ai.md#the-essentials) sets out.
 
 **In practice.** Each step of a redesigned workflow is assigned to exactly one of the three owners. Where a step mixes
-kinds of work, it is split. A system in which the AI does the arithmetic itself, or in which a person re-types figures
+kinds of work, it is split. A system in which the AI computes figures of its own, or in which a person re-types figures
 that the analytics engine produced, has the wrong owner for that step. A step a rule fully determines, such as which
-analyses run for an exception or whether a notice may go out, belongs to the analytics engine. The AI's steps are
-those that need reading, choosing or writing. [Working with AI](06-working-with-ai.md) sets out
-how the person and the AI then work together.
+analyses run for an exception or whether a notice may go out, belongs to the analytics engine. The AI's steps are those
+that need reading, choosing or writing. [Working with AI](06-working-with-ai.md) sets out how the person and the AI then
+work together.
 
-**One integrated system.** The analytics engine is the firm's one integrated system: one set of data and one set of
-logic, versioned together and open to everyone who works on a portfolio. The same data and the same logic always give
-the same figure, for anyone, at any later date. That is what lets everyone see the same numbers before a trade, and what
-lets any past figure be rebuilt exactly, as [data integrity](03-data-integrity.md#versioned-as-known) sets out.
+**One unified system.** The analytics engine is the firm's one unified system: one set of data and one set of logic,
+versioned together and open to everyone who works on a portfolio. The same data and the same logic always give the same
+figure, for anyone, at any later date. That is what lets everyone see the same numbers before a trade, and what lets any
+past figure be rebuilt exactly, as [data integrity](03-data-integrity.md#versioned-as-known) sets out.
 
 ### 3. A number that cannot be reproduced is rejected
 **What it means.** A risk output with a wrong figure in it is worse than no output. Every figure has a recorded

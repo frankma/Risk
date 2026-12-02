@@ -72,7 +72,7 @@ A correction never overwrites what was known before. Both versions stay, and the
 output used. The same applies to thresholds and other governed parameters, which are
 [versioned](08-controls.md#governed-parameters) with the dates they took effect. Data and the
 logic applied to it are versioned together, as [principle
-2](05-principles.md#2-the-analytics-engine-computes-the-ai-interprets-and-narrates-a-person-judges) sets out.
+2](05-principles.md#2-the-analytics-engine-computes-the-ai-investigates-and-drafts-a-person-judges) sets out.
 
 ## Quality before computation
 Every domain passes checks in five dimensions before the snapshot is fixed. **The examples below are illustrative;**

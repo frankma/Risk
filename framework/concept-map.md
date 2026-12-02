@@ -83,8 +83,8 @@ Each concept is defined in the chapter named under "Defined in", where the reaso
 
 | Concept | What it is | Defined in | Used by |
 |---|---|---|---|
-| Core pattern | The analytics engine computes, the AI interprets and narrates, a person judges | [Principles](05-principles.md#2-the-analytics-engine-computes-the-ai-interprets-and-narrates-a-person-judges) | Every chapter |
-| Analytics engine | The deterministic part of the system, and the firm's one integrated system of data and logic every function computes on: the same data and the same logic always give the same figure | [Principles](05-principles.md#2-the-analytics-engine-computes-the-ai-interprets-and-narrates-a-person-judges) | Every chapter |
+| Core pattern | The analytics engine computes, the AI investigates and drafts, a person judges | [Principles](05-principles.md#2-the-analytics-engine-computes-the-ai-investigates-and-drafts-a-person-judges) | Every chapter |
+| Analytics engine | The deterministic part of the system, and the firm's one unified system of data and logic every function computes on: the same data and the same logic always give the same figure | [Principles](05-principles.md#2-the-analytics-engine-computes-the-ai-investigates-and-drafts-a-person-judges) | Every chapter |
 | AI | The language model that investigates, drafts, extracts and challenges; statistical models belong to the analytics engine | [Working with AI](06-working-with-ai.md#the-essentials) | Every chapter but how return is earned |
 | Modes of working | Prepare, investigate and challenge: how a person and the AI work together | [Working with AI](06-working-with-ai.md#three-modes-of-working) | Limits and escalation, market risk, liquidity risk, performance risk |
 | Investigation in Prepare | The follow-up analyses the AI chooses for each item in the queue, within a cap, after the analytics engine has run the analyses set for its kind of rule | [Working with AI](06-working-with-ai.md#three-modes-of-working) | Principles, redesign method, controls, market risk, liquidity risk, performance risk, integrated view |
