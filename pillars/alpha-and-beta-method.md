@@ -5,7 +5,7 @@
 
 It splits return through three portfolios. Policy beta is the benchmark portfolio's return above the risk-free rate.
 Active beta is the increment to the top-down portfolio, which carries all of the real portfolio's market and factor
-exposure. Alpha is the increment to the real portfolio: the return from selection alone.
+exposure. Alpha is the increment to the real portfolio: the return from selection.
 
 Each day the analytics engine builds the top-down portfolio and computes the split, and the AI drafts the explanation.
 The risk manager judges whether alpha persists and whether the beta was meant, and challenges the portfolio manager
@@ -41,12 +41,13 @@ exactly.
 
 The top-down portfolio follows exposure as held, not as called. If it held only the top-down calls, the beta that
 security picks carry would stay in the last increment and be counted as alpha. Because it holds all of the real
-portfolio's exposure, the last increment is selection alone.
+portfolio's exposure, the last increment carries no exposure to a declared factor.
 
 ## The beta lines
 [How return is earned](../framework/01-return.md#who-chose-each-part) defines policy beta and active beta, and whose
 call each is. The method shows active beta by factor and by the generator that paid it, so that the risk manager can ask
-of each large exposure whether it was meant. One further line sits beside them.
+of each large exposure whether it was meant, and shows the part the picks carry as a memo beside it. One further line
+sits beside them.
 
 **The cost of holding beta** is the return of the top-down portfolio's instruments less the return of the indices they
 track, and no one decides it. It exists because ETFs charge fees and futures carry roll and financing costs, while the
@@ -82,8 +83,8 @@ Of the real portfolio's 5.0% in X, 2.4% is the benchmark's, 0.6% is the top-down
 **The book's exposures.** Zero net weight is not zero exposure. In the example above, X has a market beta of 1.3 and Y a
 market beta of 0.8, so the book has a net market beta of 0.01 (2.0% × 1.3 less 2.0% × 0.8). The top-down portfolio takes
 that exposure on as index futures worth 1% of net assets. With the market up 5%, the futures earn 0.05%, which leaves
-the book and joins beta. It is active beta, though no top-down call chose it. (The figures are illustrative, and leave
-out the cost of holding the instruments.)
+the book and joins beta. It is active beta, though no top-down call chose it: it is the memo, which the portfolio
+manager answers for. (The figures are illustrative, and leave out the cost of holding the instruments.)
 
 | Portfolio | Return from the sector | Increment | Line |
 |---|---|---|---|
