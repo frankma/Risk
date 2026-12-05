@@ -85,7 +85,7 @@ The pillars overlap in data but not in question, and market and performance risk
 | **Stages served** | Construct, before a trade; Oversee, every day | Construct, before a trade; Oversee, every day | Oversee, every day; Assess, after a period |
 | **Data it rests on** | Holdings, market prices and factor exposures | Holdings, market depth and trading cost, dealing terms and investor flows | Returns, the benchmark or objective, and the holdings and exposures behind them |
 | **Covers** | Value at risk, expected shortfall and volatility; ex-ante tracking error and the risk budget; sensitivities; concentration; stress, reverse stress and the drawdown headroom they leave; pre-trade what-ifs; leverage; counterparty exposure | Time and cost to sell, leaving out encumbered assets; every call on cash the vehicle faces; redemption coverage; readiness of liquidity management tools; stale and unpriceable holdings | Outcome against benchmark, peers or objective; ex-post tracking error and realised drawdown; attribution, including the split of return into [beta and alpha](01-return.md); active share and style drift; risk-adjusted returns |
-| **Typical triggers** | A limit breach; a large move | Falling coverage; a large redemption or margin call | Significant underperformance |
+| **Typical triggers** | A breach or an alert; a large move | Falling coverage; a large redemption or margin call | Significant underperformance |
 | **Main audience** | Risk managers and investment teams | Risk managers, fund boards | Investment teams, investment oversight |
 
 Two rules keep the pillars apart.

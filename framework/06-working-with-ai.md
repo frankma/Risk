@@ -15,9 +15,9 @@ A number that cannot be reproduced from a recorded computation is rejected. What
 omission or a wrong driver, a person does.
 
 The AI may draft, choose follow-up analyses from a governed list, run them and propose. Under a governed rule it may
-also send a routine breach notice or mark a breach that came from a data break as data-affected, and a person reviews
-each the same day. It never decides what matters, makes an investment decision, writes a recommendation or changes a
-governed parameter.
+also send a routine notice of a breach or an alert, or mark one that came from a data break as data-affected, and a
+person reviews each the same day. It never decides what matters, makes an investment decision, writes a recommendation
+or changes a governed parameter.
 
 ## Three modes of working
 | Mode | What starts it | What the AI does | What the person does |
@@ -43,9 +43,9 @@ aggregation across portfolios, an attribution over a period, a what-if on a prop
 tied to the run that produced it. Where no governed analysis answers an investment team's question, the AI says so and
 the question is logged for the risk function.
 
-**Challenge** turns the AI on a conclusion. The conclusion may be a portfolio manager's explanation of a breach, a risk
-manager's own reading of a portfolio, or a draft paper for a committee. The AI looks for what would contradict it and
-reports the evidence either way. A challenge is evidence put to a person, not a verdict.
+**Challenge** turns the AI on a conclusion. The conclusion may be a portfolio manager's explanation of a breach or an
+alert, a risk manager's own reading of a portfolio, or a draft paper for a committee. The AI looks for what would
+contradict it and reports the evidence either way. A challenge is evidence put to a person, not a verdict.
 
 **Extraction is not a mode.** It runs when a document arrives or changes, and its result is a record a person confirms
 before anything uses it.
@@ -80,7 +80,7 @@ manager's notes.
 | Governing documents | Extracts the [mandate terms](../pillars/performance-risk.md#mandate-terms), including the provisions for each liquidity management tool, each linked to its passage | The risk manager confirms each term, and an expected term that was not found shows as a gap |
 | Dealing notices | Reads a redemption or other notice into an event, linked to the notice | The risk manager confirms the event, which then enters the run and can fire a trigger |
 | Minutes | Extracts each tilt and timing call with its decision-maker, size and date, linked to the passage | The risk manager confirms it before it is used |
-| The function's own record | Retrieves how similar breaches were decided, and what was explained and agreed at earlier reviews; drafts a review's minutes from the risk manager's notes of it | Cited with its source beside the facts of the current case |
+| The function's own record | Retrieves how similar breaches and alerts were decided, and what was explained and agreed at earlier reviews; drafts a review's minutes from the risk manager's notes of it | Cited with its source beside the facts of the current case |
 
 **Precedent informs; it does not decide.** A past decision shows how a similar case was judged, not how this one should
 be. The AI cites it as evidence, and the decision stays with the people who own it.
@@ -92,9 +92,9 @@ what it may never do. The pillar chapters state these limits where they bite; th
 | The AI may | Examples |
 |---|---|
 | **Do alone** | Follow up each item in the queue with further governed analyses, within the cap; draft text from computed facts; run a governed analysis; compose an exploratory query; start a run inside the analytics engine; extract terms, events and recorded decisions from documents, notices and minutes; cite precedent from the record; propose scenarios, questions and challenges |
-| **Do under a governed rule, reviewed the same day** | The [automated actions](08-controls.md#automated-actions), where the analytics engine decides the rule applies: send a breach notice the rule covers, such as a passive breach of an internal limit on a standard template, once the grounding check passes; mark a breach the engine matched to a recorded data break as data-affected |
+| **Do under a governed rule, reviewed the same day** | The [automated actions](08-controls.md#automated-actions), where the analytics engine decides the rule applies: send a notice of a breach or an alert that the rule covers, such as a passive alert on a standard template, once the grounding check passes; mark a breach or alert the engine matched to a recorded data break as data-affected |
 | **Do with a person's sign-off** | Anything else that leaves the function: an explanation, a notice, a pack, minutes; the terms, events and recorded decisions it extracted, before any is used |
-| **Never do** | Send any other message; make an investment decision; write a recommendation, an opinion or its conditions; decide what matters, what to escalate or whether a breach is accepted; set a shock size; change a threshold, a limit, a rule or any other governed parameter; correct data; read external news or commentary; present a precedent as a recommendation |
+| **Never do** | Send any other message; make an investment decision; write a recommendation, an opinion or its conditions; decide what matters, what to escalate or whether a new timeline for an alert is approved; set a shock size; change a threshold, a limit, a rule or any other governed parameter; correct data; read external news or commentary; present a precedent as a recommendation |
 
 Everything else outward stays with a person. The AI can start work inside the analytics engine and act under a rule a
 person has set, but it cannot commit the function to a view, a decision or any message the rule does not cover.

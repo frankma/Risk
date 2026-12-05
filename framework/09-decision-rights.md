@@ -49,11 +49,11 @@ as a whole.
 |---|---|---|
 | What a portfolio holds, and each trade | Portfolio manager | [Philosophy](00-philosophy.md#why-a-risk-function-exists) |
 | What counts as an exception, how the queue is triaged, the analyses set for each rule and the list the AI may choose from | Head of risk, on the proposal of the steward of the rules | [Controls](08-controls.md#governed-parameters) |
-| A new portfolio's first internal limits; a change to an internal limit | Head of risk; risk committee | [Limits and escalation](04-limits-and-escalation.md#who-approves-what) |
+| A new portfolio's first internal limits; a change to an internal limit | Head of risk | [Limits and escalation](04-limits-and-escalation.md#who-approves-what) |
 | A drawdown tolerance the governing documents do not state | Head of risk | [Performance risk](../pillars/performance-risk.md#mandate-terms) |
 | Which items to act on first, whether each matters, and what to put to the portfolio manager | Risk manager | [Principles](05-principles.md#what-the-risk-manager-adds) |
-| How a breach of an internal limit is handled | Portfolio manager; the risk committee where the risk manager disagrees | [Limits and escalation](04-limits-and-escalation.md#the-breach-lifecycle) |
-| Accepting a breach of an internal limit for a set period | Head of risk | [Limits and escalation](04-limits-and-escalation.md#who-approves-what) |
+| How an alert is handled: rectify by its deadline, or propose a new timeline | Portfolio manager | [Limits and escalation](04-limits-and-escalation.md#the-breach-and-alert-lifecycle) |
+| A new timeline for an alert; a refusal the portfolio manager disputes | Head of risk; risk committee | [Limits and escalation](04-limits-and-escalation.md#who-approves-what) |
 | Whether a new kind of instrument can be held, as the risk function measures it | Risk manager | [Market risk](../pillars/market-risk.md#workflows-in-this-pillar) |
 | Shock sizes, scenario calibration and how plausible a reverse stress is | Risk manager | [Market risk](../pillars/market-risk.md#stress-and-reverse-stress) |
 | Whether the day's measures run on data with a break | Risk manager | [Data integrity](03-data-integrity.md#quality-before-computation) |
@@ -76,7 +76,7 @@ therefore sits with whoever owns the rules.
 - **The rules belong to the risk function.** The materiality thresholds, triage rules, patterns, internal limits, the
   analyses set for each rule, the governed list of analyses, the AI's permissions, the evaluation sets and the controls
   are owned by the risk function. Anyone may propose a change through the steward of the rules, and the head of risk
-  decides it; a change to an internal limit goes to the risk committee. Independent validation and internal audit test
+  decides it, a change to an internal limit included. Independent validation and internal audit test
   the rules and controls themselves, as [controls](08-controls.md#alignment-with-supervisory-expectations) sets out.
 - **The holders report outside the investment line.** The people who hold the oversight rights report to the head of
   risk, who reports outside the investment line.
@@ -121,7 +121,7 @@ or the portfolio manager who explained, and a committee answers for its decision
 | Role | What it holds |
 |---|---|
 | Risk manager | The oversight right for a set of portfolios: prioritising and judging items in the queue, challenging the portfolio manager, confirming what the AI extracted and reviewing what it sent or marked; a share of the function's rules |
-| Head of risk | The function's rights as a whole: what the AI may do, which actions run under a governed rule, changes to the governed parameters, escalation and the acceptance of breaches; and what risk managers' time goes to |
+| Head of risk | The function's rights as a whole: what the AI may do, which actions run under a governed rule, changes to the governed parameters, escalation and the decision on a new timeline for an alert; and what risk managers' time goes to |
 | Portfolio manager | What the portfolio holds; answers to challenge, with evidence; with the investment team, what-ifs and attribution served on governed analyses |
 | Owners of adjacent risks and of data | Their own decisions, made on the same analytics engine and shared record, with what the risk function routes to them |
 | Management | Where AI enters the business, judged by the [measures of value](07-redesign-method.md#measuring-the-result), not by usage |
@@ -164,16 +164,16 @@ outside the investment line, and the analytics engine and the AI do the work.
 - **The holder may sit outside the firm.** A group risk function, or a third party the firm delegates to, may hold the
   rights, and records its decisions in the same shared record under the same rules.
 - **A holder inside the investment line needs safeguards.** Where a firm cannot separate the holder from the investment
-  line, a body outside it, such as the risk committee, approves every change to the rules and reviews every accepted
-  breach, and the arrangement is recorded with its reasons.
+  line, a body outside it, such as the risk committee, approves every change to the rules and reviews every new
+  timeline, and the arrangement is recorded with its reasons.
 - **The AI is no substitute for the holder.** However independent its testing looks, its permissions and the rules
   behind its queue are set by a person, and independence is that person's.
 
 **A large firm** has a dedicated team: holders who do nothing else, reporting to one head of risk. The team is sized by
 the portfolios that need judgement and the rules to look after, not by the outputs it produces, which the analytics
 engine and the AI make. Its members may be colocated with investment teams. What holds them together is the reporting
-line, one set of rules and one methodology, and review of each other's judgement, so that a breach one holder escalates
-is not accepted by another. The line also gives a challenge its standing.
+line, one set of rules and one methodology, and review of each other's judgement, so that a breach or an alert one
+holder escalates is not let pass by another. The line also gives a challenge its standing.
 
 ## Learning the craft
 Supervising the analytics engine and the AI needs people who know what a normal reading looks like and can tell when a

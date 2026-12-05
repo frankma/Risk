@@ -77,18 +77,18 @@ The analytics engine checks them against a list of the terms each type of portfo
 the AI missed shows as a gap to resolve rather than as nothing to confirm. The risk manager confirms the terms. Where
 the documents state no drawdown tolerance, the risk manager proposes one from what the mandate intends, the head of risk
 approves it, and it is recorded as a term like any other. The analytics engine then tests holdings and exposures against
-the confirmed terms and flags style drift and unintended bets. For a hard limit, compliance's coded rule is the master
-reading: the extracted limit is reconciled to it, and a difference is routed to compliance, not settled by the risk
+the confirmed terms and flags style drift and unintended bets. For a hard limit, compliance's reading of the governing
+term governs: the extracted limit is reconciled to it, and a difference is routed to compliance, not settled by the risk
 manager. The risk function owns the objective and style terms, which compliance does not code, once the risk manager has
 confirmed them. For a new portfolio, the terms are first extracted and confirmed in the [new portfolio
 review](new-portfolio-review.md).
 
 ## Materiality and exceptions
 The statuses are those of [market risk](market-risk.md#materiality-and-exceptions): a **breach** is a reading beyond a
-limit, an **exception** is any reading the rules flag for attention today, and a **watch item** is a reading beyond an
-early warning, or a pattern worth watching. Each rule is a [governed
-parameter](../framework/08-controls.md#governed-parameters). **The example values below are illustrative and are not
-recommendations;** each risk function sets its own.
+hard limit, an **alert** a reading beyond an internal limit, an **exception** is any reading the rules flag for
+attention today, and a **watch item** is a reading beyond an early warning, or a pattern worth watching. Each rule is a
+[governed parameter](../framework/08-controls.md#governed-parameters). **The example values below are illustrative and
+are not recommendations;** each risk function sets its own.
 
 | Kind of rule | Example (illustrative) | What it catches | What it gives |
 |---|---|---|---|
