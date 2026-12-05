@@ -9,7 +9,8 @@ The [reader](https://frankma.github.io/Risk/) holds every chapter on one page an
 This is a framework, not an implementation manual or a standard. It is for the people who run, oversee or work with
 investment risk at an asset manager: heads of risk, risk managers, and the portfolio managers, compliance and operations
 colleagues who rely on them. It sets out what a risk function decides and how its work is built around AI, and leaves
-each firm to choose its own methods, thresholds and organisation.
+each firm to choose its own methods, thresholds and organisation. It takes the view of a long-term investor holding
+financial instruments.
 
 It covers investment risk: the market, liquidity and performance of a portfolio. Operational risk, compliance, pricing
 and model validation sit with their owners, and money market funds, exchange-traded funds and advised model portfolios

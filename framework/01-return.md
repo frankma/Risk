@@ -7,7 +7,7 @@ different decision-makers, and must work together toward one result.
 
 Loosely, top-down views earn **beta**: any return above the risk-free rate that an ETF or a future could have delivered,
 paid by market risk premia and style premia. Bottom-up selection earns **alpha**: the return left once beta is carved
-out.
+out. Each is earned by its own skill, and each also holds luck.
 
 [Performance risk](../pillars/performance-risk.md) splits each portfolio's return into beta and alpha through three
 stacked portfolios: the benchmark portfolio's return above the risk-free rate is policy beta, the increment from it to
@@ -43,8 +43,8 @@ The line between style premia and selection skill moves. A return counts as alph
 it and it is declared as a factor; from then on it is a style premium. Value was once called alpha. So alpha, being what
 is left once beta is carved out, also holds luck and any premium no instrument can yet deliver: the premium for less
 liquid securities is often one, and the holdings that [liquidity risk](../pillars/liquidity-risk.md) flags are [marked
-in the split](../pillars/alpha-and-beta-method.md#the-test-and-its-limits). Only significance over several periods
-separates skill from the rest.
+in the split](../pillars/alpha-and-beta-method.md#the-test-and-its-limits). Luck separates from skill only over a long
+horizon: a return that repeats across periods is skill, and one that comes and goes is luck.
 
 A generator is not a decision. The mandate, the manager or the picks may have set how much of a premium a portfolio
 holds, and [who chose it](01-return.md#who-chose-each-part) is a separate question. Skill in tilts and timing shows in
@@ -73,13 +73,14 @@ Top-down return has two parts, according to whose call it was.
   the promise and earns no one credit.
 - **Active beta, the top-down calls.** The return the top-down portfolio adds to the benchmark portfolio: tilts, which
   are standing positions against the allocation; timing, which is changing exposure over time; and the beta the security
-  picks carry. It is one line, not split between them. A pure stock picker still has sector and style positions, because
-  the picks add up to them: a manager who picks cheap small companies earns value and size premia, which are beta
-  however the picks were made. Active beta is attributed to whoever holds the portfolio's top-down decisions: a chief
-  investment officer or an allocation committee for an overlay, or the portfolio manager. Of any large exposure in it,
-  the risk manager asks whether it was meant: a value tilt in a growth portfolio is a question for the portfolio
-  manager. Active beta is read against the risk budget like any other bet, and an exposure outside the confirmed mandate
-  terms fails the style check.
+  picks carry. It is one line in the split, with the beta the picks carry shown beside it as a memo. A pure stock picker
+  still has sector and style positions, because the picks add up to them: a manager who picks cheap small companies
+  earns value and size premia, which are beta however the picks were made. Active beta is attributed to whoever holds
+  the portfolio's top-down decisions: a chief investment officer or an allocation committee for an overlay, or the
+  portfolio manager. The memo is the exception: the portfolio manager's picks carry it, so the portfolio manager
+  answers for it and the holder of an overlay does not. Of any large exposure in active beta, the risk manager asks
+  whether it was meant: a value tilt in a growth portfolio is a question for the portfolio manager. Active beta is read
+  against the risk budget like any other bet, and an exposure outside the confirmed mandate terms fails the style check.
 
 Alpha is attributed to whoever selected the securities. A portfolio's active return is active beta plus alpha, after the
 cost of holding the beta.
