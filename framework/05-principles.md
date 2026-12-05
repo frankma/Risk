@@ -91,12 +91,12 @@ method's [plan for the risk manager's time](07-redesign-method.md#a-plan-for-the
 looks for what the manual process could not do at all, because it needed more data, more frequent checks or more
 connections than people could manage.
 
-**In practice.** Once the analytics engine covers every portfolio continuously, liquidity can be monitored continuously
-rather than at each periodic stress test, and signals can be connected across market, liquidity and performance risk to
-see where they combine. The [integrated view](../pillars/integrated-view.md) is the clearest example. The AI adds work
-of another kind: every item in a pillar's queue and in the integrated view arrives investigated, every governing
-document, notice and set of minutes is read into records the analytics engine can test, and every explanation a
-portfolio manager gives can be tested against the data.
+**In practice.** Once the analytics engine covers every portfolio every day, liquidity can be monitored daily, with a
+stress test the day an event fires a trigger rather than at each periodic one, and signals can be connected across
+market, liquidity and performance risk to see where they combine. The [integrated view](../pillars/integrated-view.md)
+is the clearest example. The AI adds work of another kind: every item in a pillar's queue and in the integrated view
+arrives investigated, every governing document, notice and set of minutes is read into records the analytics engine can
+test, and every explanation a portfolio manager gives can be tested against the data.
 
 ### 7. Hand over judgement, not documents
 **What it means.** Once the analytics engine computes and the AI writes, a document passed from one person to another
