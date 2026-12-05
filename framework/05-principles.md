@@ -57,12 +57,12 @@ past figure be rebuilt exactly, as [data integrity](03-data-integrity.md#version
 **What it means.** A risk output with a wrong figure in it is worse than no output. Every figure has a recorded
 computation behind it, with the data snapshot and the version of the logic it ran on, so it can be rebuilt exactly;
 generated text passes the grounding check before anyone sees it, and text with a figure that cannot be reproduced is
-rejected. The same holds for a cause: a draft says what drove a change only where an attribution or decomposition
-computed it.
+rejected. The same holds for what a change came from: a draft says so only where an attribution or decomposition
+computed it, and a cause beyond that is a person's judgement.
 
-**What the check does not show.** It shows that each figure, direction, cause and severity word traces to the facts. It
-does not show that the text is complete, rightly weighted or fairly framed: omission, wrong emphasis, a wrong driver and
-misleading framing are left to the person who reviews it, so review is never a formality.
+**What the check does not show.** It shows that each figure, direction, attribution and severity word traces to the
+facts. It does not show that the text is complete, rightly weighted or fairly framed: omission, wrong emphasis, a wrong
+driver and misleading framing are left to the person who reviews it, so review is never a formality.
 
 **In practice.** [Working with AI](06-working-with-ai.md#where-a-figure-may-come-from) sets out where a figure may come
 from, and [controls](08-controls.md#the-grounding-check) how the check works. The check, and the other controls that
