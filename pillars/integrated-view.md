@@ -127,17 +127,18 @@ and figures are illustrative.**
 |---|---|
 | Fund | Fund K |
 | Pattern matched | Redemption spiral |
-| Shortfall against benchmark, last 12 months | 4.6%, significant against tracking error (performance, exception) |
+| Shortfall against benchmark, last 12 months | 4.6%, material and significant against tracking error (performance, exception) |
 | Net outflows, last month | 3.2% of net assets, near the top of the usual range (liquidity, watch) |
 | Redemption coverage, today / three months ago | 1.8x / 2.6x (liquidity, watch) |
 | Largest issuer weight, today / three months ago | 9.3% / 6.1% (market, watch) |
 | Holdings that take more than 5 days to sell, today / three months ago (run 1) | 31% / 22% of net assets |
 
-> Fund K matches the redemption spiral pattern. It is 4.6% below its benchmark over the last 12 months, a significant
-> shortfall. At the same time, net outflows last month were 3.2% of net assets, near the top of the portfolio's usual
-> range; redemption coverage has fallen from 2.6x to 1.8x over three months; and its largest issuer weight has risen
-> from 6.1% to 9.3%. Over the same three months, holdings that take more than 5 days to sell have risen from 22% to 31%
-> of net assets (run 1). Only the performance signal is at exception; the liquidity and market signals are at watch.
+> Fund K matches the redemption spiral pattern. It is 4.6% below its benchmark over the last 12 months, a material and
+> significant shortfall. At the same time, net outflows last month were 3.2% of net assets, near the top of the
+> portfolio's usual range; redemption coverage has fallen from 2.6x to 1.8x over three months; and its largest issuer
+> weight has risen from 6.1% to 9.3%. Over the same three months, holdings that take more than 5 days to sell have risen
+> from 22% to 31% of net assets (run 1). Only the performance signal is at exception; the liquidity and market signals
+> are at watch.
 
 ## Limits of the view
 The view inherits every limit of the pillar measures it reads, and adds four of its own.
