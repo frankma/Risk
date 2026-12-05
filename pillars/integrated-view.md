@@ -148,7 +148,8 @@ The view inherits every limit of the pillar measures it reads, and adds four of 
 - **Patterns encode judgement.** The rules catch the combinations someone has defined and miss those nobody has.
 - **Signals have different cadences.** Most signals are read daily, including relative return over its rolling window,
   but runs of periods are counted in whole periods and some inputs, such as investor registers, update less often. The
-  view shows each signal's as-of date and treats a signal beyond a set age as stale.
+  view shows each signal's as-of date and treats a signal beyond its expected interval as stale, as [data
+  integrity](../framework/03-data-integrity.md#quality-before-computation) sets out for every domain.
 - **Too many portfolios in the view defeats the purpose.** If the view picks up most portfolios, it becomes another
   report. The share of portfolios in the view the risk manager judges worth action is watched, and the rules are
   tightened when it falls.

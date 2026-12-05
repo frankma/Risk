@@ -41,8 +41,8 @@ alpha: the return left once beta is carved out. Performance risk splits each por
 **The analytics engine computes, the AI investigates and drafts, a person judges.**
 
 Each workflow is redesigned around this pattern, not handed an AI tool. The analytics engine is the deterministic part
-of the system, where the same data and the same logic always give the same figure and every figure can be traced and
-reproduced.
+of the system, where the same data and the same logic give the same figure and every output is stored with the
+lineage that produced it.
 
 | Work | Owner |
 |---|---|

@@ -8,7 +8,7 @@ workflow as it stands. The unit of change is the workflow, not the task.
 |---|---|---|
 | 1 | Redesign, don't insert | Start from the outcome, then rebuild the steps. |
 | 2 | The analytics engine computes, the AI investigates and drafts, a person judges | Each kind of work goes to its owner, on one unified system of data and logic. |
-| 3 | A number that cannot be reproduced is rejected | Every figure traces to a recorded computation that can be rerun; generated text is checked against it, though the check cannot see what was left out. |
+| 3 | A number that cannot be reproduced is rejected | Every figure traces to a recorded computation, stored with its lineage; generated text is checked against it, though the check cannot see what was left out. |
 | 4 | The system checks everything; people judge the exceptions | The analytics engine triages every portfolio; a person prioritises and judges what is material. |
 | 5 | Decide what the risk manager's time is for before starting | Time that is not directed is absorbed by existing work. |
 | 6 | Build what the manual process could not do | Every portfolio checked, every exception investigated, every document read. |
@@ -49,16 +49,19 @@ that need reading, choosing or writing. [Working with AI](06-working-with-ai.md)
 work together.
 
 **One unified system.** The analytics engine is the firm's one unified system: one set of data and one set of logic,
-versioned together and open to everyone who works on a portfolio. The same data and the same logic always give the same
-figure, for anyone, at any later date. That is what lets everyone see the same numbers before a trade, and what lets any
-past figure be rebuilt exactly, as [data integrity](03-data-integrity.md#versioned-as-known) sets out.
+versioned together and open to everyone who works on a portfolio. It may rest on several systems, vendor tools included,
+so long as one record holds every output with the lineage that produced it. The same data and the same logic give the
+same figure, for anyone, at any later date. That is what lets everyone see the same numbers before a trade, and what
+lets any past figure be shown again exactly, as [data integrity](03-data-integrity.md#versioned-as-known) sets out.
 
 ### 3. A number that cannot be reproduced is rejected
 **What it means.** A risk output with a wrong figure in it is worse than no output. Every figure has a recorded
-computation behind it, with the data snapshot and the version of the logic it ran on, so it can be rebuilt exactly;
-generated text passes the grounding check before anyone sees it, and text with a figure that cannot be reproduced is
-rejected. The same holds for what a change came from: a draft says so only where an attribution or decomposition
-computed it, and a cause beyond that is a person's judgement.
+computation behind it, with the data snapshot, the version of the logic and parameters, and the date of any model
+estimate it ran on, and its result is stored, so the figure that was shown can be shown again exactly. Where the logic
+is deterministic, a rerun matches the stored result; where a model re-estimates over time, the stored output is the
+record. Generated text passes the grounding check before anyone sees it, and text with a figure that cannot be
+reproduced is rejected. The same holds for what a change came from: a draft says so only where an attribution or
+decomposition computed it, and a cause beyond that is a person's judgement.
 
 **What the check does not show.** It shows that each figure, direction, attribution and severity word traces to the
 facts. It does not show that the text is complete, rightly weighted or fairly framed: omission, wrong emphasis, a wrong
