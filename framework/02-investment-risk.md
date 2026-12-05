@@ -29,13 +29,19 @@ credit. Funds of funds are read through to their holdings. It calls each a **por
 where the type matters. **The mandate** is the promise, whatever the vehicle: the objective, benchmark, style, limits,
 drawdown tolerance and dealing or withdrawal terms in the governing documents.
 
-Three kinds of portfolio sit outside it:
+Two kinds of portfolio sit outside it, and a third sits outside one pillar:
 
-- **Money market funds,** which follow a specialised regime of their own.
-- **Exchange-traded funds,** because units are created and redeemed through authorised participants, so the calls on the
-  fund's cash do not work as the liquidity pillar assumes.
+- **Money market funds,** which follow a specialised regime of their own that governs their market risk, liquidity and
+  performance alike.
 - **Model portfolios the firm advises on but does not hold,** whose positions and risks sit with the party that
   implements them.
+- **Exchange-traded funds** are read under market and performance risk like any other portfolio, but sit outside the
+  liquidity pillar, because units are created and redeemed through authorised participants, so the calls on the fund's
+  cash do not work as that pillar assumes.
+
+A vehicle whose calls on cash or governing terms differ, such as a fixed-maturity fund or a portfolio sub-managed by
+another firm, uses the same pillars with its measures adapted to what calls it faces, and the adaptation is recorded as
+a design choice.
 
 ## Scope and boundaries
 A risk function should be clear about where investment risk ends, so that each risk has one owner and nothing is assumed
@@ -70,6 +76,11 @@ flagged as unpriceable or a breach that may have a legal reading, are routed to 
 the pillar. And what an adjacent risk does to a portfolio, such as a trade error that changes its holdings or a
 counterparty default that cuts its value, is read in the pillars against the mandate, while the cause stays with its
 owner.
+
+The risk function measures the consequence however it arose: a loss, a liquidity shortfall or a reading beyond a limit
+is a reading like any other, with the same status, owner and deadline. It routes the cause to its owner with the
+evidence, as a data break is routed to the owner of its source, and tracks it until it is closed. The owner decides the
+cause; an outside cause is never a reason not to measure or escalate.
 
 A boundary divides decisions, not data or computation. The functions on either side work on the same unified system and
 read the same shared record under their own entitlements; what the table assigns is who decides, as [decision
