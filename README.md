@@ -13,8 +13,8 @@ each firm to choose its own methods, thresholds and organisation. It takes the v
 financial instruments.
 
 It covers investment risk: the market, liquidity and performance of a portfolio. Operational risk, compliance, pricing
-and model validation sit with their owners, and money market funds, exchange-traded funds and advised model portfolios
-are outside it ([scope](framework/02-investment-risk.md#scope-and-boundaries)).
+and model validation sit with their owners. Money market funds and advised model portfolios are outside it, and
+exchange-traded funds are outside the liquidity pillar ([scope](framework/02-investment-risk.md#scope-and-boundaries)).
 
 ## Investment risk, in three pillars
 A risk function challenges investment decisions against the mandate, and serves the investment function with insight
@@ -94,5 +94,6 @@ follows beneath it. Reading the essentials in order gives the framework; the det
 Each chapter ends with the public sources it draws on.
 
 ## Disclaimer
-This framework is general and illustrative. It is not advice for any particular firm, and any implementation should be
+This framework is general and illustrative. It has not been tested in a live risk function, and every figure in it is
+illustrative. It is not advice for any particular firm, and any implementation should be
 assessed against the firm's own policies and applicable regulation.

@@ -56,11 +56,10 @@ estimator, a default, a threshold convention, how a pillar is scoped), stop and 
 ## Keeping the framework consistent
 - A change to a chapter's scope updates every chapter that refers to it, the map in `README.md` and the concept map in
   `framework/concept-map.md`, in the same commit.
-- `framework/` holds the cross-cutting chapters; `pillars/` holds one chapter per pillar plus the integrated view,
-  the alpha and beta method and the new portfolio review;
-  `reference/` is for runnable code; `docs/` holds the film; `tools/` holds the script that builds the reader from the
-  chapters. GitHub Pages publishes the reader at the site's root and the film at `film/` after each merge to master;
-  the reader links to the film from its rail.
+- `framework/` holds the cross-cutting chapters; `pillars/` holds one chapter per pillar plus the integrated view, the
+  alpha and beta method and the new portfolio review; `reference/`, not yet created, will hold runnable code; `docs/`
+  holds the film; `tools/` holds the script that builds the reader from the chapters. GitHub Pages publishes the reader
+  at the site's root and the film at `film/` after each merge to master; the reader links to the film from its rail.
 - The film shows the framework's concepts, terms and steps. A change to any of them that the film shows updates
   `docs/index.html` in the same commit.
 

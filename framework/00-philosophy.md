@@ -56,9 +56,12 @@ Each of the eight beliefs below is a deliberate choice, and together they are th
 limit, guideline or regulation settles a question, they decide, and every model and every rule the risk function writes
 is judged against them.
 
-1. **The mandate, never the asset manager, sets the risk appetite.** Appetite belongs to the client, expressed as a
-   benchmark, a tracking error budget, a drawdown tolerance, guidelines and liquidity terms. The capital at risk is the
-   clients', not the firm's. Whatever its cause, a risk is measured by what it does to the mandate.
+1. **The mandate, not the risk function or its managers, sets the risk appetite.** Appetite belongs to the client,
+   expressed as a benchmark, a tracking error budget, a drawdown tolerance, guidelines and liquidity terms. For a pooled
+   fund the firm writes the mandate at launch, and from the day investors subscribe it binds the firm as a client's
+   would. Where the documents are silent on a term, the risk manager proposes one from what the mandate intends and the
+   head of risk approves it. The capital at risk is the clients', not the firm's. Whatever its cause, a risk is measured
+   by what it does to the mandate.
 2. **Intended risk is the product; unintended risk is the hazard.** Clients hire the investment team for the bets it
    means to take. The first job is to find the ones nobody chose: a value tilt in a growth portfolio, a rates bet in a
    credit portfolio, a crowded factor riding along with stock picks.

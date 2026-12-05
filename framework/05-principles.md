@@ -111,9 +111,11 @@ an escalation, or a decision and its reasons, each linked to the items it concer
 **In practice.** A message to a portfolio manager carries the question and links to the item; it does not retell the
 facts. A committee or board receives a **decision paper**: what it must decide, the risk function's view and the
 reasons, with each figure linked to the record, and its minutes record the decision. Documents the firm owes outside,
-such as reports to clients and regulators, follow their own rules. An item reaches readers outside the risk function
-only once a person has signed it off, or under a governed rule, as [controls](08-controls.md#sign-off-points) sets out.
-Each workflow's output is defined by which items in the record each reader reads and what judgement goes to whom.
+such as reports to clients and regulators, follow their own rules. A body that does not read the record, such as a
+trustee or a client, receives a document drawn from it, with the same figures, each traceable to the record. An item
+reaches readers outside the risk function only once a person has signed it off, or under a governed rule, as
+[controls](08-controls.md#sign-off-points) sets out. Each workflow's output is defined by which items in the record each
+reader reads and what judgement goes to whom.
 
 ## What the risk manager adds
 In a redesigned process the system produces the outputs, and the risk manager's time goes to the work only a person can

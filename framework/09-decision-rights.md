@@ -158,6 +158,13 @@ These are rights held by people, not separate teams; in a small core one person 
 Every firm needs a risk function, and its size follows the firm's: the rights do not change, the number of people who
 hold them does.
 
+**Depth follows materiality.** The analytics engine checks every portfolio every day whatever its size, because that
+costs the function nothing. What scales is the people's time: a portfolio's materiality, set by its size, its risk, its
+complexity and the investors it serves, decides how many of its measures carry limits and early warnings, how often the
+risk manager reviews it in depth and how closely its outputs are read. Each portfolio's tier is recorded and held as a
+[governed parameter](08-controls.md#governed-parameters). A measure with nothing to measure, such as margin calls on a
+portfolio without derivatives, is not applicable and is not run.
+
 **A small firm** cannot afford people dedicated to the rights. One person holds them all, often with another role
 outside the investment line, and the analytics engine and the AI do the work.
 
