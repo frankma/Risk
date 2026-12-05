@@ -78,6 +78,7 @@ recommendations;** each risk function sets its own.
 | Redemption coverage | Unencumbered liquid assets that can be raised within the limit's horizon, below a set multiple of the stressed calls on cash due within it | Portfolios that may not meet their calls | Breach below a hard limit, alert below an internal limit; watch item below the early warning set above it | No |
 | Large redemption | A single redemption above a set share of net assets | Events that change the profile | Exception | Yes |
 | Margin and collateral calls | Calls under stress above a set share of unencumbered liquid assets | Derivative positions draining liquidity | Exception | Yes |
+| Fairness gap | The cost of selling the most liquid holdings first, set against selling a slice of every holding, above a set level | Cost shifted onto the investors who stay | Watch item | No |
 | Flows against history | Net outflows outside the portfolio's usual range | Unusual investor behaviour | Watch item | No |
 | Investor and distributor concentration | One investor or distributor above a set share of the portfolio | Dependence on few investors or distributors | Exception | Yes |
 | Market liquidity | Time or cost to sell rising above a set level | Assets becoming harder to sell | Exception | Yes |
@@ -132,26 +133,41 @@ Redemption coverage reads the capacity test, because it asks whether the call ca
 is shown beside it: it measures how much of the cost of meeting the call would be shifted onto the investors who stay if
 the portfolio sold its most liquid holdings first, which is the "fair cost" in the pillar's question made measurable.
 
+The cost of meeting a call has two parts: the transaction cost of selling, and the price impact of selling in size,
+both set out under [time and cost to sell](liquidity-risk.md#time-and-cost-to-sell). It is fair when it falls on the
+investors who leave, through the portfolio's tools, and not on those who stay. The gap shows how much would fall on
+them, in cost and in how much less liquid the remaining portfolio is.
+
 **Coverage has a horizon.** Assets that take a month to sell do not cover a call due in two days, so coverage compares
 what can be raised within a period with the calls due within it. It is shown over several horizons, illustrated here as
 1 day, 1 week and 1 month. The internal limit applies at the horizon that matches the portfolio's dealing frequency,
 notice period and settlement period, because that is how long the portfolio has to pay; every horizon stays visible, so
 a shortfall at another one is seen even where no limit applies.
 
+**Coverage is a ratio.** At each horizon it is what can be raised within the horizon divided by the calls due within it.
+What can be raised is cash at par plus the proceeds of selling each unencumbered holding, net of the cost of selling it
+and counted only if the sale settles within the horizon. Borrowing lines and liquidity management tools are not
+counted; they are shown beside it as readiness, because they depend on others and may not be there in a stress. Calls
+are gross: no subscription is counted against them.
+
 ### Time and cost to sell
 | Choice | Options | Trade-off |
 |---|---|---|
-| Time | Fixed buckets by asset type; a capped share of each holding's daily volume | Buckets are simple but blind to size; a share of volume scales with the position |
+| Time | A capped share of each holding's daily volume where volume is observed; otherwise buckets by asset type and the position's size, as for most assets traded over the counter | Buckets are simple but blind to volume; a share of volume scales with the position |
 | Volumes under stress | Normal volumes; volumes reduced by a stress factor | Normal volumes flatter exactly when liquidity matters |
 | Cost | The bid-offer spread alone; the spread plus a market-impact model | The spread alone misses the price move that a large sale causes |
+
+The basis is chosen for each asset type and shown for each holding, and the buckets are governed parameters.
 
 **Illustrative setup** (not a recommendation): time from a capped share of each holding's daily volume, with volumes
 reduced under stress; cost as half the bid-offer spread plus a market-impact term that rises with the square root of the
 trade's size relative to daily volume, scaled by the holding's volatility.
 
 ### Calls on cash
-The calls a portfolio could face are built from three scenarios, and **the worst of the three binds**: coverage is
-tested against the largest, not their sum, because the three overlap:
+The investor outflow a portfolio could face is built from three scenarios. They describe the same outflow from different
+angles, so they are not added: **the largest binds**. The calls that do not depend on investors, which are margin and
+collateral calls and the three below, are added to each one under the same market shock, and coverage is tested
+against the largest total.
 
 - **The portfolio's own history:** the largest outflows it has seen over a set horizon.
 - **Behaviour by investor type:** stressed outflows applied by type of investor.
@@ -162,14 +178,21 @@ single large holder, and concentration misses a broad run. For other vehicles, t
 they face: a segregated mandate's withdrawals and planned cash needs, a closed-ended fund's borrowing to roll over,
 distributions and commitments, and margin and collateral calls on any portfolio that holds derivatives.
 
-Two further calls are counted in every scenario, because they arrive whatever investors do.
+Three further calls are counted in every scenario, because they arrive whatever investors do.
 
+- **Obligations already due.** Purchases already made and settling, and fees and distributions payable within the
+  horizon.
 - **Currency hedges that roll.** A hedge that has lost value is settled in cash when it rolls. This covers a portfolio's
   own hedges and the hedges of its hedged share classes: the loss belongs to the class, but it is paid from the
   portfolio's cash.
 - **Securities lending.** Cash collateral is returned when a loan ends, so where it has been reinvested, the
   reinvestment is measured for time and cost to sell like any other holding. A security on loan can be sold only once it
   has been recalled, which the next section covers.
+
+Each scenario needs data the firm may not hold. Where the registers show only the distributor, not the investors behind
+it, the behaviour and concentration scenarios run at the distributor's level, and the proxy is flagged under the proxy
+policy. Where a scenario cannot run at all, it is shown as not assessed, the others still bind, and coverage is marked
+as resting on fewer scenarios.
 
 ### Encumbrance and second-round effects
 - **Encumbered assets are not liquid.** Collateral already posted is left out of what a portfolio can raise, and a
@@ -187,6 +210,7 @@ Two further calls are counted in every scenario, because they arrive whatever in
 | Time and cost to sell | Volumes and costs worsen under stress, when redemptions rise; figures on normal volumes understate both | Comparison with trading in stressed periods |
 | Market-impact model | Impact depends on who else is selling; when many sell at once it understates the cost | Comparison with the cost of past large sales |
 | Scenarios for calls on cash | Investor behaviour differs from the assumption; it errs either way, and understates in a run | Comparison with realised flows |
+| Investor data | Registers show distributors, not the investors behind them, and update less often; concentration and behaviour are understated where the data is coarse | Proxy flags; the register's date; comparison with realised flows |
 | Redemption coverage | Outflows and market stress arrive together, so coverage on either alone overstates it | Scenarios that stress both sides at once |
 | Margin and collateral calls | Calls rise with the market moves that cut liquidity, so treating them apart understates the strain | One market shock applied to margin and to liquidity together |
 | Any measure using prices | Stale prices make holdings look stable, understating volatility and the cost to sell | Stale flags; sale prices against prior prices |
