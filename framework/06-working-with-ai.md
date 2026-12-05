@@ -2,9 +2,9 @@
 
 ## The essentials
 **The AI** investigates and drafts. Within a governed list it chooses which analysis to run next, but it computes no
-figure of its own and leaves what matters to people to judge. It is the language model that also extracts and
-challenges; statistical and machine-learning models belong to the analytics engine, validated as models and
-deterministic once fitted.
+figure of its own. What it follows up and what it puts in a draft shape what a reviewer sees, so a person judges what
+matters and checks what the draft leaves out. It is the language model that also extracts and challenges; statistical
+and machine-learning models belong to the analytics engine, validated as models and deterministic once fitted.
 
 It works in three modes: it prepares outputs from the analyses run for each item in the queue, following up where they
 point further; investigates a person's question; and challenges a conclusion against the data. It reads governing
@@ -16,8 +16,8 @@ omission or a wrong driver, a person does.
 
 The AI may draft, choose follow-up analyses from a governed list, run them and propose. Under a governed rule it may
 also send a routine notice of a breach or an alert, or mark one that came from a data break as data-affected, and a
-person reviews each the same day. It never decides what matters, makes an investment decision, writes a recommendation
-or changes a governed parameter.
+person reviews each the same day. It never decides what matters: the rules decide what reaches the queue, and a person
+judges each item. Nor does it make an investment decision, write a recommendation or change a governed parameter.
 
 ## Three modes of working
 | Mode | What starts it | What the AI does | What the person does |
@@ -94,10 +94,12 @@ what it may never do. The pillar chapters state these limits where they bite; th
 | **Do alone** | Follow up each item in the queue with further governed analyses, within the cap; draft text from computed facts; run a governed analysis; compose an exploratory query; start a run inside the analytics engine; extract terms, events and recorded decisions from documents, notices and minutes; cite precedent from the record; propose scenarios, questions and challenges |
 | **Do under a governed rule, reviewed the same day** | The [automated actions](08-controls.md#automated-actions), where the analytics engine decides the rule applies: send a notice of a breach or an alert that the rule covers, such as a passive alert on a standard template, once the grounding check passes; mark a breach or alert the engine matched to a recorded data break as data-affected |
 | **Do with a person's sign-off** | Anything else that leaves the function: an explanation, a notice, a pack, minutes; the terms, events and recorded decisions it extracted, before any is used |
-| **Never do** | Send any other message; make an investment decision; write a recommendation, an opinion or its conditions; decide what matters, what to escalate or whether a new timeline for an alert is approved; set a shock size; change a threshold, a limit, a rule or any other governed parameter; correct data; read external news or commentary; present a precedent as a recommendation |
+| **Never do** | Send any other message; make an investment decision; write a recommendation, an opinion or its conditions; decide what matters, what to escalate or whether a new timeline for an alert is approved; close a breach or an alert; set a shock size; change a threshold, a limit, a rule or any other governed parameter; correct data; read external news or commentary; present a precedent as a recommendation |
 
 Everything else outward stays with a person. The AI can start work inside the analytics engine and act under a rule a
-person has set, but it cannot commit the function to a view, a decision or any message the rule does not cover.
+person has set, but it cannot commit the function to a view, a decision or any message the rule does not cover. Each
+tier has its own correction: what the AI does alone is withdrawn before it leaves the function, an action under a
+governed rule is corrected or recalled the same day, and what a person signs is the signer's to correct.
 
 ## Supervising the AI
 Working with the AI is a skill, and the hardest part of it is staying critical of fluent text.

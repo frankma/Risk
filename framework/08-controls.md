@@ -57,10 +57,11 @@ that the passage exists and that any figure taken from it appears there; the rea
 "within" and "breached", are tested against the linked facts. With a limit of 2.00%, "VaR fell from 1.84% to 2.31%,
 within its limit" fails twice, though every number in it is a computed fact. (The values are illustrative.)
 
-**Causes are computed, not asserted.** A sentence may say that one thing drove or caused another only where an
-attribution or decomposition computed that link and the sentence is linked to it. "The rise came from the technology
-basket" passes when the decomposition shows it; "the outflows came from the underperformance" fails, because no
-analysis computes it.
+**Contributions are computed; causes are judged.** A sentence may say that a move came from a component, or that one
+thing contributed to another, only where an attribution or decomposition computed that link and the sentence is linked
+to it. "The rise came from the technology basket" passes when the decomposition shows it; "the outflows came from the
+underperformance" fails, because no analysis computes it. A cause beyond what a decomposition shows is a person's
+judgement: the person who states it owns it, with its evidence and assumptions.
 
 **Quantifiers and severity follow the facts.** Words of proportion, such as "most", "half" and "nearly all", are tested
 against the share they describe, under bands held as a governed parameter: "most" means more than half. Words of
@@ -82,10 +83,10 @@ The check runs on every piece of generated text in a workflow. The step tables s
 later draft, such as a message, a decision note, minutes or a decision paper, passes the same check before anyone sees
 it.
 
-The check covers numbers, the direction of a change, comparisons with a limit or threshold, causes, quantifiers and
-severity. It does not test what was left out, whether the reasoning is sound or whether the emphasis is right; those
-remain the risk manager's judgement at the sign-off point, and [evaluation](08-controls.md#evaluation) tests how well
-that judgement is exercised.
+The check covers numbers, the direction of a change, comparisons with a limit or threshold, what a move is attributed
+to, quantifiers and severity. It does not test what was left out, whether the reasoning is sound or whether the emphasis
+is right; those remain the risk manager's judgement at the sign-off point, and [evaluation](08-controls.md#evaluation)
+tests how well that judgement is exercised.
 
 ## AI permissions
 The AI works under a permission the risk function sets and records, as [working with
@@ -270,9 +271,11 @@ The risk function tests its own AI steps day to day, through the grounding check
 above, because the limits of its own measures and tools are its responsibility. It is not the only judge of them.
 The independent validation function, which sits outside the risk function as set out in [investment
 risk](02-investment-risk.md), reviews each AI step, the grounding check and each tool the risk function builds in-house,
-at first use and at each material change: a new model, a changed prompt or template, a new analysis on the governed list
-or a change to the check itself. Internal audit tests that the controls operate as described, from the audit trail, the
-sign-offs and the change records. A firm should map these expectations to the specific requirements that apply to it.
+at first use and at each material change: a new model, a new analysis on the governed list, a change to the check
+itself, or a change to the prompt or template of a step rated high impact. Other changes to prompts and templates pass
+the evaluation set and are reviewed on the validation function's own cycle. Internal audit tests that the controls
+operate as described, from the audit trail, the sign-offs and the change records. A firm should map these expectations
+to the specific requirements that apply to it.
 
 ## Sources
 - International Organization of Securities Commissions (2021). *The Use of Artificial Intelligence and Machine Learning
