@@ -10,7 +10,8 @@ the return and where style drift or unintended bets are forming. The risk manage
 into the next review.
 
 **Assess, after a period:** attribution splits each portfolio's return by decision, by factor and into beta and alpha,
-and significance over several periods shows how far a result could be luck. The analytics engine triages the period's
+and significance over several periods shows how far a result could be luck, and its size against the promise shows
+whether it matters. The analytics engine triages the period's
 issues, and the AI investigates them and drafts a challenge pack: questions for the portfolio manager, each linked to
 its evidence. The risk manager sets the agenda and runs the review on evidence independent of the portfolio manager; the
 AI tests each explanation against the data, and agreed actions are tracked until closed.
@@ -53,7 +54,8 @@ other workflows feed it. It runs in ten steps:
 - **Attribution** splits return by decision (allocation and selection), by factor and, through the [alpha and beta
   method](alpha-and-beta-method.md), into [beta and alpha](../framework/01-return.md), and shows each beta line by the
   [return generator](../framework/01-return.md#what-generates-return) that paid it: market risk premia or style premia;
-  alpha is read against selection skill, which only significance can confirm. The generator tells the risk manager [how
+  alpha is read against selection skill, which shows only over a long horizon, as a return that repeats. The generator
+  tells the risk manager [how
   the return could stop](../framework/01-return.md#how-does-each-generator-fail), which sets the question to put to the
   portfolio manager.
 - **Daily brief.** The AI investigates each day's items through the analytics engine, in the prepare mode, and drafts
@@ -92,8 +94,10 @@ are not recommendations;** each risk function sets its own.
 
 | Kind of rule | Example (illustrative) | What it catches | What it gives |
 |---|---|---|---|
-| Significant shortfall | Cumulative shortfall net of fees against benchmark or objective, both significant, with a t-statistic below a set level such as -2, and larger than a set size | Missing the promise by more than noise, and by enough to matter | Exception |
+| Material shortfall | Cumulative shortfall net of fees against benchmark or objective, larger than a set size set against the tracking error and the tolerance clients are known to hold; its t-statistic is shown beside it | Missing the promise by enough to matter, whatever the strength of the evidence | Exception |
+| Significant shortfall, not material | A t-statistic below a set level such as -2, on a shortfall smaller than the set size | Missing the promise by more than noise, but by little | Watch item |
 | Shortfall not yet significant | A shortfall over the rolling window, on both short windows, or in several consecutive periods | A shortfall that may become significant | Watch item |
+| Peer position | The bottom quartile of the peer group over a stated window of one to three years | Underperformance that clients act on before evidence accumulates | Watch item |
 | Ex-post tracking error | Outside the range the mandate terms imply | Too much or too little active risk taken | Exception |
 | Drawdown | Realised drawdown, absolute or relative, beyond its tolerance | Losses that end mandates | Exception |
 | Active share | Falling for several consecutive quarters | A portfolio moving towards its benchmark | Exception |
@@ -101,8 +105,9 @@ are not recommendations;** each risk function sets its own.
 | Style consistency | Exposures outside the confirmed mandate terms | Style drift | Exception |
 | Overdue action | An agreed action past its due date | Follow-up that has stalled | Exception |
 
-The analytics engine triages issues for each portfolio, exceptions before watch items. Significant issues come above
-those that are not, because significance weighs both the size of a shortfall and how long it has lasted. Issues where
+The analytics engine triages issues for each portfolio, exceptions before watch items. Material issues come above
+those that are not, and a significant issue above one that is not, because significance weighs both the size of a
+shortfall and how long it has lasted. Issues where
 the outcome and the way it was achieved both depart from the promise come first. Overdue actions are always shown, so
 that the review starts from what was agreed last time.
 
@@ -164,18 +169,28 @@ Relative return and drawdown are computed every day over the rolling window, so 
 as it forms rather than at the end of a quarter.
 
 Beside every information ratio, the **t-statistic** shows how much of it could be noise: the ratio times the square root
-of the number of years measured. At an information ratio of 0.5 it takes about 16 years to reach a t-statistic of 2.
-Showing it on every report keeps one good period from being read as skill. The statistic assumes returns that are
-independent from one period to the next; overlapping windows and many portfolios tested at once make false alarms more
-likely, so it is evidence to weigh, not proof.
+of the number of years measured. It is shown with the number of periods behind it, and not shown below a minimum
+history, held as a governed parameter. At an information ratio of 0.5 it takes about 16 years to reach a t-statistic of
+2, which is why skill shows only over a long horizon, as a return that repeats. Showing the statistic on every report
+keeps one good period from being read as skill. It assumes returns that are independent from one period to the next;
+overlapping windows and many portfolios tested at once make false alarms more likely, so it is evidence to weigh, not
+proof.
 
-The same statistic tests a shortfall: the cumulative shortfall over a window, divided by the tracking error scaled to
-the window's length. A shortfall is **significant** when the statistic falls below a set level, illustrated here as -2,
-on the rolling window or any longer one; it gives an exception only when it is also larger than a set size, so that it
-matters as well as being more than noise. A count of losing periods throws away the size of each shortfall, and a
-manager with real skill still loses in many periods, so a run of periods gives a watch item and only significance gives
-an exception. For a portfolio with an objective and no benchmark, the shortfall is set against the volatility of its
-return over the objective.
+A shortfall is read on three separate counts, and none stands in for another.
+
+- **Evidence** is the same statistic applied to the shortfall: the cumulative shortfall over a window, divided by the
+  tracking error scaled to the window's length. A shortfall is **significant** when the statistic falls below a set
+  level, illustrated here as -2, on the rolling window or any longer one. It arrives sooner than evidence of skill: a
+  shortfall of two tracking errors over one year is already significant.
+- **Materiality** is the size of the shortfall against what was promised: a set size against the tracking error and
+  against the tolerance a client or distributor is known to hold.
+- **Action** is what the rules do with the two. A material shortfall gives an exception whether or not it is yet
+  significant, and says how strong the evidence is; a significant shortfall that is not material gives a watch item. A
+  count of losing periods throws away the size of each shortfall, and a manager with real skill still loses in many
+  periods, so a run of periods gives a watch item only.
+
+For a portfolio with an objective and no benchmark, the shortfall is set against the volatility of its return over the
+objective.
 
 ### Benchmarks and peer groups
 A benchmark decides every relative figure, so it is tested before it is used and reviewed while it is used. A sound
