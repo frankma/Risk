@@ -148,17 +148,18 @@ Escalation follows a stated path. **The deadlines are illustrative.**
 | A decision on an alert passes its deadline | Analytics engine | Head of risk | The same day | Require the rectification, or take it to the risk committee |
 | The portfolio manager disagrees with the head of risk's refusal of a new timeline for an alert | Portfolio manager | Risk committee | Its next meeting, or one called within 5 business days | Require rectification by a date, approve the new timeline, or change the limit |
 | The risk committee cannot resolve a breach or an alert, or its decision is not followed | The risk committee's chair | The executive committee, the risk committee's parent body | Its next meeting, or one called sooner | Direct the outcome |
-| The executive committee cannot resolve a breach or an alert | The executive committee's chair | The board | Its next meeting, or one called sooner | Direct the outcome; the board is the last resort |
-| A member of the risk committee dissents from its decision | The member | The board | The board's next report | Ask the committee to review its decision; the decision stands until then |
+| The executive committee cannot resolve a breach or an alert | The executive committee's chair | The board | Its next meeting, or one called sooner | Direct the outcome; the board, or its risk or audit committee where it has one, is the last resort |
+| A member of the risk committee dissents from its decision, or the head of risk from the executive committee's | The member, or the head of risk | The board | The board's next report | Ask the committee to review its decision; the decision stands until then |
 | A breach of a hard limit | Risk function | Compliance | The same day | Under compliance's process |
 | Product governance proceeds against the risk function's opinion on a new portfolio | Head of risk | Risk committee | Its next meeting | Require conditions, or record the dissent for the board |
 | A watch list portfolio that investment oversight escalates | Investment oversight | Risk committee | Its next meeting | Require an action by a date, or keep the portfolio under watch |
+| A portfolio the risk function judges unresolved | Head of risk | Risk committee | Its next meeting | Require an action by a date, or keep the portfolio under watch |
 
 **The risk committee decides a disputed alert and an escalated watch list portfolio,** and its decision binds the
 portfolio manager. It is a committee of the executive committee, with authority delegated over risk
 decisions; it is chaired by someone independent of the investment teams, and includes the head of risk and the head of
 investments. At the executive committee, the chief executive and the investment and business heads settle a breach or an
-alert together.
+alert together, with the head of risk putting the risk function's view.
 
 **The board sees the outcomes.** On its reporting cycle, the board receives the breaches of hard limits, the alerts
 under a new timeline and their deadlines, the committee's binding decisions and any dissent. What the client of a

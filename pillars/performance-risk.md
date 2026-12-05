@@ -222,8 +222,8 @@ The general [controls](../framework/08-controls.md) apply in full. This pillar a
 - **Evidence is independent.** The challenge pack is built from the risk function's own data, not from material the
   portfolio manager supplies.
 - **Questions are chosen by the risk manager.** Drafted questions are proposals; the risk manager decides what to ask.
-- **Watch list exits are decided.** A portfolio leaves the watch list only by a recorded decision, not because its
-  actions were closed automatically, whichever workflow added it.
+- **Watch list exits are decided.** A portfolio leaves the watch list only by the head of risk's recorded decision, not
+  because its actions were closed automatically, whichever workflow added it.
 - **The split reconciles before drafting.** The lines of the [alpha and beta](alpha-and-beta-method.md) split must sum
   to the gross return, and alpha must show no exposure to a declared factor, within stated tolerances, before the AI
   drafts from them. A split that fails is an exception in its own right. A missing-factor flag goes to the risk manager.

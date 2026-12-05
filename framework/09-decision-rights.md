@@ -14,8 +14,9 @@ decision-maker.
 | One decision-maker for each decision | However many people and systems contribute, each decision is a person's or a committee's, recorded with the one who made it, who is accountable for it. |
 
 The portfolio manager decides what a portfolio holds. The risk function decides what counts as an exception, sets
-internal limits, judges what matters, challenges and escalates. The risk committee decides what the risk function
-escalates to it. Compliance, pricing, independent validation and product governance hold the decisions [investment
+internal limits, judges what matters, challenges and escalates. The head of risk decides operational calls; the risk
+committee decides the framework and what the firm does across portfolios, and steps in on a dispute. Compliance,
+pricing, independent validation and product governance hold the decisions [investment
 risk](02-investment-risk.md#scope-and-boundaries) assigns them.
 
 Every firm needs a risk function, and the rights stay the same whatever its size; the number of people who hold them
@@ -49,13 +50,18 @@ as a whole.
 |---|---|---|
 | What a portfolio holds, and each trade | Portfolio manager | [Philosophy](00-philosophy.md#why-a-risk-function-exists) |
 | What counts as an exception, how the queue is triaged, the analyses set for each rule and the list the AI may choose from | Head of risk, on the proposal of the steward of the rules | [Controls](08-controls.md#governed-parameters) |
+| What a risk measure or governed analysis computes, and a change to it | Head of risk, after independent validation's review | [Roles](09-decision-rights.md#roles) |
 | A new portfolio's first internal limits; a change to an internal limit | Head of risk | [Limits and escalation](04-limits-and-escalation.md#who-approves-what) |
 | A drawdown tolerance the governing documents do not state | Head of risk | [Performance risk](../pillars/performance-risk.md#mandate-terms) |
 | Which items to act on first, whether each matters, and what to put to the portfolio manager | Risk manager | [Principles](05-principles.md#what-the-risk-manager-adds) |
+| Signing off an AI-drafted output | The owner of the output; under a governed rule, the risk manager reviews it the same day | [Controls](08-controls.md#sign-off-points) |
 | How an alert is handled: rectify by its deadline, or propose a new timeline | Portfolio manager | [Limits and escalation](04-limits-and-escalation.md#the-breach-and-alert-lifecycle) |
 | A new timeline for an alert; a refusal the portfolio manager disputes | Head of risk; risk committee | [Limits and escalation](04-limits-and-escalation.md#who-approves-what) |
 | Whether a new kind of instrument can be held, as the risk function measures it | Risk manager | [Market risk](../pillars/market-risk.md#workflows-in-this-pillar) |
 | Shock sizes, scenario calibration and how plausible a reverse stress is | Risk manager | [Market risk](../pillars/market-risk.md#stress-and-reverse-stress) |
+| Allotting the risk budget to a portfolio's bets | Risk manager | [Market risk](../pillars/market-risk.md#workflows-in-this-pillar) |
+| Adding a portfolio to the watch list | Risk manager | [Performance risk](../pillars/performance-risk.md#workflows-in-this-pillar) |
+| Taking a portfolio off the watch list | Head of risk | [Performance risk](../pillars/performance-risk.md#workflows-in-this-pillar) |
 | Whether the day's measures run on data with a break | Risk manager | [Data integrity](03-data-integrity.md#quality-before-computation) |
 | Correcting data at source | Each domain's named owner | [Data integrity](03-data-integrity.md#who-owns-what) |
 | A recommendation on a liquidity management tool | Risk manager; the tool's named owner decides its use | [Liquidity risk](../pillars/liquidity-risk.md#workflows-in-this-pillar) |
@@ -122,6 +128,7 @@ or the portfolio manager who explained, and a committee answers for its decision
 |---|---|
 | Risk manager | The oversight right for a set of portfolios: prioritising and judging items in the queue, challenging the portfolio manager, confirming what the AI extracted and reviewing what it sent or marked; a share of the function's rules |
 | Head of risk | The function's rights as a whole: what the AI may do, which actions run under a governed rule, changes to the governed parameters, escalation and the decision on a new timeline for an alert; and what risk managers' time goes to |
+| Risk committee | The framework and the design of the operational flow; what the firm does across portfolios; a dispute put to it |
 | Portfolio manager | What the portfolio holds; answers to challenge, with evidence; with the investment team, what-ifs and attribution served on governed analyses |
 | Owners of adjacent risks and of data | Their own decisions, made on the same analytics engine and shared record, with what the risk function routes to them |
 | Management | Where AI enters the business, judged by the [measures of value](07-redesign-method.md#measuring-the-result), not by usage |
@@ -141,8 +148,9 @@ practice held by no one:
 - **Stewardship of the rules.** The governed parameters, their review cycle and their change record; the steward
   proposes each change to the head of risk.
 - **What the AI must get right.** The standard each AI step is held to: its evaluation set and the criteria set in
-  advance, the seeded review tests and the test against the template, as [evaluation](08-controls.md#evaluation) sets
-  out. Independent validation reviews the standard and validates each step against it.
+  advance, the seeded review tests, which the analytics engine inserts and the reviewer never sets, and the test against
+  the template, as [evaluation](08-controls.md#evaluation) sets out. Independent validation reviews the standard and
+  validates each step against it.
 
 These are rights held by people, not separate teams; in a small core one person holds several.
 

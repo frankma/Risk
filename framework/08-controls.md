@@ -178,8 +178,10 @@ change of model, prompt or template, and a change goes live only when the result
 
 **Review is tested too.** Edit rates fall when drafts improve, and also when reviewers stop reading. On a set cycle, a
 few drafts with a known flaw, such as a wrong driver or a missing fact, are sent through review, and the share caught is
-recorded. A seeded draft is inserted after the grounding check, marked in the audit trail and withdrawn before release
-whatever the review decides. A seeded flaw that passes is a finding about the review, not only about the reviewer.
+recorded. A seeded draft is set by the holder of what the AI must get right and inserted by the analytics engine after
+the grounding check, so that the reviewer cannot tell it from the others; it is marked in the audit trail and withdrawn
+before release whatever the review decides. A seeded flaw that passes is a finding about the review, not only about the
+reviewer.
 
 **The AI is tested against its template.** On a sample, the risk manager compares the AI's draft with the template text
 for the same item without knowing which is which. A step whose drafts are not judged better than the template is
