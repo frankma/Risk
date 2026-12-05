@@ -59,7 +59,8 @@ Each concept is defined in the chapter named under "Defined in", where the reaso
 |---|---|---|---|
 | Golden source | The one source each domain is read from | [Data integrity](03-data-integrity.md#from-source-to-computed-figure) | That chapter only |
 | Snapshot | The checked and enriched data a run computes from, and only from | [Data integrity](03-data-integrity.md#from-source-to-computed-figure) | That chapter only |
-| Versioned as known | Each record keeps the date it describes and the date it became known, so past outputs can be reproduced | [Data integrity](03-data-integrity.md#versioned-as-known) | Controls |
+| Lineage | What each output is stored with: its snapshot, the version of the logic and parameters, and the date of any model estimate, so a past figure is shown again as it was | [Data integrity](03-data-integrity.md#from-source-to-computed-figure) | Principles, controls |
+| Versioned as known | Each record keeps its as-of date and the date it became known, so a past output is reproduced point-in-time and history is measured corrected | [Data integrity](03-data-integrity.md#versioned-as-known) | Controls |
 | Data break | A failed quality check, recorded with the portfolios and measures it affects; not a breach or an alert, which are readings beyond a limit | [Data integrity](03-data-integrity.md#quality-before-computation) | Limits and escalation, working with AI, controls |
 | Proxy policy | How gaps in data are filled: flagged, governed, measured and temporary | [Data integrity](03-data-integrity.md#proxies) | Market risk, new portfolio review |
 | Fitness for use | The risk function's call on whether data is good enough to compute from; correction stays with each domain's named owner | [Data integrity](03-data-integrity.md#who-owns-what) | That chapter only |
@@ -126,7 +127,7 @@ Each concept is defined in the chapter named under "Defined in", where the reaso
 | Triage | The analytics engine sorts every reading into tiers under governed rules, breaches first and then alerts, and decides what reaches the queue and in what order | [Market risk](../pillars/market-risk.md#materiality-and-exceptions) | Every workflow, integrated view, controls |
 | Queue | What a person reviews instead of everything: the triaged exceptions and watch items, each investigated by the AI | [Principles](05-principles.md#4-the-system-checks-everything-people-judge-the-exceptions) | Market risk, redesign method |
 | Prioritise | The risk manager's choice of what in the queue to act on first, with context no rule captures | [Principles](05-principles.md#what-the-risk-manager-adds) | Every workflow, decision rights |
-| Not assessed | How a portfolio whose data has a break the run cannot pass is shown, never as clean; the integrated view shows a portfolio missing one pillar's signals as partly assessed | [Data integrity](03-data-integrity.md#quality-before-computation) | Integrated view |
+| Not assessed | How a portfolio or measure the run cannot assess, because of a data break or a failed component, is shown, never as clean; the integrated view shows a portfolio missing one pillar's signals as partly assessed | [Data integrity](03-data-integrity.md#quality-before-computation) | Integrated view |
 | Watch list | The firm's single list of portfolios with unresolved issues, owned by the risk function; the risk manager adds a portfolio and the head of risk takes it off | [Performance risk](../pillars/performance-risk.md#workflows-in-this-pillar) | Integrated view, limits and escalation |
 | Daily brief | What drove each portfolio's return that day, and where drift or unintended bets are forming, read by the risk manager and the investment team | [Performance risk](../pillars/performance-risk.md#workflows-in-this-pillar) | That chapter only |
 | Portfolio manager review | The periodic meeting where the risk function puts a portfolio's issues to its portfolio manager, on the risk function's agenda and evidence | [Performance risk](../pillars/performance-risk.md#workflows-in-this-pillar) | README |
@@ -146,9 +147,9 @@ Each concept is defined in the chapter named under "Defined in", where the reaso
 | Seeded review test | Drafts with a known flaw, inserted by the analytics engine, sent through review to test that reviewers read what they sign | [Controls](08-controls.md#evaluation) | Working with AI, redesign method, market risk, performance risk, integrated view |
 | Sign-off point | Where a person must approve, and what they are approving | [Controls](08-controls.md#sign-off-points) | Every redesigned workflow |
 | Audit trail | The record of facts, versions, generated text, edits and approval | [Controls](08-controls.md#the-audit-trail) | Every redesigned workflow |
-| Governed parameter | A threshold or rule with an owner, a review cycle and a change record; the steward of the rules proposes a change and the head of risk approves it | [Controls](08-controls.md#governed-parameters) | All pillars, alpha and beta |
+| Governed parameter | A threshold, rule or other set value, held in one register with an owner, an approver, a version, an effective date, a review cycle and a change record; the steward of the rules proposes a change and the head of risk approves it | [Controls](08-controls.md#governed-parameters) | All pillars, alpha and beta |
 | Parallel run | The new workflow runs beside the old one before the old one stops | [Controls](08-controls.md#parallel-runs) | Redesign method |
-| Fallback | What happens when a component fails: a template in place of AI text, and entry by hand in place of extraction | [Controls](08-controls.md#fallback) | That chapter only |
+| Fallback | What happens when a component fails: its fallback template, a degraded run with marks, entry by hand, or not assessed | [Controls](08-controls.md#fallback) | That chapter only |
 | Incident | An output that reached its audience wrong, an overturned automated action or a failed control; the head of risk can suspend any AI step or rule | [Controls](08-controls.md#incidents) | That chapter only |
 
 ## Measures

@@ -16,7 +16,7 @@ method](07-redesign-method.md), not added after the workflow is live.
 | Evaluation | An AI step that has stopped working, or a review that has stopped reading |
 | Governed parameters | Silent changes to what counts as material, or to how a figure is computed |
 | Parallel runs | Switching to a workflow that disagrees with the one it replaces |
-| Fallback | A failed component stopping the workflow |
+| Fallback | A failed component stopping the workflow, or a measure shown as clean when it could not be computed |
 | Incidents | An error repeating, or an output already sent left uncorrected |
 | Data handling | Sensitive data reaching a service it should not |
 
@@ -203,6 +203,10 @@ construction.
 - **Change record.** Every change records the old and new values, the reason, who approved it and when it took effect.
   Parameters are versioned, so that any past output can be reproduced with the parameters in force at the time.
 
+Every set value in the framework, such as a period, a share, a rate, a number of days or an age, is a governed
+parameter: it has an owner, an approver, a value, a version and the date it took effect, held in one register. Which
+value suits a firm is its choice; that each has an owner and a date is not.
+
 Internal limits are governed in the same way. [Limits and escalation](04-limits-and-escalation.md) sets out where limits
 come from, how internal limits are calibrated and how an alert is handled.
 
@@ -218,7 +222,16 @@ Differences are investigated, not averaged away. A difference often shows an err
 as a result of the run.
 
 ## Fallback
-Each workflow defines what happens when a component fails.
+Each workflow defines, in advance, what happens when a component it needs fails. Each step ends in one of four states:
+
+- **Runs on its fallback.** The step uses its deterministic template, and the output says so.
+- **Runs degraded.** The run goes ahead with the affected portfolios or measures marked, as with a data break run past
+  under a proxy.
+- **Done by hand.** A person does the step, and the record is marked as entered by hand.
+- **Not assessed.** Where none of these keeps the figure sound, the measure is shown as not assessed, never as clean,
+  and its owner is told. This is also the state when the analytics engine itself fails to run.
+
+No workflow is promised to run. The states apply to each kind of failure as follows.
 
 - **Data pipeline failure.** The run follows the rule set in advance in [data
   integrity](03-data-integrity.md#quality-before-computation): it waits, or runs with the affected portfolios marked.
@@ -228,8 +241,6 @@ Each workflow defines what happens when a component fails.
   so. An extraction step falls to the risk manager, who reads the document and enters the record, linked to its
   passage and marked as entered by hand. The check against the expected terms still runs, and a document unread past
   a set time enters the queue.
-
-Every step has a path that needs no AI service, so a workflow can always run.
 
 ## Incidents
 An **incident** is an output that reached its audience wrong, an automated action the same-day review overturned, or a

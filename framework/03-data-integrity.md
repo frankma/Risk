@@ -44,7 +44,8 @@ enters. The rules on what may be sent to an AI service are set out under [data h
 
 ## From source to computed figure
 The analytics engine takes each item from its domain's **golden source** and nowhere else, so two outputs never disagree
-because they read different copies of the same number.
+because they read different copies of the same number. Where an item has more than one source, the risk function names
+which is its golden source.
 
 The analytics engine keeps what it reads in a **data store**: the golden source's data as received, with the date it
 became known, never edited. It is a record of the one copy, not a second copy, so nothing in it can drift from the
@@ -61,17 +62,26 @@ source. Every run follows the same order.
 The order matters. Nothing is computed from data that has not been checked, and every computed figure points to the
 snapshot it came from, so that it can be traced back to the records and sources behind it.
 
+Each output is stored with its **lineage**: the snapshot, the version of the logic and parameters, and the date of any
+model estimate it used. A past figure is shown again from the stored output, even where a model re-estimates over time
+and a fresh run would differ. The analytics engine may be several systems, vendor tools included, behind this one
+record.
+
 ## Versioned as known
-Each record in the data store carries two dates: the date it describes and the date it became known.
+Each record in the data store carries two dates: the **as-of date**, which it describes, and the **known date**, when it
+became known.
 
-- **Reproducing a past output** uses the data as it was known on the day the output was produced, so the figure that was
-  shown, and acted on, can be shown again exactly.
-- **Measuring history**, such as a backtest or a volatility, uses the data as it is known today, corrections included.
+- **Point-in-time** use reproduces a past output from the data as it was known on the day the output was produced, so
+  the figure that was shown, and acted on, can be shown again exactly.
+- **Corrected-history** use measures history, such as a backtest or a volatility, from the data as it is known today,
+  corrections included.
 
-A correction never overwrites what was known before. Both versions stay, and the audit trail records which one each
-output used. The same applies to thresholds and other governed parameters, which are
-[versioned](08-controls.md#governed-parameters) with the dates they took effect. Data and the
-logic applied to it are versioned together, as [principle
+A correction never overwrites what was known before. It is a new version: both versions stay, and the audit trail
+records which one each output used. An output already sent on the old figure is handled as an
+[incident](08-controls.md#incidents).
+
+Thresholds and other governed parameters are [versioned](08-controls.md#governed-parameters) in the same way, with the
+dates they took effect. Data and the logic applied to it are versioned together, as [principle
 2](05-principles.md#2-the-analytics-engine-computes-the-ai-investigates-and-drafts-a-person-judges) sets out.
 
 ## Quality before computation
@@ -90,6 +100,10 @@ A failed check is a **data break**. A data break is not a breach or an alert: it
 that a limit was crossed. Each break is recorded with the portfolios and measures it affects, and the run follows a rule
 set in advance: it waits for the correction, or it runs with the affected portfolios marked. A portfolio whose data has
 a break it cannot run past is shown as not assessed, never as clean.
+
+The run is daily, but each domain updates at its own pace. A domain that updates less often, such as an investor
+register, is read at its last update and shown with that date, and it is stale, and a data break, only beyond its own
+expected interval.
 
 Stale prices are both a data check and a measure of valuation risk. The check finds them; [liquidity
 risk](../pillars/liquidity-risk.md#materiality-and-exceptions) flags the holdings to the owner of pricing and shows
