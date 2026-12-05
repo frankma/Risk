@@ -74,7 +74,7 @@ follows beneath it. Reading the essentials in order gives the framework; the det
 | [What investment risk means](framework/02-investment-risk.md) | The definition, the scope and the three pillars. |
 | **The pillars** | |
 | [Market risk](pillars/market-risk.md) | Whether a portfolio carries the risk its mandate intends: daily monitoring as a triaged queue with drafted explanations. |
-| [Liquidity risk](pillars/liquidity-risk.md) | Whether a portfolio can meet its calls on cash fairly: continuous monitoring with event-triggered stress tests. |
+| [Liquidity risk](pillars/liquidity-risk.md) | Whether a portfolio can meet its calls on cash fairly: daily monitoring with event-triggered stress tests. |
 | [Performance risk](pillars/performance-risk.md) | Whether the promise is kept: portfolio manager reviews on the risk function's agenda. |
 | [Integrated view](pillars/integrated-view.md) | Where signals combine across the pillars, the firm's footprint, and what the firm is paid for. |
 | **Practice** | |
