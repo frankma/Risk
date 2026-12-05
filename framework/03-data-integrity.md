@@ -86,10 +86,10 @@ each risk function sets its own checks and tolerances.
 | Consistency | The same security described the same way in every domain; benchmark weights summing to the whole |
 | Validity | Values inside their allowed ranges, such as weights between limits and dates in order |
 
-A failed check is a **data break**. A data break is not a breach: it says the data cannot be trusted, not that a limit
-was crossed. Each break is recorded with the portfolios and measures it affects, and the run follows a rule set in
-advance: it waits for the correction, or it runs with the affected portfolios marked. A portfolio whose data has a break
-it cannot run past is shown as not assessed, never as clean.
+A failed check is a **data break**. A data break is not a breach or an alert: it says the data cannot be trusted, not
+that a limit was crossed. Each break is recorded with the portfolios and measures it affects, and the run follows a rule
+set in advance: it waits for the correction, or it runs with the affected portfolios marked. A portfolio whose data has
+a break it cannot run past is shown as not assessed, never as clean.
 
 Stale prices are both a data check and a measure of valuation risk. The check finds them; [liquidity
 risk](../pillars/liquidity-risk.md#materiality-and-exceptions) flags the holdings to the owner of pricing and shows

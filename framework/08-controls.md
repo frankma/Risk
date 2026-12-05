@@ -64,8 +64,8 @@ analysis computes it.
 
 **Quantifiers and severity follow the facts.** Words of proportion, such as "most", "half" and "nearly all", are tested
 against the share they describe, under bands held as a governed parameter: "most" means more than half. Words of
-severity, such as "urgent", "serious" and "minor", follow the computed state of the item, breach, exception, watch item
-or within, from a fixed vocabulary for each state, so the tone of a draft cannot understate or overstate it.
+severity, such as "urgent", "serious" and "minor", follow the computed state of the item: breach, alert, exception,
+watch item or within, from a fixed vocabulary for each state, so the tone of a draft cannot understate or overstate it.
 
 The match allows for formatting but not for substance. A computed value of 0.0473 matches "4.7%" and "4.73%"; a computed
 value of 12,460,000 matches "12.46 million" and "12.5m"; a value expressed in basis points matches the same value
@@ -118,14 +118,15 @@ action the same day.
 - **Proven.** The action ran under sign-off for a set period, the risk manager changed no more than a set share of its
   outputs, and the seeded tests of its review were caught at the set rate over that period.
 
-Two actions pass. A routine breach notice goes out where the engine finds that the breach meets the rule's conditions,
-such as a passive breach of an internal limit. A breach is marked data-affected, not closed, where the engine matches it
-to a recorded data break.
+Two actions pass. A routine notice goes out where the engine finds that a breach or an alert meets the rule's
+conditions, such as a passive alert on an internal limit. A breach or alert is marked data-affected, not closed, where
+the engine matches it to a recorded data break.
 
 **When the same-day review disagrees,** the risk manager corrects or recalls the notice and tells its recipients, or
-withdraws the mark, which returns the breach to the lifecycle at the stage it skipped. The error is recorded as an
-[incident](08-controls.md#incidents), and the head of risk decides whether to suspend the rule while it is investigated.
-An action that fails a test returns to sign-off until it passes again and the head of risk approves its return.
+withdraws the mark, which returns the breach or alert to the lifecycle at the stage it skipped. The error is recorded as
+an [incident](08-controls.md#incidents), and the head of risk decides whether to suspend the rule while it is
+investigated. An action that fails a test returns to sign-off until it passes again and the head of risk approves its
+return.
 
 ## Input handling
 Text the AI reads is data, never instructions. Governing documents, notices and minutes come only from the risk
@@ -146,7 +147,7 @@ about content, not a click to release a document.
 | Exception review | Risk manager | Which items are material, and that each explanation is fair |
 | Escalation | Head of risk or delegate | That what is escalated, and any action the risk manager recommends, is right |
 | Release | Owner of the output | That the output may go to its audience, or an item be published in the shared record beyond the risk function |
-| Same-day review | Risk manager | That each notice the AI sent, and each breach it marked, under a governed rule was right |
+| Same-day review | Risk manager | That each notice the AI sent, and each breach or alert it marked, under a governed rule was right |
 | Confirmation of an extraction | Risk manager | That each term, event or recorded decision says what its passage says, and that every expected term is found or resolved |
 
 The risk manager sees the computed facts alongside the generated text, so that the review is of the content and not of
@@ -194,14 +195,13 @@ construction.
 - **Ownership.** Each parameter is owned by the risk function, which sets it, reviews it and records every change.
 - **Review.** Parameters are reviewed on a set cycle, and thresholds also when the exception queue shows signs of being
   set too tight (too many items to review properly) or too loose (issues found outside the queue).
-- **Approval.** A change is proposed by the person who holds stewardship of the rules and approved by the head of risk.
-  Internal limits are the exception: the risk committee approves a change to one, as [limits and
-  escalation](04-limits-and-escalation.md#who-approves-what) sets out.
+- **Approval.** A change is proposed by the person who holds stewardship of the rules and approved by the head of risk,
+  including a change to an internal limit.
 - **Change record.** Every change records the old and new values, the reason, who approved it and when it took effect.
   Parameters are versioned, so that any past output can be reproduced with the parameters in force at the time.
 
 Internal limits are governed in the same way. [Limits and escalation](04-limits-and-escalation.md) sets out where limits
-come from, how internal limits are calibrated and how a breach is handled.
+come from, how internal limits are calibrated and how an alert is handled.
 
 ## Parallel runs
 A redesigned workflow runs alongside the existing process for at least one full cycle before the old process is stopped.

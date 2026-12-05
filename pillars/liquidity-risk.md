@@ -67,14 +67,15 @@ Liquidity monitoring and stress testing is the flagship. It runs in eleven steps
 
 ## Materiality and exceptions
 The statuses are those of [market risk](market-risk.md#materiality-and-exceptions): a **breach** is a reading beyond a
-limit, an **exception** is any reading the rules flag for attention today, and a **watch item** is a reading beyond an
-early warning, or a pattern worth watching. A rule marked as a trigger also runs the stress test for that portfolio the
-same day. Each rule is a [governed parameter](../framework/08-controls.md#governed-parameters). **The example values
-below are illustrative and are not recommendations;** each risk function sets its own.
+hard limit, an **alert** a reading beyond an internal limit, an **exception** is any reading the rules flag for
+attention today, and a **watch item** is a reading beyond an early warning, or a pattern worth watching. A rule marked
+as a trigger also runs the stress test for that portfolio the same day. Each rule is a [governed
+parameter](../framework/08-controls.md#governed-parameters). **The example values below are illustrative and are not
+recommendations;** each risk function sets its own.
 
 | Kind of rule | Example (illustrative) | What it catches | What it gives | Trigger |
 |---|---|---|---|---|
-| Redemption coverage | Unencumbered liquid assets that can be raised within the limit's horizon, below a set multiple of the stressed calls on cash due within it | Portfolios that may not meet their calls | Breach below a hard or internal limit; watch item below the early warning set above it | No |
+| Redemption coverage | Unencumbered liquid assets that can be raised within the limit's horizon, below a set multiple of the stressed calls on cash due within it | Portfolios that may not meet their calls | Breach below a hard limit, alert below an internal limit; watch item below the early warning set above it | No |
 | Large redemption | A single redemption above a set share of net assets | Events that change the profile | Exception | Yes |
 | Margin and collateral calls | Calls under stress above a set share of unencumbered liquid assets | Derivative positions draining liquidity | Exception | Yes |
 | Flows against history | Net outflows outside the portfolio's usual range | Unusual investor behaviour | Watch item | No |
@@ -82,21 +83,21 @@ below are illustrative and are not recommendations;** each risk function sets it
 | Market liquidity | Time or cost to sell rising above a set level | Assets becoming harder to sell | Exception | Yes |
 | Stale or unpriceable | No price change for a set number of trading days | Holdings whose value is uncertain | Watch item, routed to the owner of pricing | No |
 
-The analytics engine triages breaches of the coverage limit first, then portfolios with a fired trigger, then other
-exceptions, then watch items. Stale and unpriceable holdings are also listed separately and routed to the owner of
+The analytics engine triages breaches and alerts on the coverage limit first, then portfolios with a fired trigger, then
+other exceptions, then watch items. Stale and unpriceable holdings are also listed separately and routed to the owner of
 pricing.
 
 Where the governing documents or regulation set a liquidity limit, it is a [risk-measured hard
 limit](../framework/04-limits-and-escalation.md#where-limits-come-from): the risk function monitors it, a breach must be
-rectified, and compliance writes the breach report. The internal limit on redemption coverage sits inside it, and a
-breach of the internal limit follows the [breach
-lifecycle](../framework/04-limits-and-escalation.md#the-breach-lifecycle).
+rectified, and compliance writes the breach report. The internal limit on redemption coverage sits inside it, and an
+alert on the internal limit follows the [breach and alert
+lifecycle](../framework/04-limits-and-escalation.md#the-breach-and-alert-lifecycle).
 
 ## What the AI drafts
 Every number in the draft appears in the facts beside it, so the [grounding
 check](../framework/08-controls.md#the-grounding-check) would pass. **The fund and figures are illustrative.** Fund D is
 an exception, for the redemption that fired the large-redemption trigger; coverage stays above its limit, so there is no
-breach.
+breach or alert.
 
 | Fact | Value |
 |---|---|

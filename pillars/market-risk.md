@@ -79,10 +79,11 @@ risk manager has one.
   [firm's footprint](integrated-view.md#the-firms-footprint). These totals do not net.
 
 ## Materiality and exceptions
-A **breach** is a reading beyond a limit. An **exception** is any reading the rules flag for attention today: a breach,
-or, within the limits, a move or level worth investigating, such as a sudden one-day rise in VaR. A **watch item** is a
-reading beyond an early warning, or a pattern worth watching, such as a reading near its limit for several days. Every
-portfolio is checked in full against every rule.
+A **breach** is a reading beyond a hard limit, and an **alert** a reading beyond an internal limit. An **exception** is
+any reading the rules flag for attention today: a breach, an alert or, within the limits, a move or level worth
+investigating, such as a sudden one-day rise in VaR. A **watch item** is a reading beyond an early warning, or a pattern
+worth watching, such as a reading near its limit for several days. Every portfolio is checked in full against every
+rule.
 
 The queue comes from a small number of kinds of rule, each owned and versioned as a [governed
 parameter](../framework/08-controls.md#governed-parameters). **The example values below are
@@ -90,7 +91,7 @@ illustrative and are not recommendations;** each risk function sets its own.
 
 | Kind of rule | Example (illustrative) | What it catches | What it gives |
 |---|---|---|---|
-| Level against limit | VaR above its limit, or above an early warning such as 90% of it | Breaches and near-breaches | Exception on a breach; watch item above the early warning |
+| Level against limit | VaR above its limit, or above an early warning such as 90% of it | Breaches, alerts and near-limit readings | Exception on a breach or an alert; watch item above the early warning |
 | Change since the previous day | Any measure with a limit, such as VaR, moving by more than a set share in one day; each measure has its own threshold | Sudden shifts in risk | Exception |
 | Against the portfolio's own history | A measure, such as volatility, outside its usual range | Unusual risk for this portfolio | Exception |
 | Headroom against drawdown tolerance | A stress loss larger than the headroom left before the drawdown tolerance, absolute or relative, or above an early warning of it | Mandates nearing the loss that would end them | Exception beyond the headroom; watch item above the early warning |
@@ -100,20 +101,20 @@ illustrative and are not recommendations;** each risk function sets its own.
 | Jump to default | The loss if one issuer defaulted, net of expected recovery, above an early warning | Single-name credit loss | Watch item |
 | Rating floor | A holding within one notch of the mandate's rating floor, read with its time to sell | A downgrade that would force a sale | Watch item |
 | Leverage | Gross or net exposure above its internal limit, or above an early warning of it | Scale or risk beyond what the mandate intends | Exception above the limit; watch item above the early warning |
-| Counterparty exposure | Exposure to one counterparty, net of collateral and with the add-on, above a share of its limit | Concentrated counterparty risk | Watch item; exception on a breach |
+| Counterparty exposure | Exposure to one counterparty, net of collateral and with the add-on, above a share of its limit | Concentrated counterparty risk | Watch item; exception on a breach or an alert |
 | Risk budget | A bet using a large share of the budget whose cumulative return is significantly below zero for the risk it used | Risk that has not earned its place | Exception; a run of periods without return is a watch item |
 
 **Hard limits.** A breach of a position or eligibility rule is routed to compliance, while the risk function's own early
 warning below it stays in the queue. A breach of a risk-measured hard limit enters the queue as an exception and is
 reported to compliance the same day, as [limits and escalation](../framework/04-limits-and-escalation.md) sets out.
 
-**Internal limits.** A breach follows the [breach
-lifecycle](../framework/04-limits-and-escalation.md#the-breach-lifecycle): the AI may send a notice a governed rule
-covers, and the risk manager reviews it the same day.
+**Internal limits.** An alert follows the [breach and alert
+lifecycle](../framework/04-limits-and-escalation.md#the-breach-and-alert-lifecycle): the AI may send a notice a governed
+rule covers, and the risk manager reviews it the same day.
 
-**Triage.** Breaches come first, then the other exceptions, then watch items, those beyond an early warning before
-persistence. Within a tier, items are ordered by size relative to the threshold, and a portfolio with several items
-comes above a portfolio with one. The triage rule is itself a governed parameter, because it decides what the risk
+**Triage.** Breaches come first, then alerts, then the other exceptions, then watch items, those beyond an early warning
+before persistence. Within a tier, items are ordered by size relative to the threshold, and a portfolio with several
+items comes above a portfolio with one. The triage rule is itself a governed parameter, because it decides what the risk
 manager reads first; what to act on first is then the risk manager's call.
 
 **Shared with performance risk.** Ex-ante tracking error and risk budget exceptions also go into the next challenge pack
@@ -263,7 +264,7 @@ and capacity matter most here.
 |---|---|
 | Speed | Time from data availability to the first signed-off item a portfolio manager can read |
 | Capacity | Portfolios reviewed in depth per day |
-| Quality | Issues found late, for example a limit breach first noticed by someone else |
+| Quality | Issues found late, for example a breach or an alert first noticed by someone else |
 | Influence | Issues raised with portfolio managers and actions taken |
 | Pillar-specific | Share of drafts that needed substantive edits; backtesting exceedances within expectation |
 

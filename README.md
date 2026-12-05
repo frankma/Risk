@@ -79,7 +79,7 @@ follows beneath it. Reading the essentials in order gives the framework; the det
 | [Integrated view](pillars/integrated-view.md) | Where signals combine across the pillars, the firm's footprint, and what the firm is paid for. |
 | **Practice** | |
 | [Data integrity](framework/03-data-integrity.md) | The data every figure rests on: checked, versioned, proxied and corrected at source. |
-| [Limits and escalation](framework/04-limits-and-escalation.md) | The range of risk each mandate allows, marked by hard limits, internal limits and early warnings; the breach lifecycle and the escalation path. |
+| [Limits and escalation](framework/04-limits-and-escalation.md) | The range of risk each mandate allows, marked by hard limits, internal limits and early warnings; the breach and alert lifecycle and the escalation path. |
 | [New portfolio review](pillars/new-portfolio-review.md) | What must be in place before a portfolio launches or changes materially. |
 | [Alpha and beta method](pillars/alpha-and-beta-method.md) | How the split is computed, on three portfolios. |
 | **The redesign around AI** | |
