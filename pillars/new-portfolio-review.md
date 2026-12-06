@@ -22,6 +22,10 @@ closes the gaps before the first client money arrives.
 - **New segregated mandates.**
 - **Material changes to an existing portfolio:** a change of strategy or benchmark, a merger, or a change in dealing
   terms. A change of strategy is a relaunch in everything but name, and is reviewed as one.
+- **A change the documents do not show:** a shift in the investor base, in leverage or in how fast the holdings can be
+  sold that leaves the dealing terms or the drawdown tolerance unrealistic. The risk manager puts it to product
+  governance with a recorded opinion; whether to change the mandate, restrict the portfolio or accept the risk is
+  product governance's decision, recorded with its owner and conditions.
 
 A change to a portfolio's governing documents triggers the re-extraction of its mandate terms, as set out in
 [performance risk](performance-risk.md#controls-and-measures-specific-to-this-pillar); where the change is material, it
