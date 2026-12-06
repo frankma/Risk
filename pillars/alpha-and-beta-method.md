@@ -175,6 +175,9 @@ Passing shows that the split is clean, not that alpha is skill or safe.
 - **Neutral to the list is not free of risk.** Crowded books can lose together. ETFs and futures move in line with their
   markets, so a book that sells options can show no exposure until the tail arrives. The [firm's
   footprint](integrated-view.md#the-firms-footprint) and stress tests still apply.
+- **The answer depends on the construction.** Where a decision on a manager or an allocation rests on alpha, it is shown
+  beside the result under one alternative factor list or estimation window, and a conclusion that does not survive the
+  change is read as not established.
 - **Weak prices flatter alpha.** Stale prices understate measured exposure, which moves beta into alpha, so holdings
   flagged in [liquidity risk](liquidity-risk.md) are marked in the split.
 

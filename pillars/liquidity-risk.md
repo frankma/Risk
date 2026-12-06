@@ -203,6 +203,11 @@ as resting on fewer scenarios.
   larger than any one portfolio's, and so is its cost. The stress uses the firm's share of each issue and of each
   market's daily volume from the [firm's footprint](integrated-view.md#the-firms-footprint), so that the cost of selling
   reflects the whole firm's sale.
+- **The market's selling can exceed the firm's.** Where a portfolio offers frequent dealing on assets that sell slowly,
+  uses leverage or holds crowded positions, the stress adds severe scenarios in which many sellers need cash at once:
+  volumes and dealer capacity fall further, spreads widen, collateral haircuts rise and a market closes, so that its
+  holdings cannot be sold. Their sizes come from past stressed periods and are governed like the other calibrations, and
+  the result is shown as a range, not a point.
 
 ### Where the measures are weak
 | Measure | Where it is weak, and which way it errs | How the function tests it |

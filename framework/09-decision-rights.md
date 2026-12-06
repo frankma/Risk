@@ -143,8 +143,8 @@ practice held by no one:
   its parts are bought or built in-house is decided with the functions that use it, and what is built passes the same
   independent validation. The risk function owns what its risk figures mean, and any change to the system that alters a
   risk figure passes through its change record. Each methodology is agreed with the functions that use it and reviewed
-  with them on a set cycle, and independent validation reviews it at first use and at each material change, so the risk
-  function never judges its own methods alone.
+  with them on a set cycle, and independent validation reviews its economic appropriateness as well as its
+  implementation, at first use and at each material change, so the risk function never judges its own methods alone.
 - **Stewardship of the rules.** The governed parameters, their review cycle and their change record; the steward
   proposes each change to the head of risk.
 - **What the AI must get right.** The standard each AI step is held to: its evaluation set and the criteria set in
@@ -176,6 +176,8 @@ outside the investment line, and the analytics engine and the AI do the work.
   investment line, such as an independent director or the head of operations.
 - **Every right is named.** A right no one is named for is held in practice by whoever makes the decision, usually the
   portfolio manager, and then there is no check.
+- **Cover and escalation are named.** A named deputy holds the rights during the holder's absence, and the holder can
+  escalate directly to the risk committee or the board.
 - **The holder may sit outside the firm.** A group risk function, or a third party the firm delegates to, may hold the
   rights, and records its decisions in the same shared record under the same rules.
 - **A holder inside the investment line needs safeguards.** Where a firm cannot separate the holder from the investment

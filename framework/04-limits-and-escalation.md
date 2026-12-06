@@ -90,7 +90,11 @@ anchor to.
 
 Whatever the approach, a limit is tested by how it behaves. A limit that is never approached says nothing, and one that
 is exceeded all the time is ignored; both are reviewed on the cycle set out in
-[controls](08-controls.md#governed-parameters).
+[controls](08-controls.md#governed-parameters). A limit is also reviewed when the regime changes: a move in volatility,
+correlation or liquidity beyond a set level, or a failed backtest of the responsive measure, triggers a review of the
+internal limits, early warnings, scenario library and stress adjustments. The levels are governed parameters, and any
+change is approved as at any other time, weighing the cost of selling. The review may find that nothing changes, and
+records that. Hard limits and the mandate's tolerance do not move with the market.
 
 ## The breach and alert lifecycle
 The lifecycle below runs for a breach and for an alert. A breach of a risk-measured hard limit follows the same stages,
@@ -214,7 +218,8 @@ The general [controls](08-controls.md) apply in full. Limits add six.
   tracks it is set out under [where limits come from](04-limits-and-escalation.md#where-limits-come-from).
 - **Escalation has an end.** Every path in the escalation table finishes with a decision that binds; a dissent does not
   suspend it.
-- **Limits are reviewed by their behaviour.** A limit that is never approached, or is exceeded repeatedly, is reviewed.
+- **Limits are reviewed by their behaviour and by the regime.** A limit that is never approached, or is exceeded
+  repeatedly, is reviewed, and so are the limits when the regime changes.
 
 Of the [four dimensions](07-redesign-method.md#four-dimensions) a redesigned workflow is measured on, speed and
 influence matter most here: how soon a breach or an alert is known and decided, and whether the decisions are made and

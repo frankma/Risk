@@ -157,9 +157,11 @@ The view inherits every limit of the pillar measures it reads, and adds four of 
 
 The function tests the view by replaying past episodes: taking portfolios that ran into difficulty and checking whether
 the view, with the rules in force at the time, would have picked them up, and how much earlier than any pillar. Episodes
-it would have missed are the main source of new patterns. The AI step is tested, as in the pillars, through the risk
-manager's edits to the accounts, a sample reviewed against the signals and runs behind them, and seeded accounts, as
-[evaluation](../framework/08-controls.md#evaluation) sets out.
+it would have missed are the main source of new patterns. On a set cycle, the risk manager also reads a rotating sample
+of portfolios with no exception or watch item, asking what sits outside the rules in force; what the rules would not
+have shown goes to the head of risk as a proposed pattern or scenario. The AI step is tested, as in the pillars, through
+the risk manager's edits to the accounts, a sample reviewed against the signals and runs behind them, and seeded
+accounts, as [evaluation](../framework/08-controls.md#evaluation) sets out.
 
 ## Controls and measures specific to the view
 The general [controls](../framework/08-controls.md) apply in full. The view adds four.

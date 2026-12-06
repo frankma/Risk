@@ -174,15 +174,16 @@ supports review by internal audit and by supervisors.
 Each AI step has an **evaluation set**: past cases with reference outcomes, built by the risk function from its own
 record and reviewed by independent validation. For a draft, the reference is the facts it must state and the claims it
 must not make; for an extraction, the terms each document holds; for an investigation, the follow-up analyses each case
-should run, and for a person's question the analyses that answer it. The set is rerun before first use and at every
-change of model, prompt or template, and a change goes live only when the results meet criteria set in advance.
+should run, scored by the share of them it ran, and for a person's question the analyses that answer it. The set is
+rerun before first use and at every change of model, prompt or template, and a change goes live only when the results
+meet criteria set in advance.
 
 **Review is tested too.** Edit rates fall when drafts improve, and also when reviewers stop reading. On a set cycle, a
-few drafts with a known flaw, such as a wrong driver or a missing fact, are sent through review, and the share caught is
-recorded. A seeded draft is set by the holder of what the AI must get right and inserted by the analytics engine after
-the grounding check, so that the reviewer cannot tell it from the others; it is marked in the audit trail and withdrawn
-before release whatever the review decides. A seeded flaw that passes is a finding about the review, not only about the
-reviewer.
+few drafts with a known flaw, such as a wrong driver, a missing fact or a follow-up analysis that should have run, are
+sent through review, and the share caught is recorded. A seeded draft is set by the holder of what the AI must get right
+and inserted by the analytics engine after the grounding check, so that the reviewer cannot tell it from the others; it
+is marked in the audit trail and withdrawn before release whatever the review decides. A seeded flaw that passes is a
+finding about the review, not only about the reviewer.
 
 **The AI is tested against its template.** On a sample, the risk manager compares the AI's draft with the template text
 for the same item without knowing which is which. A step whose drafts are not judged better than the template is
@@ -276,7 +277,7 @@ towards these expectations where a supervisor's definition of AI covers them.
 | Human oversight | Named sign-off points with defined content |
 | Change management | Versioned thresholds, prompts and templates, with change records |
 | Independent review | Independent validation of each AI step and of the grounding check; internal audit's tests of the controls |
-| Board and senior management oversight | Regular reporting of AI use, results, incidents and suspensions |
+| Board and senior management oversight | Regular reporting of AI use, results, incidents, suspensions and validation findings |
 
 The risk function tests its own AI steps day to day, through the grounding check, parallel runs and ongoing monitoring
 above, because the limits of its own measures and tools are its responsibility. It is not the only judge of them.

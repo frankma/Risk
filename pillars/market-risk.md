@@ -102,7 +102,7 @@ illustrative and are not recommendations;** each risk function sets its own.
 | Rating floor | A holding within one notch of the mandate's rating floor, read with its time to sell | A downgrade that would force a sale | Watch item |
 | Leverage | Gross or net exposure above its internal limit, or above an early warning of it | Scale or risk beyond what the mandate intends | Exception above the limit; watch item above the early warning |
 | Counterparty exposure | Exposure to one counterparty, net of collateral and with the add-on, above a share of its limit | Concentrated counterparty risk | Watch item; exception on a breach or an alert |
-| Risk budget | A bet using a large share of the budget whose cumulative return is significantly below zero for the risk it used | Risk that has not earned its place | Exception; a run of periods without return is a watch item |
+| Risk budget | A bet using a large share of the budget whose cumulative return is significantly below zero for the risk it used | Risk that may not be earning its place | Exception; a run of periods without return is a watch item |
 
 **Hard limits.** A breach of a position or eligibility rule is routed to compliance, while the risk function's own early
 warning below it stays in the queue. A breach of a risk-measured hard limit enters the queue as an exception and is
@@ -197,7 +197,8 @@ portfolio's usual range.
 
 ### Stress and reverse stress
 - **The library** holds historical episodes, hypothetical scenarios and sensitivity shocks to single factors, and is
-  reviewed on a set cycle and when conditions change.
+  reviewed on a set cycle and when [the regime
+  changes](../framework/04-limits-and-escalation.md#how-internal-limits-are-calibrated).
 - **The library covers how each return generator fails.** The [how return is
   earned](../framework/01-return.md#how-does-each-generator-fail) chapter names three ways: a drawdown in market risk
   premia, a crowded reversal in a style premium, and books built on selection skill losing together. The review of the
@@ -243,7 +244,8 @@ borrowers of lent securities, net of the collateral they have posted. The intern
 | Sensitivities | Large moves and non-linear positions; a linear reading understates losses on short options and overstates them on long ones | Comparison with full revaluation |
 | Estimated betas | Estimation noise and short histories; they err either way, more for securities with little history | Comparison with a regression on portfolio returns |
 | Jump to default | The recovery rate assumed; recoveries fall when defaults come in waves, so it understates the loss then | Comparison with recoveries in past defaults |
-| Stress tests | Scenarios nobody thought of; the library can only understate | Review of the library against current conditions |
+| Risk budget review | Return over a window holds luck, so a sound bet can look poor and a weak one sound; it errs either way | Significance over longer windows |
+| Stress tests | Scenarios nobody thought of; the library can only understate | Review of the library against current conditions; the integrated view's [read of portfolios with no exception](integrated-view.md#limits-of-the-view) |
 | Scenario fill-in | Correlations rise in stress, so factors filled in from calmer co-movement understate joint losses | Comparison with co-movement in past stressed periods |
 | All measures | Thinly traded or stale-priced holdings understate volatility and exposure | Flags from [liquidity risk](liquidity-risk.md) |
 | AI explanations | Weight on the wrong driver, even when every number is correct | How often and how much risk managers edit the drafts; a sample reviewed against the full decomposition; seeded drafts with a wrong driver |
