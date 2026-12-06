@@ -168,7 +168,7 @@ Passing shows that the split is clean, not that alpha is skill or safe.
 
 - **The list can miss a factor.** A book whose specific return moves more than independent positions would imply shares
   something the list does not cover, and the risk manager judges what it is. Until it is declared, a style premium that
-  the list misses is measured as alpha and read as skill.
+  the list misses is measured as alpha, so it can look like skill.
 - **Betas are estimates.** The top-down portfolio matches exposure as estimated on each day's holdings. Estimation error
   leaves a little beta in alpha, which the regression test detects; a persistent finding is a reason to review the
   estimation, not the split.

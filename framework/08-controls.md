@@ -237,10 +237,10 @@ No workflow is promised to run. The states apply to each kind of failure as foll
   integrity](03-data-integrity.md#quality-before-computation): it waits, or runs with the affected portfolios marked.
 - **AI backend failure.** The fallback depends on the kind of step. A drafting step falls back to a deterministic
   template that states the computed facts in fixed sentences, including what the analyses set for the item's rule
-  found. The output is plainer, but complete and correct. The AI's follow-up analyses do not run, and the item says
-  so. An extraction step falls to the risk manager, who reads the document and enters the record, linked to its
-  passage and marked as entered by hand. The check against the expected terms still runs, and a document unread past
-  a set time enters the queue.
+  found. The output is plainer, but it is complete for the facts the rule sets. The AI's follow-up analyses do not run,
+  and the item says so. An extraction step falls to the risk manager, who reads the document and enters the record,
+  linked to its passage and marked as entered by hand. The check against the expected terms still runs, and a document
+  unread past a set time enters the queue.
 
 ## Incidents
 An **incident** is an output that reached its audience wrong, an automated action the same-day review overturned, or a

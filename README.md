@@ -57,9 +57,9 @@ Two rules make it work:
   is recorded and can be reproduced, and text with a figure that has no such computation behind it is rejected. The
   check does not catch what was left out, wrong emphasis or a misleading frame; the person who signs off does.
 - **The system checks everything; people judge the exceptions.** Each day the analytics engine checks every portfolio
-  against every rule and triages what it finds into a queue of exceptions and watch items. The risk manager prioritises
-  and reviews that queue rather than every portfolio, and signs off what goes out, or reviews the same day what a
-  governed rule lets the AI send or mark.
+  against every rule that applies, shows any check it cannot run as not assessed, and triages what it finds into a
+  queue of exceptions and watch items. The risk manager prioritises and reviews that queue rather than every portfolio,
+  and signs off what goes out, or reviews the same day what a governed rule lets the AI send or mark.
   [Principles](framework/05-principles.md#4-the-system-checks-everything-people-judge-the-exceptions) sets this out.
 
 ## Map
