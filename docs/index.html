@@ -229,7 +229,7 @@ figure { margin: 0; }
       <figure class="stage" id="stage">
 
         <!-- 1 Core pattern: data in, engine computes against limits, AI drafts, then AI and risk manager work it through -->
-        <svg class="scene" viewBox="0 0 800 560" role="img" aria-label="Data flows into the analytics engine, which draws four charts, tracking error as a dial against its band and budget, VaR as a line against its limit, performance attribution as a waterfall and exposure as a donut, and triages an exception and a watch item. The AI investigates and drafts. The risk manager prioritises the exception, challenges a stock selection draft until the AI shows it is value beta, then asks the AI to break VaR down and acknowledges it.">
+        <svg class="scene" viewBox="0 0 800 560" role="img" aria-label="Data flows into the analytics engine, which draws four charts, tracking error as a dial against its band and budget, VaR as a line against its limit, performance attribution as a waterfall and exposure as a donut, and triages an exception and a watch item. The AI investigates and drafts. The risk manager prioritises the exception, has the AI challenge the reading that a value rise is a deliberate tilt, then asks what pushed VaR toward its limit and acknowledges it.">
           <defs>
             <marker id="ah1-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--ink)"/></marker>
             <marker id="ah1-ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--ai)"/></marker>
@@ -437,7 +437,7 @@ figure { margin: 0; }
           <path class="ln draw fx" pathLength="1" d="M298 306 L320 302 L342 304 L364 298 L386 300 L408 294 L430 296 L452 290 L474 292 L496 284" style="--d:7.2s;--t:1.6s"/>
           <circle class="f-ink fx pop" cx="496" cy="284" r="4" style="--d:8.7s"/>
           <text class="s fx rise" x="290" y="358" style="--d:9s;font-size:16.5px">Within: 85% of the limit today.</text>
-          <text class="s fx rise" x="290" y="378" style="--d:9.2s;font-size:16.5px">Beyond it, it escalates.</text>
+          <text class="s fx rise" x="290" y="378" style="--d:9.2s;font-size:16.5px">Beyond it, a breach or an alert.</text>
 
           <!-- Assess: active return split by source, and how far alpha could be luck -->
           <g class="fx fade" style="--d:9.7s">
@@ -455,8 +455,8 @@ figure { margin: 0; }
           <text class=" fx fade" x="50" y="418" style="--d:12.4s;font-size:15px">The portfolio manager decides;</text>
           <text class=" fx fade" x="50" y="435" style="--d:12.4s;font-size:15px">risk informs the size.</text>
           <text class="k fx fade" x="290" y="400" style="--d:12.65s;font-size:13px">who decides</text>
-          <text class=" fx fade" x="290" y="418" style="--d:12.65s;font-size:15px">Within the limit, it informs;</text>
-          <text class=" fx fade" x="290" y="435" style="--d:12.65s;font-size:15px">beyond it, it escalates.</text>
+          <text class=" fx fade" x="290" y="418" style="--d:12.65s;font-size:15px">Risk challenges what matters;</text>
+          <text class=" fx fade" x="290" y="435" style="--d:12.65s;font-size:15px">unresolved, it escalates.</text>
           <text class="k fx fade" x="530" y="400" style="--d:12.9s;font-size:13px">who decides</text>
           <text class=" fx fade" x="530" y="418" style="--d:12.9s;font-size:15px">Risk challenges at the review;</text>
           <text class=" fx fade" x="530" y="435" style="--d:12.9s;font-size:15px">oversight acts on what repeats.</text>
@@ -534,7 +534,7 @@ figure { margin: 0; }
           <path class="ln fx fade" d="M462 340 H502" marker-end="url(#ah3-ink)" style="--d:7.6s;stroke-width:1.25"/>
           <rect class="f-ink fx pop" x="520" y="330" width="8" height="8" style="--d:7.7s"/>
           <text class="fx fade" x="536" y="338" style="--d:7.7s;font-size:15px">Run</text>
-          <text class="s fx fade" x="536" y="356" style="--d:7.8s;font-size:14px">recorded, so anyone can rerun it</text>
+          <text class="s fx fade" x="536" y="356" style="--d:7.8s;font-size:14px">stored, so it can be shown again</text>
 
           <!-- the talk turns to the trade, and the portfolio manager makes the call -->
           <path class="hair fx fade" d="M40 378 H760" style="--d:8.6s"/>
@@ -642,7 +642,7 @@ figure { margin: 0; }
         <!-- 5 How return is earned: the two decisions, then the three portfolios as a waterfall -->
         <svg class="scene" viewBox="0 0 800 560" role="img" aria-label="Top-down views earn beta and bottom-up selection earns alpha. Three portfolios side by side: the benchmark portfolio returns 8.0%, of which 6.0 points above the risk-free rate are policy beta; the top-down portfolio adds 1.2 points of active beta; the real portfolio adds 0.8 points of alpha, for 10.0%." hidden>
           <text class="hl" x="30" y="30"><tspan class="acc" font-weight="700">Attribution:</tspan> the return split into parts that add up exactly.</text>
-          <text class="s" x="30" y="52" style="font-size:16.5px">How much of a return is beta, how much is alpha, and who earned each part?</text>
+          <text class="s" x="30" y="52" style="font-size:16.5px">How much of a return is beta, how much is alpha, and whose call was each part?</text>
           <g transform="translate(0 60)">
           <text class="s fx fade" x="40" y="34" style="--d:.2s;font-size:16.5px"><tspan font-weight="700" style="fill:var(--ink)">Top-down views</tspan> earn beta: return above the risk-free rate that an ETF or a future could deliver;</text>
           <text class="s fx fade" x="40" y="56" style="--d:.5s;font-size:16.5px"><tspan font-weight="700" class="acc">Bottom-up selection</tspan> earns alpha: what is left once beta is carved out.</text>
@@ -657,7 +657,7 @@ figure { margin: 0; }
           <text class="t2 fx fade" x="200" y="154" text-anchor="middle" style="--d:2.5s">8.0%</text>
           <text class="hd fx fade" x="200" y="366" text-anchor="middle" style="--d:1.1s">Benchmark portfolio</text>
           <text class="s fx fade" x="200" y="388" text-anchor="middle" style="--d:1.2s;font-size:15.5px">the indices the mandate sets</text>
-          <text class="fx fade" x="200" y="412" text-anchor="middle" style="--d:1.3s;font-size:15px">Whoever set the mandate</text>
+          <text class="fx fade" x="200" y="412" text-anchor="middle" style="--d:1.3s;font-size:15px">No one: it is the promise</text>
 
           <!-- top-down portfolio: carries all the exposure as held -->
           <path class="ln dash fx fade" d="M250 164 H370" style="--d:3s;stroke-width:1"/>
@@ -684,7 +684,7 @@ figure { margin: 0; }
           <text class="fx fade" x="640" y="412" text-anchor="middle" style="--d:5.5s;font-size:15px">Whoever selected the securities</text>
 
           <text class="k fx fade" x="30" y="388" style="--d:1.2s;font-size:14.5px">Holds</text>
-          <text class="k fx fade" x="30" y="412" style="--d:1.3s;font-size:14.5px">Responsible</text>
+          <text class="k fx fade" x="30" y="412" style="--d:1.3s;font-size:14.5px">Credit to</text>
           <text class="k fx fade" x="200" y="86" text-anchor="middle" style="--d:1.0s;font-size:14.5px">What did the mandate deliver?</text>
           <text class="k fx fade" x="420" y="86" text-anchor="middle" style="--d:3.0s;font-size:14.5px">What did the top-down calls add?</text>
           <text class="k fx fade" x="640" y="86" text-anchor="middle" style="--d:5.0s;font-size:14.5px">What did selection add?</text>
@@ -697,7 +697,7 @@ figure { margin: 0; }
 
         <!-- 6 Limits and escalation: the lifecycle loop around the analytics engine and the AI; dotted lines show who is
              involved at each stage; a data-affected breach skips to Close once the rerun shows the reading was false; red side tracks escalate -->
-        <svg class="scene" style="--k:1.5" viewBox="0 0 800 560" role="img" aria-label="The breach and alert lifecycle as a continuous loop around the analytics engine and the AI. Dotted lines show who is involved at each stage: the engine detects; the engine verifies and classifies, the AI explains what the checks found and the risk manager confirms; the AI sends a routine notice under a rule and the risk manager reviews it, with the portfolio manager, investment oversight and the head of risk told; the portfolio manager explains it, the AI tests the explanation against the data, and, for an alert, the portfolio manager decides to rectify by the deadline or to propose a new timeline, which the head of risk decides; the portfolio manager rectifies while the engine tracks; the risk manager reports the close to the head of risk. The AI marks a breach or alert that came from a data break as data-affected, and it closes once the corrected data is rerun. Where the portfolio manager disagrees with a refusal, the alert goes to the risk committee, a committee of the executive committee, whose decision binds; what it cannot resolve goes to the executive committee, and the board is the last resort. An overdue rectification goes from the engine to the head of risk the same day, who requires it or extends the deadline once. A hard limit breach goes to compliance the same day." hidden>
+        <svg class="scene" style="--k:1.5" viewBox="0 0 800 560" role="img" aria-label="The breach and alert lifecycle as a continuous loop around the analytics engine and the AI. Dotted lines show who is involved at each stage: the engine detects; the engine verifies and classifies, the AI explains what the checks found and the risk manager confirms; the AI sends a routine notice under a rule and the risk manager reviews it, with the portfolio manager, investment oversight and the head of risk told; the portfolio manager explains it, the AI tests the explanation against the data, and, for an alert, the portfolio manager decides to rectify by the deadline or to propose a new timeline, which the head of risk decides; the portfolio manager rectifies while the engine tracks; the risk manager reports the close to the head of risk. The AI marks a breach or alert that came from a data break as data-affected, and it closes once the corrected data is rerun. Where the portfolio manager disagrees with a refusal, the alert goes to the risk committee, a committee of the executive committee, whose decision binds; what it cannot resolve goes to the executive committee, and the board is the last resort. An overdue rectification goes from the engine to the head of risk the same day, who requires it or extends the deadline once. A risk-measured hard limit breach runs the same stages, goes to compliance the same day and is always rectified." hidden>
           <defs>
             <marker id="ah-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--ink)"/></marker>
             <marker id="ah-beni" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="10" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--beni)"/></marker>
@@ -855,8 +855,8 @@ figure { margin: 0; }
           <p id="stext">Every day the analytics engine takes in every portfolio’s data, computes every measure, checks
           each against its limit and triages what needs attention. The AI investigates what the engine found and
           drafts from it. The risk manager prioritises, taking the exception first, and works the flags through with
-          the AI: a challenged draft that shows stock selection was value beta, then a breakdown that
-          explains VaR near its limit.</p>
+          the AI: a value tilt they read as deliberate turns out to have nothing on record behind it, and a
+          breakdown of the change shows what pushed VaR toward its limit.</p>
         </div>
       </div>
     </div>
@@ -880,7 +880,7 @@ figure { margin: 0; }
   document.documentElement.classList.toggle('solo', solo);
   const SCENES = [
     { t: 'From data to judgement', i: 'Transparency', d: 29500,
-      p: 'Every day the analytics engine takes in every portfolio\u2019s data, computes every measure, checks each against its limit and triages what needs attention. The AI investigates what the engine found and drafts from it. The risk manager prioritises, taking the exception first, and works the flags through with the AI: a challenged draft that shows stock selection was value beta, then a breakdown that explains VaR near its limit.' },
+      p: 'Every day the analytics engine takes in every portfolio\u2019s data, computes every measure, checks each against its limit and triages what needs attention. The AI investigates what the engine found and drafts from it. The risk manager prioritises, taking the exception first, and works the flags through with the AI: a value tilt they read as deliberate turns out to have nothing on record behind it, and a breakdown of the change shows what pushed VaR toward its limit.' },
     { t: 'Why a risk function exists', i: 'Balance', d: 15500,
       p: 'A risk function challenges investment decisions against the mandate, and serves the investment function with insight into the risks it takes. The two purposes meet across the full investment cycle: before the trade, a what-if shows what a position adds; during, every reading is checked against its limit; after, attribution splits the return and shows how far alpha could be luck, and the risk manager challenges what it shows at the review. Independence is what makes the service credible.' },
     { t: 'One set of numbers', i: 'Trust', d: 14000,
@@ -888,7 +888,7 @@ figure { margin: 0; }
     { t: 'What risk watches', i: 'Connection', d: 15000,
       p: 'Market and liquidity risk serve Construct and Oversee; performance risk and the integrated view serve Oversee and Assess. Market risk looks forward from today\u2019s holdings, performance risk looks back at whether the promise is kept, and each forecast is tested against its outcome. On a stress day, calls of 15% of net assets are covered 1.6 times by what can be sold within 7 days. On one portfolio, a widening shortfall, rising outflows with falling coverage and rising concentration match the redemption spiral: the integrated view puts it first, before any pillar escalates.' },
     { t: 'Where return comes from', i: 'Attribution', d: 10000,
-      p: 'Two decisions drive the return: top-down views earn beta, bottom-up selection earns alpha. Three stacked portfolios split it exactly. The benchmark portfolio holds the indices the mandate sets; its return above the risk-free rate is policy beta, chosen by whoever set the mandate. The top-down portfolio holds ETFs, futures and cash carrying all the real portfolio\u2019s exposure; the increment to it is active beta, attributed to whoever holds the top-down calls. The real portfolio adds alpha, attributed to whoever selected the securities.' },
+      p: 'Two decisions drive the return: top-down views earn beta, bottom-up selection earns alpha. Three stacked portfolios split it exactly. The benchmark portfolio holds the indices the mandate sets; its return above the risk-free rate is policy beta: part of the promise, so it earns no one credit. The top-down portfolio holds ETFs, futures and cash carrying all the real portfolio\u2019s exposure; the increment to it is active beta, attributed to whoever holds the top-down calls. The real portfolio adds alpha, attributed to whoever selected the securities.' },
     { t: 'When a limit breaks', i: 'Governance', d: 23000,
       p: 'A typical alert. The analytics engine detects, verifies and classifies it; the AI explains what the checks found, and the risk manager confirms. Under a governed rule the AI sends the routine notice, which the risk manager reviews the same day. The portfolio manager explains, the AI tests the explanation against the data, and the portfolio manager decides: rectify by the deadline, or propose a new timeline, which the head of risk decides. The engine tracks the rectification, and the risk manager reports the close to the head of risk.' },
     { t: 'Rebuilt around AI', i: 'Augmentation', d: 17000,
@@ -950,42 +950,42 @@ figure { margin: 0; }
     const ENG_AI = 'M243 148 V214', AI_RM = 'M243 258 V318';
     link(7.2, ENG_AI, 'ai', 'end');      /* the engine's facts go to the AI, which drafts */
     link(12.3, AI_RM, 'ink', 'end');     /* the AI drafts for the risk manager */
-    link(13.5, AI_RM, 'ink', 'start');   /* the risk manager challenges the draft */
-    link(14.9, ENG_AI, 'ai', 'both');    /* the AI reruns the attribution through the engine */
+    link(13.5, AI_RM, 'ink', 'start');   /* the risk manager asks for a challenge */
+    link(14.9, ENG_AI, 'ai', 'both');    /* the AI checks the tilts on record through the engine */
     link(16.1, AI_RM, 'ink', 'end');     /* the AI reports what the rerun shows */
     link(18.5, AI_RM, 'ink', 'start');   /* the risk manager asks the AI */
-    link(19.4, ENG_AI, 'ai', 'both');    /* the AI runs VaR by factor through the engine */
+    link(19.4, ENG_AI, 'ai', 'both');    /* the AI splits the change in VaR through the engine */
     link(21.2, AI_RM, 'ink', 'end');     /* the AI answers the risk manager */
     const who = (x, y, name, d) => el('text', { x, y, class: 'k fx fade', style: `--d:${T1(d)}s` }, g, name);
     const say = (y, text, d, cls = 's', size = '') => el('text', { x: 360, y, class: `${cls} fx rise`,
       style: `--d:${T1(d)}s${size && `;font-size:${size}`}` }, g, text);
     /* the risk manager prioritises: the exception first */
-    /* exchange A: tracking error above its band, a draft challenged, a cleaner attribution */
+    /* exchange A: tracking error above its band, the risk manager's reading challenged against the record */
     el('path', { d: 'M250 70 H760', class: 'rule fx draw', pathLength: 1, style: '--d:7.24s' }, g);
     el('text', { x: 250, y: 92, class: 'hd fx fade', style: '--d:7.34s' }, g, 'Tracking error, above its band');
     el('text', { x: 760, y: 92, 'text-anchor': 'end', class: 'hd acc fx fade', style: '--d:7.34s;font-size:16.5px' }, g, 'Exception, first');
-    who(250, 116, 'AI', 12.3); say(116, 'Draft: by decision, the rise is stock selection.', 12.3);
-    who(250, 139, 'Risk manager', 13.5); say(139, 'Challenge: check that against the factors.', 13.5, 's acc');
-    who(250, 162, 'AI', 14.9); say(162, 'Rerun by factor: value went from 0.5 to 1.1 points.', 14.9);
-    say(184, 'So it is value beta, not stock selection.', 16.1);
+    who(250, 116, 'AI', 12.3); say(116, 'Draft: value gave 0.6 of the 0.8 point rise.', 12.3);
+    who(250, 139, 'Risk manager', 13.5); say(139, 'I read it as a deliberate tilt. Challenge that.', 13.5, 's acc');
+    who(250, 162, 'AI', 14.9); say(162, 'No tilt or timing call is on record for it.', 14.9);
+    say(184, 'So nothing on record shows it was intended.', 16.1);
     who(250, 206, 'Risk manager', 17.3); say(206, 'Ask the portfolio manager: was it intended?', 17.3, 't2', '19px');
     /* exchange B: VaR near its limit, broken down, acknowledged */
     el('path', { d: 'M250 224 H760', class: 'rule fx draw', pathLength: 1, style: '--d:13.44s' }, g);
     el('text', { x: 250, y: 246, class: 'hd fx fade', style: '--d:13.54s' }, g, 'VaR, near its limit');
     el('text', { x: 760, y: 246, 'text-anchor': 'end', class: 'hd fx fade', style: '--d:13.54s;font-size:16.5px' }, g, 'Watch, next');
-    who(250, 272, 'Risk manager', 18.5); say(272, 'Why is VaR this close to its limit?', 18.5);
-    who(250, 298, 'AI', 19.4); say(298, 'VaR by factor, run through the analytics engine:', 19.4);
-    const parts = [['rates', 45, 'f-washi'], ['equity', 30, 'f-line'], ['credit', 15, 'f-washi'], ['specific', 10, 'f-line']];
+    who(250, 272, 'Risk manager', 18.5); say(272, 'What pushed VaR this close to its limit?', 18.5);
+    who(250, 298, 'AI', 19.4); say(298, 'Up 0.30 points in 5 days, by source:', 19.4);
+    const parts = [['rate volatility +0.24', 0.24, 'f-washi'], ['other markets +0.06', 0.06, 'f-line']];
     let x = 360;
     parts.forEach(([n, v, f], i) => {
-      const w = v / 100 * 390, d = T1(20 + i * 0.25).toFixed(2);
+      const w = v / 0.30 * 390, d = T1(20 + i * 0.25).toFixed(2);
       el('rect', { x: x.toFixed(1), y: 308, width: w.toFixed(1), height: 14, class: `${f} fx growx`, style: `--d:${d}s;--t:.5s` }, g);
       el('path', { d: `M${x.toFixed(1)} 306 V324`, class: 'rule fx fade', style: `--d:${d}s` }, g);
-      el('text', { x: (x + 4).toFixed(1), y: i % 2 ? 354 : 339, class: 'k fx fade', style: `--d:${d}s;font-size:14.5px` }, g, `${n} ${v}%`);
-      if (i % 2) el('path', { d: `M${x.toFixed(1)} 324 V344`, class: 'hair fx fade', style: `--d:${d}s` }, g);
+      el('text', { x: i ? 750 : x + 4, y: 342, 'text-anchor': i ? 'end' : 'start', class: 'k fx fade',
+        style: `--d:${d}s;font-size:14.5px` }, g, n);
       x += w;
     });
-    say(376, 'Positions unchanged; the rise is rate volatility.', 21.2);
+    say(372, 'Positions unchanged; most of it is rate volatility.', 21.2);
     who(250, 400, 'Risk manager', 22.2); say(400, 'Acknowledged, reason recorded, review in 5 days.', 22.2, 't2', '19px');
   })();
 
@@ -1018,13 +1018,15 @@ figure { margin: 0; }
       false: { label: 'Data break', route: [0, 1], short: 'false', after: [7] },
       disagree: { label: 'Disputed', route: [0, 1, 2, 3, 4, 5], side: 'disagree' },
       missed: { label: 'Overdue', route: [0, 1, 2, 3, 4, 5, 6], side: 'missed', after: [7] },
-      hard: { label: 'Hard limit', route: [0, 1, 2, 3], side: 'hard', after: [6, 7] } };
+      hard: { label: 'Hard limit', route: [0, 1, 2, 3], side: 'hard', after: [4, 5, 6, 7],
+        /* the same stages, except that the decision is always to rectify */
+        stages: { 5: [{ ai: 'in', links: [['pm', 'd', 'in']] }, 'always rectify'] } } };
     const TEXT = {
       typical: "A typical alert. The analytics engine detects, verifies and classifies it; the AI explains what the checks found, and the risk manager confirms. Under a governed rule the AI sends the routine notice, which the risk manager reviews the same day. The portfolio manager explains, the AI tests the explanation against the data, and the portfolio manager decides: rectify by the deadline, or propose a new timeline, which the head of risk decides. The engine tracks the rectification, and the risk manager reports the close to the head of risk.",
       false: "A data break. The engine detects a breach or an alert, and verification shows the reading came from a data break. The AI marks it data-affected and tells the owner of the source, and the risk manager reviews the mark the same day. Once the corrected data is rerun and the reading proves false, it closes.",
       disagree: "A disputed alert. The head of risk refuses the portfolio manager's proposed new timeline and the portfolio manager disagrees, so it goes to the risk committee, and the committee's decision binds. The risk committee is a committee of the executive committee: what it cannot resolve goes up to the executive committee, where the chief executive and the investment and business heads settle it together, with the head of risk putting the risk function\u2019s view. The board is the last resort.",
-      missed: "An overdue rectification. The portfolio manager decides to rectify, but the reading is still beyond the limit when the deadline passes. The analytics engine escalates it to the head of risk the same day, who requires the rectification or extends the deadline once, with a reason. Once the reading is back within the limit, the risk manager reports the close.",
-      hard: "A hard limit breach: a limit set by the mandate or by regulation. After detection, verification and classification, it is reported to compliance the same day, and compliance writes the breach report. The decision is always to rectify: the portfolio manager rectifies while the engine tracks, and the breach closes." };
+      missed: "An overdue rectification of an alert. The portfolio manager decides to rectify, but the reading is still beyond the limit when the deadline passes. The analytics engine escalates it to the head of risk the same day, who requires the rectification or extends the deadline once, with a reason. Once the reading is back within the limit, the risk manager reports the close.",
+      hard: "A breach of a risk-measured hard limit: a mandate or regulatory limit on a measure only the analytics engine computes, such as leverage. It runs the same stages, except that the decision is always to rectify. It goes to compliance the same day, compliance writes the breach report and any extension is compliance\u2019s. The portfolio manager rectifies while the engine tracks, and the breach closes." };
     const node = i => { const a = (-90 + i * 45) * Math.PI / 180; return [cx + r * Math.cos(a), cy + r * Math.sin(a), a]; };
     const clear = id => { const g = document.getElementById(id); while (g.firstChild) g.removeChild(g.firstChild); return g; };
     const arc = (i, j) => { const [x1, y1] = node(i), [x2, y2] = node(j); return `M${x1.toFixed(1)} ${y1.toFixed(1)} A${r} ${r} 0 0 1 ${x2.toFixed(1)} ${y2.toFixed(1)}`; };
@@ -1059,7 +1061,8 @@ figure { margin: 0; }
         if (dir === 'start' || dir === 'both') attrs['marker-start'] = `url(#${AH[stroke]})`;
         return el('path', attrs, F);
       };
-      stages.forEach(([n, who, note], i) => {
+      stages.forEach(([n, usual, usualNote], i) => {
+        const [who, note] = (sc.stages || {})[i] || [usual, usualNote];
         const [x, y, a] = node(i), on = visited(i), d = all ? 1.0 + i * 2.0 : (on ? T[i] : 0.5);
         const c = Math.cos(a), s = Math.sin(a);
         const an = Math.abs(c) < 0.3 ? 'middle' : c > 0 ? 'start' : 'end';
@@ -1106,6 +1109,9 @@ figure { margin: 0; }
         }
         const aft = sc.after || [];
         for (let k = 1; k < aft.length; k++) el('path', { d: arc(aft[k - 1], aft[k]), class: 'lnb draw fx', pathLength: 1, style: `stroke-width:3;--d:${(T[aft[k]] - 0.7).toFixed(2)}s;--t:.7s` }, L);
+        /* a hard limit breach carries on round the loop after the notice goes to compliance */
+        if (sc.side === 'hard') el('path', { d: arc(3, 4), class: 'lnb draw fx', pathLength: 1,
+          style: `stroke-width:3;--d:${(T[4] - 0.7).toFixed(2)}s;--t:.7s` }, L);
         if (sc.side === 'missed') el('path', { d: arc(6, 7), class: 'lnb draw fx', pathLength: 1, style: `stroke-width:3;--d:${(T[7] - 0.7).toFixed(2)}s;--t:.7s` }, L);
         if (sc.back) {
           el('path', { d: arc(7, 0), class: 'lnb fx fade', style: `stroke-width:2;stroke-dasharray:3 4;--d:${(t - 0.6).toFixed(2)}s` }, L);
@@ -1130,24 +1136,24 @@ figure { margin: 0; }
       const [rx, ry] = node(6), [nx, ny] = node(3);
       const sideDisagree = d => {
         /* the disagreement starts with the portfolio manager and climbs the right-hand edge */
-        el('path', { d: 'M658 304 H770 V127 H732', 'marker-end': 'url(#ah-beni)', class: 'lnb fx fade', style: `--d:${d}s;stroke-dasharray:3 4;stroke-width:1.75` }, S2);
+        el('path', { d: 'M658 304 H786 V127 H752', 'marker-end': 'url(#ah-beni)', class: 'lnb fx fade', style: `--d:${d}s;stroke-dasharray:3 4;stroke-width:1.75` }, S2);
         el('text', { x: 676, y: 298, class: 'k acc fx fade', style: `--d:${d}s;font-size:13px` }, S2, 'disagree');
-        el('text', { x: 620, y: 148, class: 'k fx fade', style: `--d:${(d + 0.6).toFixed(1)}s;font-size:13px` }, S2, 'decides; its decision binds');
-        el('path', { d: 'M770 127 V106 H744', 'marker-end': 'url(#ah-beni)', class: 'lnb fx fade', style: `--d:${(d + 1.2).toFixed(1)}s;stroke-dasharray:3 4;stroke-width:1.75` }, S2);
+        el('text', { x: 620, y: 148, class: 'k fx fade', style: `--d:${(d + 0.6).toFixed(1)}s;font-size:13px` }, S2, 'its decision binds');
+        el('path', { d: 'M786 127 V106 H764', 'marker-end': 'url(#ah-beni)', class: 'lnb fx fade', style: `--d:${(d + 1.2).toFixed(1)}s;stroke-dasharray:3 4;stroke-width:1.75` }, S2);
         el('text', { x: 600, y: 91, class: 'k fx fade', style: `--d:${(d + 1.4).toFixed(1)}s;font-size:13px` }, S2, 'settles what it cannot');
-        el('path', { d: 'M770 106 V56 H652', 'marker-end': 'url(#ah-beni)', class: 'lnb fx fade', style: `--d:${(d + 2.2).toFixed(1)}s;stroke-dasharray:3 4;stroke-width:1.75` }, S2);
+        el('path', { d: 'M786 106 V56 H652', 'marker-end': 'url(#ah-beni)', class: 'lnb fx fade', style: `--d:${(d + 2.2).toFixed(1)}s;stroke-dasharray:3 4;stroke-width:1.75` }, S2);
         el('text', { x: 600, y: 56, class: 'hd fx fade', style: `--d:${(d + 2.2).toFixed(1)}s;font-size:15.5px` }, S2, 'Board');
         el('text', { x: 600, y: 73, class: 'k fx fade', style: `--d:${(d + 2.4).toFixed(1)}s;font-size:13px` }, S2, 'last resort');
       };
       const sideMissed = d => {
         /* the engine flags the missed deadline to the head of risk */
-        el('path', { d: `M${cx + 70} 286 C 420 300, 520 290, 594 266`, 'marker-end': 'url(#ah-beni)', class: 'lnb fx fade', style: `--d:${d}s;stroke-dasharray:3 4;stroke-width:1.75` }, S2);
-        el('text', { x: 486, y: 312, class: 'k acc fx fade', style: `--d:${d}s;font-size:13px` }, S2, 'overdue');
-        el('text', { x: 600, y: 277, class: 'k fx fade', style: `--d:${(d + 0.4).toFixed(1)}s;font-size:13px` }, S2, 'require rectification,');
-        el('text', { x: 600, y: 291, class: 'k fx fade', style: `--d:${(d + 0.4).toFixed(1)}s;font-size:13px` }, S2, 'or extend once');
+        el('path', { d: `M${cx + 68} 227 C 440 212, 530 212, 594 232`, 'marker-end': 'url(#ah-beni)', class: 'lnb fx fade', style: `--d:${d}s;stroke-dasharray:3 4;stroke-width:1.75` }, S2);
+        el('text', { x: 490, y: 207, class: 'k acc fx fade', style: `--d:${d}s;font-size:13px` }, S2, 'overdue');
+        el('text', { x: 600, y: 258, class: 'k fx fade', style: `--d:${(d + 0.4).toFixed(1)}s;font-size:13px` }, S2, 'require rectification,');
+        el('text', { x: 600, y: 273, class: 'k fx fade', style: `--d:${(d + 0.4).toFixed(1)}s;font-size:13px` }, S2, 'or extend once');
       };
       const sideHard = d => {
-        el('path', { d: `M${(nx + 7).toFixed(1)} ${(ny - 6).toFixed(1)} C 560 330, 600 370, 610 410`, 'marker-end': 'url(#ah-beni)', class: 'lnb fx fade', style: `--d:${d}s;stroke-dasharray:3 4;stroke-width:1.75` }, S2);
+        el('path', { d: `M${(nx + 7).toFixed(1)} ${(ny - 6).toFixed(1)} C 560 340, 690 360, 700 408`, 'marker-end': 'url(#ah-beni)', class: 'lnb fx fade', style: `--d:${d}s;stroke-dasharray:3 4;stroke-width:1.75` }, S2);
         el('text', { x: 795, y: 426, 'text-anchor': 'end', class: 'k fx fade', style: `--d:${(d + 0.3).toFixed(1)}s;font-size:13px` }, S2, 'Hard limit breach: to compliance, same day');
       };
       if (all) { const ts = 1.0 + lap + 0.6; sideDisagree(ts); sideMissed(+(ts + 2).toFixed(1)); el('text', { x: 760, y: 446, 'text-anchor': 'end', class: 'k fx fade', style: `--d:${(ts + 3).toFixed(1)}s;font-size:13px` }, S2, 'Hard limit breach: to compliance, same day'); t = ts + 4.4; }
