@@ -11,10 +11,10 @@ into the next review.
 
 **Assess, after a period:** attribution splits each portfolio's return by decision, by factor and into beta and alpha,
 and significance over several periods shows how far a result could be luck, and its size against the promise shows
-whether it matters. The analytics engine triages the period's
-issues, and the AI investigates them and drafts a challenge pack: questions for the portfolio manager, each linked to
-its evidence. The risk manager sets the agenda and runs the review on evidence independent of the portfolio manager; the
-AI tests each explanation against the data, and agreed actions are tracked until closed.
+whether it matters. The analytics engine triages the period's issues, and the AI investigates them and drafts a
+challenge pack: questions for the portfolio manager, each linked to its evidence. The risk manager sets the agenda and
+runs the review on evidence independent of the portfolio manager; the AI tests each explanation against the data, and
+agreed actions are tracked until closed.
 
 **Good result, wrong source:** a portfolio that beats its benchmark through an exposure its mandate does not describe
 has delivered the excess return, but not in the way it was promised, and the success may not last.

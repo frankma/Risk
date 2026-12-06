@@ -13,9 +13,8 @@ agreed is in place.
 The opinion is not a veto: product governance decides whether a portfolio launches. The risk function gives a recorded
 opinion and can escalate to the risk committee.
 
-A portfolio is monitored as promised from its first day only if its mandate terms, internal limits, data and a liquidity
-profile that fits its dealing terms are in place before launch. The review starts as soon as draft documents exist and
-closes the gaps before the first client money arrives.
+The review starts as soon as draft documents exist: a portfolio is monitored as promised from its first day only if its
+mandate terms, internal limits, data and a liquidity profile that fits its dealing terms are in place before launch.
 
 ## What the review covers
 - **New open-ended and closed-ended funds.**

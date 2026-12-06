@@ -15,8 +15,7 @@ delivers it. The [principles](05-principles.md) say what a redesign should achie
 | 7. Measure the result | Does it work, and is the risk manager's time going where it was meant to? |
 
 The result is measured on four dimensions, capacity, speed, quality and influence, against a baseline taken before
-anything changes; hours and usage of AI tools are not measures. Before the redesign, the risk function decides what the
-risk manager's time will go to, and then tracks whether it does.
+anything changes; hours and usage of AI tools are not measures.
 
 ## The seven steps
 ### 1. Define the outcome
