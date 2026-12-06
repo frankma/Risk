@@ -4,18 +4,18 @@
 **Limits and escalation** asks which limits apply to a portfolio, who owns each, and what happens when a reading goes
 beyond one.
 
-A mandate allows a range of risk, so a portfolio may sit anywhere inside it. Limits and early warnings mark the edges of
-that range, so that the portfolio manager, the risk manager and investment oversight stay on top of where each portfolio
+A mandate allows a range of risk, and a portfolio may sit anywhere inside it. Limits and early warnings mark the edges
+of that range, so that the portfolio manager, the risk manager and investment oversight know where each portfolio
 stands. Hard limits, from the mandate or regulation, must be rectified, and compliance owns their legal reading; a
 reading beyond one is a **breach**. Internal limits are soft: the risk function sets them where the mandate is silent,
 to produce insight first; a reading beyond one is an **alert**. Early warnings sit ahead of both, and a reading beyond
 one is a watch item, neither a breach nor an alert.
 
 Each day the analytics engine detects a breach or an alert, checks whether a recorded data break explains it and
-classifies it as active or passive. The AI explains what the checks found and drafts the notice. The risk manager
-reviews these findings, challenges them and confirms, and the AI then tests the portfolio manager's explanation against
-the data. A breach is always rectified. For an alert, the portfolio manager rectifies it by its deadline or proposes a
-new timeline, citing the need, and the head of risk decides the proposal.
+classifies it as active or passive. The AI explains the findings and drafts the notice, and the risk manager
+reviews, challenges and confirms them. The AI then tests the portfolio manager's explanation against the data. For an
+alert, the portfolio manager rectifies it by its deadline or proposes a new timeline, citing the need, and the head of
+risk decides the proposal.
 
 Escalation has an end: where the portfolio manager disagrees with the head of risk's decision on a timeline, the risk
 committee decides and its decision binds. What it cannot resolve goes to the executive committee, and the board is the

@@ -5,8 +5,8 @@
 traced to its source and reproduced later.
 
 Every figure rests on data the risk function did not create, from positions and prices to returns, flows and the terms
-of each mandate. The same data serves the risk function, performance measurement and the investment team, so one set of
-numbers starts from one set of data. It is checked before anything is computed, versioned as it was known, filled with
+of each mandate. The same data serves the risk function, performance measurement and the investment team, so they start
+from the same numbers. It is checked before anything is computed, versioned as it was known, filled with
 flagged proxies where it has gaps, and corrected at its source, never patched.
 
 On every run the analytics engine checks every domain for every portfolio and triages the breaks by what they could

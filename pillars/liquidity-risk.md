@@ -13,9 +13,8 @@ it runs a stress test on the day an event fires a trigger, not when the calendar
 notices into events, investigates each item and drafts an explanation. The risk manager prioritises, judges what matters
 and recommends when a liquidity management tool should be used; the tool's named owner decides.
 
-**A fair cost:** the investors who stay must not bear the cost of others leaving, and liquidity management tools are the
-means. A segregated mandate has no other investors to protect: its calls are the one client's withdrawals and planned
-cash needs.
+**A fair cost:** liquidity management tools are the means of keeping the cost of leaving with those who leave. A
+segregated mandate has no other investors to protect: its calls are the one client's withdrawals and planned cash needs.
 
 **Where it connects:** concentration in [market risk](market-risk.md) raises the time and cost of selling,
 underperformance in [performance risk](performance-risk.md) often comes before redemptions, and the [integrated

@@ -1,10 +1,10 @@
 # Working with AI
 
 ## The essentials
-**The AI** investigates and drafts. Within a governed list it chooses which analysis to run next, but it computes no
-figure of its own. What it follows up and what it puts in a draft shape what a reviewer sees, so a person judges what
-matters and checks what the draft leaves out. It is the language model that also extracts and challenges; statistical
-and machine-learning models belong to the analytics engine, validated as models and deterministic once fitted.
+**The AI** investigates and drafts. It computes no figure of its own, but what it follows up and what it puts in a draft
+shape what a reviewer sees, so a person judges what matters and checks what the draft leaves out. It is the language
+model that also extracts and challenges; statistical and machine-learning models belong to the analytics engine,
+validated as models and deterministic once fitted.
 
 It works in three modes: it prepares outputs from the analyses run for each item in the queue, following up where they
 point further; investigates a person's question; and challenges a conclusion against the data. It reads governing
@@ -16,8 +16,8 @@ omission or a wrong driver, a person does.
 
 The AI may draft, choose follow-up analyses from a governed list, run them and propose. Under a governed rule it may
 also send a routine notice of a breach or an alert, or mark one that came from a data break as data-affected, and a
-person reviews each the same day. It never decides what matters: the rules decide what reaches the queue, and a person
-judges each item. Nor does it make an investment decision, write a recommendation or change a governed parameter.
+person reviews each the same day. It never decides what matters, makes an investment decision, writes a
+recommendation or changes a governed parameter: the rules decide what reaches the queue, and a person judges each item.
 
 ## Three modes of working
 | Mode | What starts it | What the AI does | What the person does |

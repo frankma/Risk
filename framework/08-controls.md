@@ -20,9 +20,9 @@ method](07-redesign-method.md), not added after the workflow is live.
 | Incidents | An error repeating, or an output already sent left uncorrected |
 | Data handling | Sensitive data reaching a service it should not |
 
-Reproducible is not the same as correct. The grounding check shows that generated text traces to computed facts and that
-its arithmetic holds; [data integrity](03-data-integrity.md) shows that the data behind them was checked; what the text
-leaves out, and whether it names what matters most, a person judges at the sign-off point.
+Reproducible is not the same as correct. The grounding check shows that generated text traces to computed facts, and
+[data integrity](03-data-integrity.md) that the data behind them was checked; what the text leaves out, and whether it
+names what matters most, a person judges at the sign-off point.
 
 The risk function designs and owns the controls, under independent validation that covers the tools it builds in-house
 as well as its AI steps, and can then remove its own manual checks on that basis.
