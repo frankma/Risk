@@ -41,7 +41,8 @@ member of an investment team sees figures only for the portfolios the team manag
 answer it, runs them through the analytics engine, and reports what they show: a drill-down into a change, an
 aggregation across portfolios, an attribution over a period, a what-if on a proposed trade, a scenario. Every figure is
 tied to the run that produced it. Where no governed analysis answers an investment team's question, the AI says so and
-the question is logged for the risk function.
+may compose an exploratory query; its result is shown to the person who asked, labelled unvalidated, and the question is
+logged for the risk function.
 
 **Challenge** turns the AI on a conclusion. The conclusion may be a portfolio manager's explanation of a breach or an
 alert, a risk manager's own reading of a portfolio, or a draft paper for a committee. The AI looks for what would
@@ -60,7 +61,7 @@ rejected, and so is text that contains one.
 | An analysis run | One of the analytics engine's governed analyses, run by the AI with its own parameters: a drill-down, an aggregation, an attribution, a what-if, a scenario | Yes, with the run recorded |
 | Simple arithmetic | A sum, a difference, a ratio, a percentage change or a simple multiple of figures from the two rows above, which the grounding check recomputes | Yes |
 | A document | A figure extracted from a source passage, such as a limit in a portfolio's mandate terms or the size of a redemption in a notice | Once the risk manager has confirmed it |
-| An exploratory query | A read-only query the AI composed over the data store, where no governed analysis answers the question | No. It is labelled unvalidated, stays out of outputs and is shown only within the risk function |
+| An exploratory query | A read-only query the AI composed over the data store, where no governed analysis answers the question | No. It is labelled unvalidated, stays out of outputs and is shown only to the person who asked, within their entitlements |
 | Nothing | A figure the AI stated with no computation behind it | Never |
 
 The analyses the AI may run are a [governed parameter](08-controls.md#governed-parameters),
@@ -144,7 +145,8 @@ The risk manager reads this as a deliberate value tilt and asks the AI to challe
 > tilt.
 
 What the exposure means, and what to ask the portfolio manager, is the risk manager's judgement. The figure from the
-exploratory query can guide the question, but it stays out of any output and is never shown to the portfolio manager.
+exploratory query can guide the question, but it stays out of any output, so the question put to the portfolio manager
+carries no figure from it.
 
 ## How the working relationship improves
 Each mode leaves a record, and the record is how the system gets better. Edits to drafts show where the AI's

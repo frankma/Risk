@@ -32,6 +32,9 @@ view](integrated-view.md).
 | Ad hoc queries | On request | Answers on exposures and risk | Investment team, risk manager | Positioning decisions |
 | Firm's footprint | Daily | Holdings totalled across portfolios by issuer, counterparty and factor, which do not net | Integrated view | Where the firm is crowded |
 
+"Daily" is the analytics engine's run. How often and how deeply a person reviews a portfolio follows its [materiality
+tier](../framework/09-decision-rights.md#the-size-of-the-function).
+
 Daily monitoring is the flagship: it runs most often, and most of the other workflows draw on what it computes. It
 runs in eight steps:
 

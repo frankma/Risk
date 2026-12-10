@@ -32,6 +32,9 @@ view](integrated-view.md) reads them together.
 | Stale or unpriceable holdings | Daily | Flagged holdings | Pricing owner | Whether prices need challenge |
 | Firm's footprint | Daily | The firm's share of each issue and of each market's daily volume | Integrated view | Where the firm could not sell without moving the price |
 
+"Daily" is the analytics engine's run. How often and how deeply a person reviews a portfolio follows its [materiality
+tier](../framework/09-decision-rights.md#the-size-of-the-function).
+
 Liquidity monitoring and stress testing is the flagship. It runs in eleven steps:
 
 | # | Step | Owner |

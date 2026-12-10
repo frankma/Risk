@@ -96,8 +96,9 @@ therefore sits with whoever owns the rules.
 The investment team serves itself at the Construct and Assess stages. Before a trade, it runs a what-if; after a period,
 it reads its portfolio's attribution and its split by [source of return](01-return.md). Both run in the
 [investigate mode](06-working-with-ai.md#three-modes-of-working), on governed analyses and under the entitlements of the
-person who runs them. Where no governed analysis answers a question, the question is logged and the risk function
-decides whether to add one.
+person who runs them. Where no governed analysis answers a question, the AI may answer with an exploratory query,
+labelled unvalidated and kept out of any output; the question is logged and the risk function decides whether to add
+an analysis.
 
 - **The risk function owns the analyses.** What each one computes, how it is validated and when it changes are the risk
   function's decisions, so a self-served figure is the same figure the risk manager sees.
@@ -137,8 +138,8 @@ Within the core, three responsibilities are each held by a named person, because
 practice held by no one:
 
 - **Methodology.** What each risk measure and governed analysis computes, recorded and tested as each pillar's design
-  choices set out. The analytics engine is the firm's infrastructure: one unified system of data and logic every
-  function computes on, as [principle
+  choices set out. The analytics engine is the firm's infrastructure: one record of data and logic every function
+  computes on, whatever systems sit behind it, as [principle
   2](05-principles.md#2-the-analytics-engine-computes-the-ai-investigates-and-drafts-a-person-judges) sets out. Whether
   its parts are bought or built in-house is decided with the functions that use it, and what is built passes the same
   independent validation. The risk function owns what its risk figures mean, and any change to the system that alters a
