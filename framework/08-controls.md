@@ -83,10 +83,9 @@ The check runs on every piece of generated text in a workflow. The step tables s
 later draft, such as a message, a decision note, minutes or a decision paper, passes the same check before anyone sees
 it.
 
-The check covers numbers, the direction of a change, comparisons with a limit or threshold, what a move is attributed
-to, quantifiers and severity. It does not test what was left out, whether the reasoning is sound or whether the emphasis
-is right; those remain the risk manager's judgement at the sign-off point, and [evaluation](08-controls.md#evaluation)
-tests how well that judgement is exercised.
+The check does not test what was left out, whether the reasoning is sound or whether the emphasis is right; those stay
+with the risk manager at the sign-off point, and [evaluation](08-controls.md#evaluation) tests how well that judgement
+is exercised.
 
 ## AI permissions
 The AI works under a permission the risk function sets and records, as [working with
@@ -208,8 +207,8 @@ Every set value in the framework, such as a period, a share, a rate, a number of
 parameter: it has an owner, an approver, a value, a version and the date it took effect, held in one register. Which
 value suits a firm is its choice; that each has an owner and a date is not.
 
-Internal limits are governed in the same way. [Limits and escalation](04-limits-and-escalation.md) sets out where limits
-come from, how internal limits are calibrated and how an alert is handled.
+[Limits and escalation](04-limits-and-escalation.md) sets out where limits come from, how internal limits are
+calibrated and how an alert is handled.
 
 ## Parallel runs
 A redesigned workflow runs alongside the existing process for at least one full cycle before the old process is stopped.

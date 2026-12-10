@@ -135,10 +135,10 @@ Redemption coverage reads the capacity test, because it asks whether the call ca
 is shown beside it: it measures how much of the cost of meeting the call would be shifted onto the investors who stay if
 the portfolio sold its most liquid holdings first, which is the "fair cost" in the pillar's question made measurable.
 
-The cost of meeting a call has two parts: the transaction cost of selling, and the price impact of selling in size,
-both set out under [time and cost to sell](liquidity-risk.md#time-and-cost-to-sell). It is fair when it falls on the
-investors who leave, through the portfolio's tools, and not on those who stay. The gap shows how much would fall on
-them, in cost and in how much less liquid the remaining portfolio is.
+The cost of meeting a call has two parts, the transaction cost of selling and the price impact of selling in size, both
+set out under [time and cost to sell](liquidity-risk.md#time-and-cost-to-sell). It is fair when it falls, through the
+portfolio's tools, on the investors who leave; the gap also shows how much less liquid the remaining portfolio would
+be.
 
 **Coverage has a horizon.** Assets that take a month to sell do not cover a call due in two days, so coverage compares
 what can be raised within a period with the calls due within it. It is shown over several horizons, illustrated here as

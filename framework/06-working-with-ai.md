@@ -1,18 +1,16 @@
 # Working with AI
 
 ## The essentials
-**The AI** investigates and drafts. It computes no figure of its own, but what it follows up and what it puts in a draft
-shape what a reviewer sees, so a person judges what matters and checks what the draft leaves out. It is the language
-model that also extracts and challenges; statistical and machine-learning models belong to the analytics engine,
-validated as models and deterministic once fitted.
+**The AI** investigates and drafts. It computes no figure of its own, and a figure that cannot be reproduced from a
+recorded computation is rejected. But what it follows up and what it puts in a draft shape what a reviewer sees, so a
+person judges what matters and looks for what no check catches, such as an omission or a wrong driver. It is the
+language model that also extracts and challenges; statistical and machine-learning models belong to the analytics
+engine, validated as models and deterministic once fitted.
 
 It works in three modes: it prepares outputs from the analyses run for each item in the queue, following up where they
 point further; investigates a person's question; and challenges a conclusion against the data. It reads governing
 documents, notices, minutes and the function's own record, never external news, and what it extracts is used only once a
 person has confirmed it.
-
-A number that cannot be reproduced from a recorded computation is rejected. What the check cannot catch, such as
-omission or a wrong driver, a person does.
 
 The AI may draft, choose follow-up analyses from a governed list, run them and propose. Under a governed rule it may
 also send a routine notice of a breach or an alert, or mark one that came from a data break as data-affected, and a
@@ -31,8 +29,8 @@ runs the analyses set for that kind of rule, such as the same driver across othe
 The rule fixes them, so they are the engine's work and arrive as computed facts. The AI's investigation starts there: it
 chooses which follow-up analyses to run from the governed list, given what the first ones show, up to a set number of
 runs, and drafts from all of it. It may choose none. The analyses set for each kind of rule, the list the AI may choose
-from and the cap on runs are [governed parameters](08-controls.md#governed-parameters). The
-risk manager starts from an item already investigated, with every figure tied to its run.
+from and the cap on runs are [governed parameters](08-controls.md#governed-parameters). The risk manager starts from an
+item already investigated, with every figure tied to its run.
 
 **Investigate** replaces the ad hoc query, and is how an investment team [serves
 itself](09-decision-rights.md#self-service-and-challenge). A risk manager, or a member of an investment team before a
@@ -64,10 +62,10 @@ rejected, and so is text that contains one.
 | An exploratory query | A read-only query the AI composed over the data store, where no governed analysis answers the question | No. It is labelled unvalidated, stays out of outputs and is shown only to the person who asked, within their entitlements |
 | Nothing | A figure the AI stated with no computation behind it | Never |
 
-The analyses the AI may run are a [governed parameter](08-controls.md#governed-parameters),
-owned by the risk function. An exploratory query is how the function learns what it cannot yet compute: one that proves
-useful is adopted into the analytics engine through the same change process as any other analysis, and from then on its
-figures may reach an output. The [grounding check](08-controls.md#the-grounding-check) enforces the table.
+The analyses the AI may run are a [governed parameter](08-controls.md#governed-parameters), owned by the risk function.
+An exploratory query is how the function learns what it cannot yet compute: one that proves useful is adopted into the
+analytics engine through the same change process as any other analysis, and from then on its figures may reach an
+output. The [grounding check](08-controls.md#the-grounding-check) enforces the table.
 
 ## What the AI reads
 Besides what the analytics engine computed and the analyses it runs, the AI reads the

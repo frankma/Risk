@@ -13,12 +13,12 @@ risk's split by strategy across all portfolios: whether each strategy's alpha ho
 where the same alpha runs through many portfolios. It informs the chief investment officer's decisions on strategy
 capacity and the product range.
 
-**Why it is needed:** the pillars are connected by nature: they read one portfolio, its holdings and its investors, so a
-move in one travels to the others. A wrong call, top-down or bottom-up, or an exposure nobody chose, can bring
-underperformance; underperformance can prompt redemptions; redemptions are met by selling the most liquid assets; and
-what remains is more concentrated and more volatile. Read pillar by pillar, each signal looks moderate and no single
-workflow escalates; read as one web, the combination shows. It shows that signals combine, not that one caused another:
-the risk manager judges whether they are connected.
+**Why it is needed:** the pillars read one portfolio, its holdings and its investors, so a move in one travels to the
+others. A wrong call, top-down or bottom-up, or an exposure nobody chose, can bring underperformance; underperformance
+can prompt redemptions; redemptions are met by selling the most liquid assets; and what remains is more concentrated and
+more volatile. Read pillar by pillar, each signal looks moderate and no single workflow escalates; read as one web, the
+combination shows. It shows that signals combine, not that one caused another: the risk manager judges whether they are
+connected.
 
 ## What the view reads
 The view reads every rule in each pillar's table: [market risk](market-risk.md#materiality-and-exceptions), [liquidity
@@ -75,8 +75,8 @@ The view weights early signals, because by the time market risk readings rise th
 
 ## Combination rules and triage
 The rules that decide which portfolios enter the view, and in what order, are [governed
-parameters](../framework/08-controls.md#governed-parameters). **The rules below are
-illustrative kinds of rule, not recommendations;** each risk function sets its own.
+parameters](../framework/08-controls.md#governed-parameters). **The rules below are illustrative kinds of rule, not
+recommendations;** each risk function sets its own.
 
 | Kind of rule | Example (illustrative) |
 |---|---|
@@ -167,8 +167,8 @@ accounts, as [evaluation](../framework/08-controls.md#evaluation) sets out.
 The general [controls](../framework/08-controls.md) apply in full. The view adds four.
 
 - **Every signal shows its pillar and as-of date.** Nothing in an account is shown without its source.
-- **Missing data is not health.** A portfolio with missing signals from a pillar is shown as partly assessed, never as
-  healthy.
+- **A missing signal is not a clean one.** A portfolio with missing signals from a pillar is shown as partly assessed,
+  never as clean.
 - **The view never overrides a pillar.** A pillar's exception still goes through that pillar's workflow, whether or not
   the view picks up the portfolio, and actions the view raises route back to the pillar that owns them. The view holds
   no actions of its own.

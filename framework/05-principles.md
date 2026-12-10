@@ -72,9 +72,9 @@ from, and [controls](08-controls.md#the-grounding-check) how the check works. Th
 make it safe to rely on generated text, are what allow manual checking to be reduced.
 
 ### 4. The system checks everything; people judge the exceptions
-**What it means.** The analytics engine checks every portfolio against every threshold that applies to it and triages
-the results and shows any check it cannot run as not assessed; the AI investigates each item, and a person prioritises
-and reviews what is material.
+**What it means.** The analytics engine checks every portfolio against every threshold that applies to it, triages the
+results and shows any check it cannot run as not assessed; the AI investigates each item, and a person prioritises and
+reviews what is material.
 
 **In practice.** The main output of a monitoring workflow is a triaged exception queue with an explanation for each
 item, not a long pack. The materiality thresholds that decide what counts as an exception are set by the risk function

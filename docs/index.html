@@ -229,7 +229,7 @@ figure { margin: 0; }
       <figure class="stage" id="stage">
 
         <!-- 1 Core pattern: data in, engine computes against limits, AI drafts, then AI and risk manager work it through -->
-        <svg class="scene" viewBox="0 0 800 560" role="img" aria-label="Data flows into the analytics engine, which draws four charts, tracking error as a dial against its band and budget, VaR as a line against its limit, performance attribution as a waterfall and exposure as a donut, and triages an exception and a watch item. The AI investigates and drafts. The risk manager prioritises the exception, has the AI challenge the reading that a value rise is a deliberate tilt, then asks what pushed VaR toward its limit and acknowledges it.">
+        <svg class="scene" viewBox="0 0 800 560" role="img" aria-label="Data flows into the analytics engine, which draws four charts, tracking error as a dial against its range and budget, VaR as a line against its limit, performance attribution as a waterfall and exposure as a donut, and triages an exception and a watch item. The AI investigates and drafts. The risk manager prioritises the exception, has the AI challenge the reading that a value rise is a deliberate tilt, then asks what pushed VaR toward its limit and acknowledges it.">
           <defs>
             <marker id="ah1-ink" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--ink)"/></marker>
             <marker id="ah1-ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--ai)"/></marker>
@@ -300,10 +300,10 @@ figure { margin: 0; }
               <text class="s" x="520" y="250" style="font-size:16.5px">Exposure by asset class</text>
               <path class="rule" d="M250 200 H480 M520 200 H750 M250 360 H480 M520 360 H750"/>
             </g>
-            <!-- tracking error: a dial from 0 to 5%, the intended band shaded and the budget marked at 4.0% -->
+            <!-- tracking error: a dial from 0 to 5%, the intended range shaded and the budget marked at 4.0% -->
             <path class="fx fade" d="M293 188 A72 72 0 0 1 437 188" style="--d:2.58s;fill:none;stroke:var(--grid);stroke-width:12"/>
             <path class="fx fade" d="M342.8 119.5 A72 72 0 0 1 423.2 145.7" style="--d:2.64s;fill:none;stroke:var(--washi);stroke-width:12"/>
-            <text class="k fx fade" x="392" y="104" text-anchor="middle" style="--d:2.64s;font-size:12.5px">intended band</text>
+            <text class="k fx fade" x="392" y="104" text-anchor="middle" style="--d:2.64s;font-size:12.5px">intended range</text>
             <path class="ln draw fx" pathLength="1" d="M365 188 L427 172.1" style="--d:2.76s;--t:0.54s;stroke-width:2"/>
             <circle class="f-ink fx pop" cx="365" cy="188" r="4" style="--d:2.76s"/>
             <text class="fx fade" x="365" y="170" text-anchor="middle" style="--d:3.12s;font-size:18.5px">4.6%</text>
@@ -336,7 +336,7 @@ figure { margin: 0; }
               <text class="k" x="440" y="130" style="font-size:13px">budget</text>
               <text class="k" x="522" y="124">limit</text>
             </g>
-            <text class="k fx fade" x="250" y="222" style="--d:4.44s">Draft: 4.6%, above its intended band</text>
+            <text class="k fx fade" x="250" y="222" style="--d:4.44s">Draft: 4.6%, above its intended range</text>
             <text class="k fx fade" x="520" y="222" style="--d:4.68s">Draft: VaR at 96% of its limit</text>
             <path class="lnb draw fx" pathLength="1" d="M365 188 L427 172.1" style="--d:5.52s;--t:0.3s;stroke-width:3"/>
             <circle class="f-beni fx pop" cx="427" cy="172" r="5" style="--d:5.7s"/>
@@ -736,7 +736,7 @@ figure { margin: 0; }
             <marker id="ah-ink6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--ink)"/></marker>
             <marker id="ah-ai6" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" style="fill:var(--ai)"/></marker>
           </defs>
-          <text class="hl" x="30" y="30"><tspan class="acc" font-weight="700">Augmentation:</tspan> the AI investigates and reads; people keep the judgement.</text>
+          <text class="hl" x="30" y="30"><tspan class="acc" font-weight="700">Augmentation:</tspan> the AI investigates and drafts; people keep the judgement.</text>
           <text class="s" x="30" y="52" style="font-size:16.5px">What does the AI add to one exception, and what stays with people?</text>
           <g transform="translate(0 60)">
 
@@ -1101,9 +1101,9 @@ figure { margin: 0; }
     const say = (y, text, d, cls = 's', size = '') => el('text', { x: 360, y, class: `${cls} fx rise`,
       style: `--d:${T1(d)}s${size && `;font-size:${size}`}` }, g, text);
     /* the risk manager prioritises: the exception first */
-    /* exchange A: tracking error above its band, the risk manager's reading challenged against the record */
+    /* exchange A: tracking error above its range, the risk manager's reading challenged against the record */
     el('path', { d: 'M250 70 H760', class: 'rule fx draw', pathLength: 1, style: '--d:7.24s' }, g);
-    el('text', { x: 250, y: 92, class: 'hd fx fade', style: '--d:7.34s' }, g, 'Tracking error, above its band');
+    el('text', { x: 250, y: 92, class: 'hd fx fade', style: '--d:7.34s' }, g, 'Tracking error, above its range');
     el('text', { x: 760, y: 92, 'text-anchor': 'end', class: 'hd acc fx fade', style: '--d:7.34s;font-size:16.5px' }, g, 'Exception, first');
     who(250, 116, 'AI', 12.3); say(116, 'Draft: value gave 0.6 of the 0.8 point rise.', 12.3);
     who(250, 139, 'Risk manager', 13.5); say(139, 'I read it as a deliberate tilt. Challenge that.', 13.5, 's acc');

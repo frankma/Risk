@@ -58,9 +58,8 @@ other workflows feed it. It runs in ten steps:
   method](alpha-and-beta-method.md), into [beta and alpha](../framework/01-return.md), and shows each beta line by the
   [return generator](../framework/01-return.md#what-generates-return) that paid it: market risk premia or style premia;
   alpha is read against selection skill, which shows only over a long horizon, as a return that repeats. The generator
-  tells the risk manager [how
-  the return could stop](../framework/01-return.md#how-does-each-generator-fail), which sets the question to put to the
-  portfolio manager.
+  tells the risk manager [how the return could stop](../framework/01-return.md#how-does-each-generator-fail), which sets
+  the question to put to the portfolio manager.
 - **Daily brief.** The AI investigates each day's items through the analytics engine, in the prepare mode, and drafts
   what drove the return and where drift or an unintended bet is forming, with every figure from the day's run. The risk
   manager and the investment team read the same brief, and what the risk manager judges to matter goes into the next
@@ -108,11 +107,10 @@ are not recommendations;** each risk function sets its own.
 | Style consistency | Exposures outside the confirmed mandate terms | Style drift | Exception |
 | Overdue action | An agreed action past its due date | Follow-up that has stalled | Exception |
 
-The analytics engine triages issues for each portfolio, exceptions before watch items. Material issues come above
-those that are not, and a significant issue above one that is not, because significance weighs both the size of a
-shortfall and how long it has lasted. Issues where
-the outcome and the way it was achieved both depart from the promise come first. Overdue actions are always shown, so
-that the review starts from what was agreed last time.
+The analytics engine triages issues for each portfolio, exceptions before watch items. Material issues come above those
+that are not, and a significant issue above one that is not, because significance weighs both the size of a shortfall
+and how long it has lasted. Issues where the outcome and the way it was achieved both depart from the promise come
+first. Overdue actions are always shown, so that the review starts from what was agreed last time.
 
 ## What the AI drafts
 The AI drafts each item of the challenge pack. Every number in the draft appears in the facts beside it, so the
@@ -215,9 +213,9 @@ and membership is reviewed on a set cycle.
 
 ### Linking attribution over time
 Published linking methods give slightly different answers, so the method is stated, held as a [governed
-parameter](../framework/08-controls.md#governed-parameters), and changed only from a recorded
-effective date. The same applies to linking the lines of the [alpha and beta
-split](alpha-and-beta-method.md#the-test-and-its-limits) over longer periods.
+parameter](../framework/08-controls.md#governed-parameters), and changed only from a recorded effective date. The same
+applies to linking the lines of the [alpha and beta split](alpha-and-beta-method.md#the-test-and-its-limits) over longer
+periods.
 
 ### Where the measures are weak
 | Measure | Where it is weak, and which way it errs | How the function tests it |

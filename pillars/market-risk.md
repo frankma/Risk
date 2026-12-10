@@ -89,8 +89,8 @@ worth watching, such as a reading near its limit for several days. Every portfol
 rule.
 
 The queue comes from a small number of kinds of rule, each owned and versioned as a [governed
-parameter](../framework/08-controls.md#governed-parameters). **The example values below are
-illustrative and are not recommendations;** each risk function sets its own.
+parameter](../framework/08-controls.md#governed-parameters). **The example values below are illustrative and are not
+recommendations;** each risk function sets its own.
 
 | Kind of rule | Example (illustrative) | What it catches | What it gives |
 |---|---|---|---|
