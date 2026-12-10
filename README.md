@@ -4,7 +4,8 @@
 
 The [reader](https://frankma.github.io/Risk/) holds every chapter on one page and links to the
 [film](https://frankma.github.io/Risk/film/), the framework in nine animated scenes, and to a
-[PDF](https://frankma.github.io/Risk/risk.pdf) of every chapter on A5 pages, to print as an A4 booklet.
+[PDF](https://frankma.github.io/Risk/risk.pdf) of every chapter without the concept map or the sources, to read
+offline or print.
 
 ## Who it is for
 This is a framework, not an implementation manual or a standard. It is for the people who run, oversee or work with

@@ -51,8 +51,8 @@ def test_the_overview_says_who_the_framework_is_for(page):
     assert "not an implementation manual or a standard" in page
 
 
-def test_the_reader_prints_every_view_on_a5_pages(page):
-    assert "@page { size: A5;" in page
+def test_the_reader_prints_every_view_on_a4_pages(page):
+    assert "@page { size: A4;" in page
     assert ".view, .view[hidden] { display: block !important; }" in page
     assert ".view + .view { break-before: page; }" in page
     assert "body::before, .rail, .pager { display: none !important; }" in page
@@ -60,3 +60,14 @@ def test_the_reader_prints_every_view_on_a5_pages(page):
 
 def test_the_reader_links_the_pdf(page):
     assert '<a class="rail-film" href="risk.pdf" download>Download the PDF</a>' in page
+
+
+def test_the_print_leaves_out_the_concept_map_and_every_sources_section(page):
+    assert "#overview--concept-map, #overview--concept-map ~ *, h2.sources, h2.sources ~ * { display: none" in page
+    for vid, *_ in build_reader.CHAPTERS:
+        assert f'<h2 id="{vid}--sources" class="sources">' in page
+
+
+def test_the_rail_still_lists_every_sources_section(page):
+    for vid, *_ in build_reader.CHAPTERS:
+        assert f'<a href="#{vid}--sources">Sources</a>' in page
