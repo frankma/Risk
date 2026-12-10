@@ -55,8 +55,9 @@ lineage that produced it.
 Two rules make it work:
 
 - **A number that cannot be reproduced is rejected.** Every figure the AI reports was computed by the analytics engine,
-  in the daily run or in an analysis the AI ran through it, such as an aggregation, an attribution or a what-if. The run
-  is recorded and can be reproduced, and text with a figure that has no such computation behind it is rejected. The
+  in the daily run or in an analysis the AI ran through it, such as an aggregation, an attribution or a what-if, or is a
+  simple combination of such figures that the grounding check recomputes. The run is recorded and can be reproduced,
+  and text with a figure that has no such computation behind it is rejected. The
   check does not catch what was left out, wrong emphasis or a misleading frame; the person who signs off does.
 - **The system checks everything; people judge the exceptions.** Each day the analytics engine checks every portfolio
   against every rule that applies, shows any check it cannot run as not assessed, and triages what it finds into a
@@ -97,5 +98,5 @@ Each chapter ends with the public sources it draws on.
 
 ## Disclaimer
 This framework is general and illustrative. It has not been tested in a live risk function, and every figure in it is
-illustrative. It is not advice for any particular firm, and any implementation should be
-assessed against the firm's own policies and applicable regulation.
+illustrative. It is not advice for any particular firm, and any implementation should be assessed against the firm's own
+policies and applicable regulation.

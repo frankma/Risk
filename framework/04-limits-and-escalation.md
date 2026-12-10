@@ -12,8 +12,8 @@ to produce insight first; a reading beyond one is an **alert**. Early warnings s
 one is a watch item, neither a breach nor an alert.
 
 Each day the analytics engine detects a breach or an alert, checks whether a recorded data break explains it and
-classifies it as active or passive. The AI explains the findings and drafts the notice, and the risk manager
-reviews, challenges and confirms them. The AI then tests the portfolio manager's explanation against the data. For an
+classifies it as active or passive. The AI explains the findings and drafts the notice, and the risk manager reviews,
+challenges and confirms them. The AI then tests the portfolio manager's explanation against the data. For an
 alert, the portfolio manager rectifies it by its deadline or proposes a new timeline, citing the need, and the head of
 risk decides the proposal.
 
@@ -32,9 +32,9 @@ Limits come in three layers, and the first has two kinds.
 | Early warnings | Levels set ahead of a limit of either kind, so that a reading is seen before it crosses the limit, or on a measure that has no limit | The risk function |
 
 **Hard limits must be rectified.** Compliance's reading of the governing term governs every hard limit, and its coded
-rule implements that reading. Where the risk function's [mandate
-terms](../pillars/performance-risk.md#mandate-terms) hold the same limit, they are reconciled to compliance's reading,
-and a difference is routed to compliance; until it rules, the governing term stands.
+rule implements that reading. Where the risk function's [mandate terms](../pillars/performance-risk.md#mandate-terms)
+hold the same limit, they are reconciled to compliance's reading, and a difference is routed to compliance; until it
+rules, the governing term stands.
 
 **Position and eligibility rules:** the risk function shows each one beside its own readings, sets its own early
 warnings ahead of them, and routes any breach it sees to compliance.
@@ -42,13 +42,13 @@ warnings ahead of them, and routes any breach it sees to compliance.
 **Risk-measured limits** are the risk function's own duty, because only the analytics engine can compute them. It
 detects and verifies a breach, tells compliance and the portfolio manager on the same day, and tracks the rectification.
 
-**Internal limits are soft limits.** They are [governed
-parameters](08-controls.md#governed-parameters), owned by the risk function, and they cover
-what the mandate leaves unsaid. A mandate that sets a benchmark and a tracking error budget rarely says how much the
-portfolio may lose in total; an internal limit on value at risk says it for the risk function. Each internal limit is
-set for its portfolio, from what the mandate intends, not copied from a firm-wide number; a limit set for a strategy may
-serve as the default for its portfolios, with each portfolio's override recorded. For a new portfolio, internal limits
-are first set in the [new portfolio review](../pillars/new-portfolio-review.md), with the head of risk's approval.
+**Internal limits are soft limits.** They are [governed parameters](08-controls.md#governed-parameters), owned by the
+risk function, and they cover what the mandate leaves unsaid. A mandate that sets a benchmark and a tracking error
+budget rarely says how much the portfolio may lose in total; an internal limit on value at risk says it for the risk
+function. Each internal limit is set for its portfolio, from what the mandate intends, not copied from a firm-wide
+number; a limit set for a strategy may serve as the default for its portfolios, with each portfolio's override recorded.
+For a new portfolio, internal limits are first set in the [new portfolio review](../pillars/new-portfolio-review.md),
+with the head of risk's approval.
 
 **Early warnings sit ahead of every limit,** hard or soft, on the side a reading approaches from: below a ceiling and
 above a floor. A measure with no limit can carry an early warning of its own. A reading beyond an early warning is a
