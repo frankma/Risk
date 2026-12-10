@@ -9,8 +9,8 @@ Run: uv run tools/build_reader.py OUTPUT.html
 The output is a complete page. GitHub Pages publishes it at the site's root after each merge to master, with the film
 from docs/ beside it at film/ (see .github/workflows/pages.yml). The reader links to the film from its rail, so the
 film must sit at film/ next to the page. The chapters are the source; the page is never edited by hand.
-Printed from a browser, the page sets every chapter on A5 pages. The Pages build prints it to risk.pdf beside
-the page, which the rail links to; printed with a printer's booklet setting, it makes an A4 booklet.
+Printed from a browser, the page sets every chapter on A4 pages, lean: without the concept map or the Sources
+sections. The Pages build prints it to risk.pdf beside the page, which the rail links to.
 """
 import html
 import pathlib
@@ -153,7 +153,8 @@ def render(vid, source):
     body = re.sub(r"<h1[^>]*>.*?</h1>\s*", "", body, count=1, flags=re.S)
     body = re.sub(r"<table>.*?</table>", style_table, body, flags=re.S)
     body = rewrite_links(body, source)
-    heads = re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', body, flags=re.S)
+    body = body.replace(f'<h2 id="{vid}--sources">', f'<h2 id="{vid}--sources" class="sources">', 1)
+    heads = re.findall(r'<h2 id="([^"]+)"[^>]*>(.*?)</h2>', body, flags=re.S)
     return title, body, [(i, plain(t)) for i, t in heads]
 
 
@@ -289,50 +290,50 @@ def build(out):
     return page
 
 
-# Print: every view in order on A5 pages, one chapter per page start, so the PDF prints as an A4 booklet
-# (two A5 pages to a sheet, folded). White paper and black ink whatever the screen theme; the rail and pagers go.
+# Print: every view in order on A4 pages, each chapter starting a new page. White paper and black ink whatever
+# the screen theme; the rail and pagers go. Lean: the concept map and each chapter's Sources, its last section,
+# stay in the reader and out of print.
 PRINT_CSS = """
-@page { size: A5; margin: 14mm 12mm 16mm;
-  @bottom-center { content: counter(page); font: 400 8pt/1 Arial, sans-serif; color: #555; } }
-@page :right { margin-left: 16mm; margin-right: 11mm; }
-@page :left { margin-left: 11mm; margin-right: 16mm; }
+@page { size: A4; margin: 20mm 22mm 22mm;
+  @bottom-center { content: counter(page); font: 400 8.5pt/1 Arial, sans-serif; color: #555; } }
 @media print {
   :root, :root:not([data-theme="light"]) {
     --bg: #fff; --surface: #fff; --ink: #000; --muted: #444; --faint: #555; --line: #bbb; --grid: #ddd;
     --beni: #8f1f2e; color-scheme: light; }
   html { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
-  body { background: #fff; font: 400 9.5pt/1.45 var(--sans); orphans: 3; widows: 3; }
+  body { background: #fff; font: 400 10.5pt/1.5 var(--sans); orphans: 3; widows: 3; }
   body::before, .rail, .pager { display: none !important; }
+  #overview--concept-map, #overview--concept-map ~ *, h2.sources, h2.sources ~ * { display: none !important; }
   .shell { display: block; max-width: none; padding: 0; margin: 0; }
   .view, .view[hidden] { display: block !important; }
   .view + .view { break-before: page; }
-  h1 { font-size: 18pt; }
-  h2, .section-title { font-size: 13pt; }
-  h3 { font-size: 9.5pt; }
+  h1 { font-size: 22pt; }
+  h2, .section-title { font-size: 15pt; }
+  h3 { font-size: 10.5pt; }
   h1, h2, h3 { break-after: avoid; }
-  .lede, .standfirst { font-size: 10.5pt; }
+  .lede, .standfirst { font-size: 12pt; }
   .masthead { gap: 6px; }
-  .content { font-size: 9.5pt; }
+  .content { font-size: 10.5pt; }
   .content p, .content ul, .content ol, .content blockquote, .masthead .lede, .backdrop, .rules { max-width: none; }
   .content p, .content ul, .content ol { margin-bottom: 7px; }
   .content li { margin-bottom: 3px; }
   .content h2 { padding-top: 10px; margin: 18px 0 6px; }
   .content h3 { margin: 12px 0 4px; }
   .content a { text-decoration: none; }
-  .content a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 7.5pt; color: var(--faint);
+  .content a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8.5pt; color: var(--faint);
     overflow-wrap: anywhere; }
   .table-wrap { overflow: visible; margin-bottom: 10px; }
   .table-wrap table, .glance table, .concepts table { min-width: 0; }
-  table { font-size: 7.5pt; line-height: 1.35; }
-  th { font-size: 7pt; padding: 4px 6px 4px 0; }
+  table { font-size: 8.5pt; line-height: 1.4; }
+  th { font-size: 8pt; padding: 4px 6px 4px 0; }
   td { padding: 4px 6px 4px 0; }
   tr, figure, blockquote, pre { break-inside: avoid; }
   thead { display: table-header-group; }
   .strip { margin-top: 14px; }
   .strip .cell { padding: 8px 10px 10px; }
-  .strip .work { font-size: 10.5pt; }
-  .strip .why, .rules { font-size: 8pt; }
-  .page-foot { break-before: page; font-size: 8pt; }
+  .strip .work { font-size: 12pt; }
+  .strip .why, .rules { font-size: 9pt; }
+  .page-foot { margin-top: 24px; font-size: 9pt; }
 }
 """
 
