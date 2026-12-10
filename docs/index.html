@@ -459,7 +459,7 @@ figure { margin: 0; }
           <text class=" fx fade" x="290" y="435" style="--d:12.65s;font-size:15px">unresolved, it escalates.</text>
           <text class="k fx fade" x="530" y="400" style="--d:12.9s;font-size:13px">who decides</text>
           <text class=" fx fade" x="530" y="418" style="--d:12.9s;font-size:15px">Risk challenges at the review;</text>
-          <text class=" fx fade" x="530" y="435" style="--d:12.9s;font-size:15px">oversight acts on what repeats.</text>
+          <text class=" fx fade" x="530" y="435" style="--d:12.9s;font-size:15px">oversight escalates the watch list.</text>
           <path class="hair fx fade" d="M40 452 H760" style="--d:13.3s"/>
           <text class="s fx fade" x="400" y="474" text-anchor="middle" style="--d:13.4s;font-size:15.5px">Both purposes read the same measures, computed once by the analytics engine;</text>
           <text class="s fx fade" x="400" y="492" text-anchor="middle" style="--d:13.5s;font-size:15.5px">independence from the investment teams is what makes the service credible.</text>
@@ -641,7 +641,7 @@ figure { margin: 0; }
         </svg>
 
         <!-- 5 How return is earned: the two decisions, then the three portfolios as a waterfall -->
-        <svg class="scene" viewBox="0 0 800 560" role="img" aria-label="Top-down views earn beta and bottom-up selection earns alpha. Three portfolios side by side: the benchmark portfolio returns 8.0%, of which 6.0 points above the risk-free rate are policy beta; the top-down portfolio adds 1.2 points of active beta; the real portfolio adds 0.8 points of alpha, for 10.0% gross, before fees. Market risk premia and style premia pay beta, and fail by a drawdown, a dry spell or a crowded reversal; selection skill pays alpha, and fails by decay and crowding. Each holds skill and luck." hidden>
+        <svg class="scene" viewBox="0 0 800 560" role="img" aria-label="Top-down views earn beta and bottom-up selection earns alpha. Three portfolios side by side: the benchmark portfolio returns 8.0%, of which 6.0 points above the risk-free rate are policy beta; the top-down portfolio adds 1.2 points of active beta, with the beta the security picks carry shown as a memo for the portfolio manager; the real portfolio adds 0.8 points of alpha, for 10.0% gross, before fees. Market risk premia and style premia pay beta, and fail by a drawdown, a dry spell or a crowded reversal; selection skill pays alpha, and fails by decay and crowding. Each holds skill and luck." hidden>
           <text class="hl" x="30" y="30"><tspan class="acc" font-weight="700">Attribution:</tspan> the return split into parts that add up exactly.</text>
           <text class="s" x="30" y="52" style="font-size:16.5px">How much of a return is beta, how much is alpha, and whose call was each part?</text>
           <g transform="translate(0 60)">
@@ -671,6 +671,11 @@ figure { margin: 0; }
           <text class="hd fx fade" x="420" y="362" text-anchor="middle" style="--d:3.3s">Top-down portfolio</text>
           <text class="s fx fade" x="420" y="381" text-anchor="middle" style="--d:3.4s;font-size:15.5px">ETFs, futures and cash</text>
           <text class="fx fade" x="420" y="400" text-anchor="middle" style="--d:3.5s;font-size:15px">Whoever makes the calls</text>
+          <!-- the memo: the beta the security picks carry sits inside active beta but is the portfolio manager's -->
+          <text class="k fx fade" x="478" y="204" style="--d:4.6s;font-size:12.5px">memo: the beta the</text>
+          <text class="k fx fade" x="478" y="220" style="--d:4.7s;font-size:12.5px">picks carry; the</text>
+          <text class="k fx fade" x="478" y="236" style="--d:4.8s;font-size:12.5px">portfolio manager</text>
+          <text class="k fx fade" x="478" y="252" style="--d:4.9s;font-size:12.5px">answers for it</text>
 
           <!-- real portfolio: selection on top -->
           <path class="ln dash fx fade" d="M470 137.6 H590" style="--d:5s;stroke-width:1"/>
@@ -1025,7 +1030,7 @@ figure { margin: 0; }
     { t: 'What risk watches', i: 'Connection', d: 16000,
       p: 'Market and liquidity risk serve Construct and Oversee; performance risk and the integrated view serve Oversee and Assess. Market risk looks forward from today\u2019s holdings, performance risk looks back at whether the promise is kept, and each forecast is tested against its outcome. Calls of 15% of net assets are covered 1.6 times within 7 days. A widening shortfall, rising outflows and rising concentration on one portfolio match the redemption spiral, which the integrated view puts first. A stress loss beyond the drawdown headroom is an exception, a large redemption runs the stress test that day, and the cost of leaving should stay with those who leave.' },
     { t: 'Where return comes from', i: 'Attribution', d: 13000,
-      p: 'Two decisions drive the return: top-down views earn beta, bottom-up selection earns alpha. Three stacked portfolios split it exactly. The benchmark portfolio holds the indices the mandate sets; its return above the risk-free rate is policy beta: part of the promise, so it earns no one credit. The top-down portfolio holds ETFs, futures and cash carrying all the real portfolio\u2019s exposure; the increment to it is active beta, attributed to whoever holds the top-down calls. The real portfolio adds alpha, attributed to whoever selected the securities. Market and style premia pay beta and selection skill pays alpha, and each can fail in its own way. Both hold skill and luck, which separate only over a long horizon.' },
+      p: 'Two decisions drive the return: top-down views earn beta, bottom-up selection earns alpha. Three stacked portfolios split it exactly. The benchmark portfolio holds the indices the mandate sets; its return above the risk-free rate is policy beta: part of the promise, so it earns no one credit. The top-down portfolio holds ETFs, futures and cash carrying all the real portfolio\u2019s exposure; the increment to it is active beta, attributed to whoever holds the top-down calls, with the beta the security picks carry shown as a memo for the portfolio manager. The real portfolio adds alpha, attributed to whoever selected the securities. Market and style premia pay beta and selection skill pays alpha, and each can fail in its own way. Both hold skill and luck, which separate only over a long horizon.' },
     { t: 'When a limit breaks', i: 'Governance', d: 23000,
       p: 'A typical alert. The analytics engine detects, verifies and classifies it; the AI explains what the checks found, and the risk manager confirms. Under a governed rule the AI sends the routine notice, which the risk manager reviews the same day. The portfolio manager explains, the AI tests the explanation against the data, and the portfolio manager decides: rectify by the deadline, or propose a new timeline, which the head of risk decides. The engine tracks the rectification, and the risk manager reports the close to the head of risk.' },
     { t: 'Rebuilt around AI', i: 'Augmentation', d: 17000,
