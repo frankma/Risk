@@ -9,6 +9,8 @@ Run: uv run tools/build_reader.py OUTPUT.html
 The output is a complete page. GitHub Pages publishes it at the site's root after each merge to master, with the film
 from docs/ beside it at film/ (see .github/workflows/pages.yml). The reader links to the film from its rail, so the
 film must sit at film/ next to the page. The chapters are the source; the page is never edited by hand.
+Printed from a browser, the page sets every chapter on A5 pages. The Pages build prints it to risk.pdf beside
+the page, which the rail links to; printed with a printer's booklet setting, it makes an A4 booklet.
 """
 import html
 import pathlib
@@ -287,6 +289,53 @@ def build(out):
     return page
 
 
+# Print: every view in order on A5 pages, one chapter per page start, so the PDF prints as an A4 booklet
+# (two A5 pages to a sheet, folded). White paper and black ink whatever the screen theme; the rail and pagers go.
+PRINT_CSS = """
+@page { size: A5; margin: 14mm 12mm 16mm;
+  @bottom-center { content: counter(page); font: 400 8pt/1 Arial, sans-serif; color: #555; } }
+@page :right { margin-left: 16mm; margin-right: 11mm; }
+@page :left { margin-left: 11mm; margin-right: 16mm; }
+@media print {
+  :root, :root:not([data-theme="light"]) {
+    --bg: #fff; --surface: #fff; --ink: #000; --muted: #444; --faint: #555; --line: #bbb; --grid: #ddd;
+    --beni: #8f1f2e; color-scheme: light; }
+  html { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  body { background: #fff; font: 400 9.5pt/1.45 var(--sans); orphans: 3; widows: 3; }
+  body::before, .rail, .pager { display: none !important; }
+  .shell { display: block; max-width: none; padding: 0; margin: 0; }
+  .view, .view[hidden] { display: block !important; }
+  .view + .view { break-before: page; }
+  h1 { font-size: 18pt; }
+  h2, .section-title { font-size: 13pt; }
+  h3 { font-size: 9.5pt; }
+  h1, h2, h3 { break-after: avoid; }
+  .lede, .standfirst { font-size: 10.5pt; }
+  .masthead { gap: 6px; }
+  .content { font-size: 9.5pt; }
+  .content p, .content ul, .content ol, .content blockquote, .masthead .lede, .backdrop, .rules { max-width: none; }
+  .content p, .content ul, .content ol { margin-bottom: 7px; }
+  .content li { margin-bottom: 3px; }
+  .content h2 { padding-top: 10px; margin: 18px 0 6px; }
+  .content h3 { margin: 12px 0 4px; }
+  .content a { text-decoration: none; }
+  .content a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 7.5pt; color: var(--faint);
+    overflow-wrap: anywhere; }
+  .table-wrap { overflow: visible; margin-bottom: 10px; }
+  .table-wrap table, .glance table, .concepts table { min-width: 0; }
+  table { font-size: 7.5pt; line-height: 1.35; }
+  th { font-size: 7pt; padding: 4px 6px 4px 0; }
+  td { padding: 4px 6px 4px 0; }
+  tr, figure, blockquote, pre { break-inside: avoid; }
+  thead { display: table-header-group; }
+  .strip { margin-top: 14px; }
+  .strip .cell { padding: 8px 10px 10px; }
+  .strip .work { font-size: 10.5pt; }
+  .strip .why, .rules { font-size: 8pt; }
+  .page-foot { break-before: page; font-size: 8pt; }
+}
+"""
+
 PAGE_CSS = """
 /* Kinari page CSS: only paper, sumi and beni tokens. Hairlines and space do the grouping; no boxes.
    Layout: a reading column beside a sticky chapter rail; the rail stacks above the text under 900px. */
@@ -363,6 +412,7 @@ main { min-width: 0; }
 .glance table { min-width: 760px; table-layout: fixed; }
 .glance th:first-child, .glance td:first-child { width: 15%; color: var(--muted); }
 .rail-film { display: block; font: 700 14px/1.3 var(--sans); margin: -8px 0 18px; }
+.rail-film + .rail-film { margin-top: -12px; }
 .pager { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px;
   border-top: 1px solid var(--line); margin-top: 48px; padding-top: 14px; font: 400 15px/1.35 var(--sans); }
 .pager a { display: grid; gap: 4px; text-decoration: none; }
@@ -379,7 +429,7 @@ main { min-width: 0; }
   .strip .cell { border-left: 0; border-top: 1px solid var(--line); padding-left: 0; padding-right: 0; }
   .strip .cell:first-child { border-top: 0; }
 }
-"""
+""" + PRINT_CSS
 
 PAGE_JS = """
 (function () {
@@ -480,6 +530,7 @@ PAGE = """<title>Risk</title>
   <aside class="rail">
     <a class="rail-name" href="#philosophy">Risk</a>
     <a class="rail-film" href="film/">Watch the film</a>
+    <a class="rail-film" href="risk.pdf" download>Download the PDF</a>
     <div class="find">
       <label for="find">Find in the framework</label>
       <input id="find" type="search" placeholder="active beta, escalation" autocomplete="off">
