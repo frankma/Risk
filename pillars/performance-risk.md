@@ -35,6 +35,9 @@ pack, and its forecasts are tested against what is realised here; underperforman
 | Style and mandate consistency | Daily | Exposures against mandate terms | Risk manager | Whether the portfolio drifts |
 | Watch list management | Monthly | Portfolios under watch, with actions | Investment oversight | Whether to escalate |
 
+"Daily" is the analytics engine's run. How often and how deeply a person reviews a portfolio follows its [materiality
+tier](../framework/09-decision-rights.md#the-size-of-the-function).
+
 The portfolio manager review is the flagship: it is where the pillar's evidence meets the person who can act on it. The
 other workflows feed it. It runs in ten steps:
 
