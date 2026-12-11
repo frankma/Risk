@@ -135,7 +135,18 @@ figure { margin: 0; }
   .narr p { font-size: 17px; line-height: 1.65; }
   :root { --reserve: 330px; }
 }
+.zoom-bar { display: none; }
 @media (max-width: 480px) {
+  /* The drawing is 800 units wide, which leaves its type near 6px on a phone: Zoom in doubles it and the drawing
+     pans sideways inside the frame. */
+  .main { grid-template-areas: "stage" "zoom" "controls" "narr"; }
+  .zoom-bar { grid-area: zoom; display: flex; align-items: center; justify-content: flex-end; gap: 12px; }
+  .zoom-bar span { font-size: 13px; line-height: 1.4; color: var(--faint); }
+  .zoom-bar button { padding: 8px 12px; font-size: 13px; white-space: nowrap; }
+  .embed .zoom-bar, .solo .zoom-bar { display: none; }
+  .stage.zoom { overflow-x: auto; overscroll-behavior-x: contain; }
+  .stage.zoom > svg { width: 200%; max-width: none; margin: 0; }
+  .stage.zoom .cases { position: sticky; left: 0; right: auto; bottom: auto; width: max-content; margin-top: 8px; }
   .segs { grid-column: 1 / -1; grid-row: 2; margin-left: 0; }
   .controls { grid-template-columns: auto auto auto minmax(0, 1fr); }
   .secname { grid-column: 4; grid-row: 1; justify-self: end; min-width: 0; }
@@ -983,6 +994,11 @@ figure { margin: 0; }
         </div>
       </figure>
 
+      <div class="zoom-bar">
+        <span id="zoom-hint" hidden>Swipe the drawing sideways to move around it.</span>
+        <button id="zoom" type="button" aria-pressed="false" aria-controls="stage">Zoom in</button>
+      </div>
+
       <div class="controls">
         <button id="prev" type="button" aria-label="Previous scene">&#8592;</button>
         <button id="play" type="button" class="primary">Pause</button>
@@ -1359,6 +1375,7 @@ figure { margin: 0; }
     cur = i; elapsed = 0; playing = play; done = !play;
     svgs.forEach((s, j) => { s.toggleAttribute('hidden', j !== i); if (j !== i) s.classList.remove('run'); });
     casesEl.hidden = i !== limIdx;
+    stage.scrollLeft = 0;
     if (playing) restart(svgs[i]); else svgs[i].classList.remove('run');
     document.getElementById('stitle').textContent = SCENES[i].t;
     document.getElementById('stext').textContent = SCENES[i].p;
@@ -1375,6 +1392,16 @@ figure { margin: 0; }
     stage.classList.toggle('paused', !playing && !done);
   }
   function go(i) { show(Math.max(0, Math.min(SCENES.length - 1, i))); }
+  /* Zoom (phones): the drawing doubles in width and pans inside its frame; the choice holds from scene to scene. */
+  const zoomBtn = document.getElementById('zoom'), zoomHint = document.getElementById('zoom-hint');
+  zoomBtn.addEventListener('click', () => {
+    const on = stage.classList.toggle('zoom');
+    stage.scrollLeft = 0;
+    if (on) stage.tabIndex = 0; else stage.removeAttribute('tabindex');
+    zoomBtn.setAttribute('aria-pressed', on);
+    zoomBtn.textContent = on ? 'Fit to screen' : 'Zoom in';
+    zoomHint.hidden = !on;
+  });
   function toggle() {
     if (done) { show(cur, true); return; }
     playing = !playing;
