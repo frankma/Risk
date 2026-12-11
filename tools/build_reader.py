@@ -10,7 +10,8 @@ The output is a complete page. GitHub Pages publishes it at the site's root afte
 from docs/ beside it at film/ (see .github/workflows/pages.yml). The reader links to the film from its rail, so the
 film must sit at film/ next to the page. The chapters are the source; the page is never edited by hand.
 Printed from a browser, the page sets every chapter on A4 pages, lean: without the concept map or the Sources
-sections. The Pages build prints it to risk.pdf beside the page, which the rail links to.
+sections. The Pages build prints it to risk.pdf beside the page, which the rail links to. The PDF stands alone: it
+links to nothing outside itself, and every link between chapters lands on an element id, since no script runs there.
 """
 import html
 import pathlib
@@ -233,7 +234,7 @@ def build(out):
 <section class="view" id="view-overview" data-id="overview" data-title="Overview" hidden>
   <header class="masthead">
     <p class="mark">Asset management</p>
-    <h1>Risk: an investment risk framework</h1>
+    <h1 id="overview">Risk: an investment risk framework</h1>
     <p class="lede">{html.escape(identity)}</p>
     {f'<p class="backdrop">{html.escape(backdrop)}</p>' if backdrop else ""}
   </header>
@@ -262,7 +263,7 @@ def build(out):
         hidden = "" if vid == "philosophy" else " hidden"
         views.append(
             f'<section class="view" id="view-{vid}" data-id="{vid}" data-title="{html.escape(title)}"{hidden}>'
-            f'<header class="masthead"><p class="mark">{label}</p><h1>{html.escape(title)}</h1></header>'
+            f'<header class="masthead"><p class="mark">{label}</p><h1 id="{vid}">{html.escape(title)}</h1></header>'
             f'<div class="content">{body}</div>{pager(vid)}</section>'
         )
 
@@ -278,9 +279,14 @@ def build(out):
         js=PAGE_JS,
     )
 
-    # Every internal link must land on a view or a heading.
-    ids = set(re.findall(r'id="([^"]+)"', page))
-    missing = sorted({h for h in re.findall(r'href="#([^"]*)"', page) if f"view-{h}" not in ids and h not in ids})
+    # Every internal link must land on an element with that id, so it also works in the printed PDF, where no
+    # script runs: a chapter link lands on the chapter's title, a section link on its heading.
+    ids = re.findall(r' id="([^"]+)"', page)
+    dupes = sorted({i for i in ids if ids.count(i) > 1})
+    if dupes:
+        sys.exit("Duplicate ids: " + ", ".join(dupes))
+    ids = set(ids)
+    missing = sorted({h for h in re.findall(r'href="#([^"]*)"', page) if h not in ids})
     if missing:
         sys.exit("Unresolved links: " + ", ".join(missing))
     page = SHELL_HEAD + page + "</html>\n"
@@ -334,6 +340,7 @@ PRINT_CSS = """
   .strip .work { font-size: 12pt; }
   .strip .why, .rules { font-size: 9pt; }
   .page-foot { margin-top: 24px; font-size: 9pt; }
+  .page-foot .source { display: none; }
 }
 """
 
@@ -547,8 +554,9 @@ PAGE = """<title>Risk</title>
   <main>
     {views}
     <footer class="page-foot">
-      <p>Built from the Markdown chapters in the public <a href="{repo}">Risk repository</a>, at {built}. The
-      chapters are the source, and this page is rebuilt from them. All funds and figures are illustrative.</p>
+      <p class="source">Built from the Markdown chapters in the public <a href="{repo}">Risk repository</a>, at
+      {built}. The chapters are the source, and this page is rebuilt from them.</p>
+      <p>All funds and figures are illustrative.</p>
       <p>{disclaimer}</p>
     </footer>
   </main>

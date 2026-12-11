@@ -1,4 +1,6 @@
 """Tests for the reader build, run on the repo's chapters as they stand."""
+import re
+
 import pytest
 
 import build_reader
@@ -71,3 +73,24 @@ def test_the_print_leaves_out_the_concept_map_and_every_sources_section(page):
 def test_the_rail_still_lists_every_sources_section(page):
     for vid, *_ in build_reader.CHAPTERS:
         assert f'<a href="#{vid}--sources">Sources</a>' in page
+
+
+def test_every_internal_link_lands_on_an_element_id(page):
+    # The PDF runs no script, so a link must point at an id that exists, not at a view the script resolves.
+    ids = set(re.findall(r' id="([^"]+)"', page))
+    for target in set(re.findall(r'href="#([^"]*)"', page)):
+        assert target in ids, target
+
+
+def test_a_link_to_a_chapter_lands_on_its_title(page):
+    for vid, *_ in build_reader.CHAPTERS:
+        assert f'<h1 id="{vid}">' in page
+    assert '<h1 id="overview">' in page
+
+
+def test_the_print_drops_the_link_to_the_repository(page):
+    assert '<p class="source">Built from the Markdown chapters in the public <a href="https://github.com' in page
+    assert ".page-foot .source { display: none; }" in page
+    # Outside the source note, nothing in a printed view or the footer points to the repository.
+    printed = page.split("<main>", 1)[1].replace(re.search(r'<p class="source">.*?</p>', page, re.S).group(0), "")
+    assert "github" not in printed.lower()
